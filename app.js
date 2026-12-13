@@ -147,9 +147,9 @@
     if (story.image) {
       if (story.image_kind === "placeholder") {
         imgCredit = '<p class="img-credit">🎨 Illustrative graphic — the real story photos are at the source links below.</p>';
-      } else if (story.image_credit) {
+      } else if (story.image_credit || (srcs[0] && srcs[0].outlet)) {
         var firstUrl = (srcs[0] && srcs[0].url) || "#";
-        imgCredit = '<p class="img-credit">📷 Thumbnail: ' + esc(story.image_credit) +
+        imgCredit = '<p class="img-credit">📷 Thumbnail: ' + esc(story.image_credit || srcs[0].outlet) +
           ' — <a href="' + esc(firstUrl) + '" target="_blank" rel="noopener">see the original article</a></p>';
       }
     }
