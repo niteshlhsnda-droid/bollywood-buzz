@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bollywood Buzz — Bollywood &amp; Hollywood News, Newest First</title>
+<meta name="description" content="Bollywood first, Hollywood buzz too — latest news, trailers, box office and celeb updates, newest first, with sources.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bollywood Buzz">
+<meta property="og:title" content="Bollywood Buzz — Bollywood &amp; Hollywood News">
+<meta property="og:description" content="Bollywood first, Hollywood buzz too — latest news, trailers &amp; box office with sources.">
+<meta property="og:url" content="https://niteshlhsnda-droid.github.io/bollywood-buzz/">
+<meta name="theme-color" content="#2b060f">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">🎬</span>
+      <div>
+        <h1>Bollywood <span>Buzz</span></h1>
+        <p class="tagline">Bollywood first · Hollywood buzz too · newest first</p>
+      </div>
+    </div>
+    <div class="masthead-meta">
+      <span class="updated">Updated <strong id="last-updated">…</strong></span>
+      <span class="story-count" id="story-count"></span>
+      <span class="share-row" id="site-share"></span>
+    </div>
+  </div>
+</header>
+<div class="wrap">
+  <section class="how" aria-label="How to read this page">
+    <p><strong>How to read this page:</strong> each story carries a genuineness badge based on <em>how many independent outlets</em> reported it —
+      <span class="badge b-verified">Verified</span> (3+ outlets),
+      <span class="badge b-corroborated">Corroborated</span> (2 outlets),
+      <span class="badge b-single">Single source</span> (1 outlet — treat with caution).
+      Corroboration is <strong>not</strong> proof a story is true. Always open the source links and judge for yourself.</p>
+  </section>
+  <section class="controls" aria-label="Filters">
+    <input id="search" type="search" placeholder="Search films, stars, trailers…" aria-label="Search stories">
+    <div class="chip-row" id="topic-chips" role="group" aria-label="Filter by topic"></div>
+    <div class="chip-row" id="badge-chips" role="group" aria-label="Filter by genuineness">
+      <button class="chip active" data-badge="all">All badges</button>
+      <button class="chip" data-badge="verified">✓ Verified</button>
+      <button class="chip" data-badge="corroborated">◐ Corroborated</button>
+      <button class="chip" data-badge="single">○ Single source</button>
+    </div>
+  </section>
+  <main id="lead" aria-label="Top story"></main>
+  <main id="stories" aria-live="polite" aria-label="All stories"></main>
+  <p id="empty" class="empty" hidden>No stories match your filters.</p>
+  <footer class="site-footer">
+    <p>Bollywood Buzz · auto-generated static page · <a href="https://github.com/niteshlhsnda-droid/bollywood-buzz">source on GitHub</a> · 📸 <a href="https://www.instagram.com/sia.aesthetic_baddie/">Instagram</a></p>
+    <p class="fine">News, headlines and thumbnails belong to their publishers; every card links out to the original sources and credits the outlet. Corroboration counts are a heuristic, not fact-checking. Nothing on this page is invented — every card links to real, retrievable sources.</p>
+  </footer>
+</div>
+<div id="modal-root"></div>
+<script src="app.js"></script>
+</body>
+</html>
