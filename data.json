@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20 20:54 UTC",
-  "generated_at_ist": "21 Dec 2026, 02:24 AM IST",
+  "generated_at": "2026-12-20 21:24 UTC",
+  "generated_at_ist": "21 Dec 2026, 02:54 AM IST",
   "story_count": 33,
   "method": "RSS (Google News + Bollywood trade/Hollywood outlets + official studio/label YouTube trailer uploads) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
@@ -211,7 +211,6 @@
       "official_source": false,
       "published_at": "2026-12-21T01:48:16+05:30",
       "brief": "Denis Villeneuve Says He Doesn’t “Judge Filmmakers” Using AI, But Didn’t Use Technology in ‘Dune’ Films. A Bollywood story. Covered by 3 outlets, including The Indian Express and Deadline.",
-      "image_credit": "The Indian Express",
       "image": "images/denis-villeneuve-says-he-doesn-t-judge-filmmakers-using-ai-b.jpg",
       "image_kind": "photo"
     },
@@ -668,8 +667,7 @@
       "summary": "",
       "date": "2026-12-20",
       "topics": [
-        "bollywood",
-        "hollywood"
+        "bollywood"
       ],
       "sources": [
         {
@@ -681,19 +679,14 @@
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/entertainment/hollywood/aaron-taylor-johnson-stayed-silent-for-six-weeks-learned-to-run-on-all-fours-in-brutal-preparation-for-robert-eggers-werwulf-101797739153192.html"
-        },
-        {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/aaron-taylor-johnson-werwulf-preparation-diet-silence-1236780760/"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "official_source": false,
       "published_at": "2026-12-20T21:35:04+05:30",
-      "brief": "Aaron Taylor-Johnson stayed silent for six weeks, learned to run on all fours in brutal preparation for Robert Eggers' Werwulf. A Bollywood story. Covered by 3 outlets, including Koimoi and Hindustan Times.",
+      "brief": "Aaron Taylor-Johnson stayed silent for six weeks, learned to run on all fours in brutal preparation for Robert Eggers' Werwulf. A Bollywood story. Covered by Koimoi and Hindustan Times.",
       "image": "images/aaron-taylor-johnson-stayed-silent-for-six-weeks-learned-to-.jpg",
       "image_kind": "photo"
     },
@@ -748,7 +741,6 @@
       "official_source": false,
       "published_at": "2026-12-20T19:42:41+05:30",
       "brief": "Namit Malhotra hits back at Ramayana criticism: 'You make a better version'. A Bollywood story. Covered by The Indian Express and Times of India.",
-      "image_credit": "The Indian Express",
       "image": "images/namit-malhotra-hits-back-at-ramayana-criticism-you-make-a-be.jpg",
       "image_kind": "photo"
     },
