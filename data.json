@@ -1,9 +1,40 @@
 {
-  "generated_at": "2026-12-20 21:24 UTC",
-  "generated_at_ist": "21 Dec 2026, 02:54 AM IST",
+  "generated_at": "2026-12-20 21:54 UTC",
+  "generated_at_ist": "21 Dec 2026, 03:24 AM IST",
   "story_count": 33,
   "method": "RSS (Google News + Bollywood trade/Hollywood outlets + official studio/label YouTube trailer uploads) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
+    {
+      "id": "timoth-e-chalamet-s-snl-rallying-cry-for-ai-guardrails-draws",
+      "headline": "Timothée Chalamet’s ‘SNL’ Rallying Cry For AI Guardrails Draws Praise From Elizabeth Warren, Chuck Schumer & More: “We Need To Rein In AI”",
+      "summary": "",
+      "date": "2026-12-20",
+      "topics": [
+        "bollywood",
+        "hollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/timothee-chalamet-snl-ai-guardrails-praise-1237255339/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-21T03:09:37+05:30",
+      "brief": "Timothée Chalamet’s ‘SNL’ Rallying Cry For AI Guardrails Draws Praise From Elizabeth Warren, Chuck Schumer & More: “We Need To Rein In AI”. A Bollywood story. Covered by Variety and Deadline.",
+      "image_credit": "Variety",
+      "image": "images/timoth-e-chalamet-s-snl-rallying-cry-for-ai-guardrails-draws.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "avengers-doomsday-final-advance-booking-marvel-s-film-emerge",
       "headline": "Avengers Doomsday Final Advance Booking: Marvel's film emerges first film to sell over 1 million tickets in National Chains, set for HISTORIC opening",
@@ -100,11 +131,6 @@
           "url": "https://variety.com/2026/film/box-office/avengers-doomsday-global-box-office-opening-second-biggest-1236980539/"
         },
         {
-          "outlet": "Variety",
-          "type": "news",
-          "url": "https://variety.com/2026/film/box-office/avengers-doomsday-dune-3-record-biggest-weekend-box-office-1236973849/"
-        },
-        {
           "outlet": "Deadline",
           "type": "news",
           "url": "https://deadline.com/2026/12/indie-film-box-office-the-debut-tops-one-million-dollars-1237255235/"
@@ -127,11 +153,6 @@
         {
           "outlet": "The Indian Express",
           "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/hollywood/dune-3-box-office-collection-timothee-chalamet-1-10th-avengers-doomsday-in-india-11013326/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
           "url": "https://indianexpress.com/article/entertainment/hollywood/dune-3-box-office-collection-day-1-rs-12-crore-in-india-timothee-chalamet-zendaya-11012315/"
         },
         {
@@ -148,6 +169,11 @@
           "outlet": "The Indian Express",
           "type": "news",
           "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-box-office-day-1-robert-downey-jrs-film-nears-rs-100-cr-competes-with-baahubali-2-11006197/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/hollywood/dune-3-box-office-collection-timothee-chalamet-1-10th-avengers-doomsday-in-india-11013326/"
         },
         {
           "outlet": "The Indian Express",
@@ -1048,36 +1074,6 @@
       "published_at": "2026-12-20T11:47:23+05:30",
       "brief": "Rakul Preet Singh says she and Jackky Bhagnani view marriage as a social obligation to live together legally. A Bollywood story. Covered by The Indian Express and Hindustan Times.",
       "image": "images/rakul-preet-singh-says-she-and-jackky-bhagnani-view-marriage.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "timoth-e-chalamet-addresses-opera-ballet-controversy-in-buzz",
-      "headline": "Timothée Chalamet Addresses Opera, Ballet Controversy in Buzzy ‘SNL’ Monologue as Michael B. Jordan, Tina Fey and Jason Momoa Make Cameos",
-      "summary": "",
-      "date": "2026-12-20",
-      "topics": [
-        "bollywood",
-        "hollywood"
-      ],
-      "sources": [
-        {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-snl-ballet-opera-michael-b-jordan-tina-fey-1236780797/"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/timothee-chalamet-snl-monologue-tina-fey-jason-momoa-michael-b-jordan-1237255148/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-20T10:27:46+05:30",
-      "brief": "Timothée Chalamet Addresses Opera, Ballet Controversy in Buzzy ‘SNL’ Monologue as Michael B. Jordan, Tina Fey and Jason Momoa Make Cameos. A Bollywood story. Covered by The Hollywood Reporter and Deadline.",
-      "image": "images/timoth-e-chalamet-addresses-opera-ballet-controversy-in-buzz.jpg",
       "image_kind": "photo"
     },
     {
