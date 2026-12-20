@@ -1,9 +1,39 @@
 {
-  "generated_at": "2026-12-20 11:24 UTC",
-  "generated_at_ist": "20 Dec 2026, 04:54 PM IST",
+  "generated_at": "2026-12-20 11:54 UTC",
+  "generated_at_ist": "20 Dec 2026, 05:24 PM IST",
   "story_count": 30,
   "method": "RSS (Google News + Bollywood trade/Hollywood outlets + official studio/label YouTube trailer uploads) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
+    {
+      "id": "jeetendra-says-doctor-warned-he-could-have-died-in-two-month",
+      "headline": "Jeetendra says doctor warned he could have died in two months if he hadn’t quit drinking, recalls how Ektaa Kapoor helped him",
+      "summary": "",
+      "date": "2026-12-20",
+      "topics": [
+        "bollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/jeetendra-says-doctor-warned-he-could-have-died-in-two-months-if-he-hadn-t-quit-drinking-recalls-how-ektaa-kapoor-helped-him-101797764245843.html"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/jeetendra-reveals-he-would-have-died-within-two-months-had-he-continued-drinking-i-wouldnt-have-survived/articleshow/136893233.cms"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-20T17:02:11+05:30",
+      "brief": "Jeetendra says doctor warned he could have died in two months if he hadn’t quit drinking, recalls how Ektaa Kapoor helped him. A Bollywood story. Covered by Hindustan Times and Times of India.",
+      "image_credit": "Hindustan Times",
+      "image": "images/jeetendra-says-doctor-warned-he-could-have-died-in-two-month.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "avengers-doomsday-final-advance-booking-marvel-s-film-emerge",
       "headline": "Avengers Doomsday Final Advance Booking: Marvel's film emerges first film to sell over 1 million tickets in National Chains, set for HISTORIC opening",
@@ -129,19 +159,9 @@
           "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-advance-booking-robert-downey-jr-film-crosses-rs-200-cr-in-india-three-days-before-release-11004656/"
         },
         {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-advance-booking-marvel-film-crosses-rs-190-crore-in-india-pre-sales-11003966/"
-        },
-        {
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/entertainment/bollywood/king-trailer-lights-up-burj-khalifa-cast-descends-on-dubai-shah-rukh-khan-strikes-his-signature-pose-suhana-khan-abhishek-bachchan-jaideep-ahlawat-101797733644856.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-3-marvel-film-beats-the-odyssey-avatar-3-lifetime-collections-in-india-earns-274-crore-101797693095176.html"
         },
         {
           "outlet": "Hindustan Times",
@@ -162,11 +182,6 @@
           "outlet": "Koimoi",
           "type": "news",
           "url": "https://www.koimoi.com/box-office/avengers-doomsday-china-box-office-crosses-100m-in-just-4-days-becomes-2nd-highest-grossing-post-covid-comic-book-movie/"
-        },
-        {
-          "outlet": "Koimoi",
-          "type": "news",
-          "url": "https://www.koimoi.com/box-office/athimanoharam-box-office-day-1-advance-crosses-2-4-crore-aims-to-surpass-thudarum-opening-with-pre-sales/"
         },
         {
           "outlet": "PINKVILLA",
@@ -224,19 +239,14 @@
           "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-box-office-day-1-robert-downey-jrs-film-nears-rs-100-cr-competes-with-baahubali-2-11006197/"
         },
         {
-          "outlet": "Koimoi",
+          "outlet": "Hindustan Times",
           "type": "news",
-          "url": "https://www.koimoi.com/box-office/king-box-office-day-1-advance-booking-4-days-to-go-records-bollywoods-6th-best-opening-day-pre-sales-of-2026/"
+          "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-3-marvel-film-beats-the-odyssey-avatar-3-lifetime-collections-in-india-earns-274-crore-101797693095176.html"
         },
         {
           "outlet": "Koimoi",
           "type": "news",
           "url": "https://www.koimoi.com/box-office/avengers-doomsday-box-office-makes-history-with-all-time-biggest-opening-day-in-north-america-storms-past-500m-worldwide/"
-        },
-        {
-          "outlet": "Koimoi",
-          "type": "news",
-          "url": "https://www.koimoi.com/box-office/king-north-america-box-office-42k-tickets-booked-for-premieres-opening-day-beats-day-1-pre-sales-of-pathaan-in-usa/"
         },
         {
           "outlet": "The Indian Express",
@@ -252,16 +262,6 @@
           "outlet": "Koimoi",
           "type": "news",
           "url": "https://www.koimoi.com/entertainment-news/avengers-doomsday-japan-box-office-russo-brothers-helmed-registers-3rd-biggest-opening-day-for-the-mcu-post-covid/"
-        },
-        {
-          "outlet": "Koimoi",
-          "type": "news",
-          "url": "https://www.koimoi.com/box-office/dada-north-america-box-office-crosses-200k-but-can-balakrishna-break-into-his-top-5-premieres/"
-        },
-        {
-          "outlet": "Koimoi",
-          "type": "news",
-          "url": "https://www.koimoi.com/box-office/dune-3-north-america-box-office-beats-its-predecessors-opening-day-haul-sets-new-franchise-record/"
         },
         {
           "outlet": "PINKVILLA",
@@ -372,6 +372,16 @@
         {
           "outlet": "The Indian Express",
           "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/tamil/bigg-boss-tamil-10-finale-winner-live-updates-vote-result-vijay-sethupathi-11013357/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/tamil/bigg-boss-tamil-10-winner-is-lakshmi-priya-reveals-screen-poll-11012864/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
           "url": "https://indianexpress.com/article/entertainment/telugu/bigg-boss-telugu-10-winner-is-thrigun-reveals-screen-poll-11012835/"
         },
         {
@@ -417,11 +427,6 @@
         {
           "outlet": "The Indian Express",
           "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/tamil/bigg-boss-tamil-10-winner-is-lakshmi-priya-reveals-screen-poll-11012864/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
           "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-grand-finale-live-streaming-when-where-to-watch-tv-telecast-11010253/"
         },
         {
@@ -443,11 +448,6 @@
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/entertainment/tv/bigg-boss-20-grand-finale-when-and-where-to-watch-salman-khan-show-top-5-finalists-prize-money-guest-list-qazi-touqeer-scoutop-arishfa-kan-gullu-101797682643429.html"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/tamil/bigg-boss-tamil-10-finale-winner-live-updates-vote-result-vijay-sethupathi-11013357/"
         }
       ],
       "source_count": 2,
@@ -456,7 +456,6 @@
       "official_source": false,
       "published_at": "2026-12-20T16:05:55+05:30",
       "brief": "Bigg Boss Telugu Season 10 Winner LIVE Updates: Thrigun, Mukesh, Debjani, Naresh, Ramakrishna in the race for trophy; Nagarjuna to announce winner tonight. Covered by The Indian Express and Hindustan Times.",
-      "image_credit": "The Indian Express",
       "image": "images/bigg-boss-telugu-season-10-winner-live-updates-thrigun-mukes.jpg",
       "image_kind": "photo"
     },
@@ -532,7 +531,6 @@
       "official_source": false,
       "published_at": "2026-12-20T15:44:39+05:30",
       "brief": "Rakesh Roshan calls Hrithik Roshan ‘untouchable’ as an actor, says he is not getting opportunities. A Bollywood story. Covered by The Indian Express and Hindustan Times.",
-      "image_credit": "The Indian Express",
       "image": "images/rakesh-roshan-calls-hrithik-roshan-untouchable-as-an-actor-s.jpg",
       "image_kind": "photo"
     },
@@ -1240,7 +1238,7 @@
       "published_at": "2026-12-19T14:00:00+05:30",
       "brief": "Love, Scam Aur Dhokha - The Sukesh Chandrashekhar Story | Official Trailer. A Bollywood story. So far carried by Netflix India.",
       "image": "images/love-scam-aur-dhokha-the-sukesh-chandrashekhar-story-officia.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "photo"
     },
     {
       "id": "dune-part-three-s-china-release-in-hot-water-screenings-canc",
@@ -1328,7 +1326,6 @@
       "official_source": true,
       "published_at": "2026-12-18T16:28:08+05:30",
       "brief": "Adhure Hum Adhure Tum trailer: Imran Khan, Bhumi Pednekar and Gurfateh get caught in a messy love triangle. A Bollywood story. Covered by The Indian Express and Netflix India.",
-      "image_credit": "The Indian Express",
       "image": "images/adhure-hum-adhure-tum-trailer-imran-khan-bhumi-pednekar-and-.jpg",
       "image_kind": "photo"
     },
@@ -1359,36 +1356,6 @@
       "published_at": "2026-12-17T18:15:52+05:30",
       "brief": "Salman Khan highly praises Rajinikanth at film festival in Kolkata; Calls Thalaivar ‘one of the nicest humans’. A Bollywood story. Covered by PINKVILLA and The Indian Express.",
       "image": "images/salman-khan-highly-praises-rajinikanth-at-film-festival-in-k.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "pxjm-prabhas-to-star-in-vision-of-scene-director-jithu-madha",
-      "headline": "PxJM: Prabhas to star in ‘vision’ of Scene director Jithu Madhavan as team announces new collaboration",
-      "summary": "",
-      "date": "2026-12-16",
-      "topics": [
-        "bollywood",
-        "celeb"
-      ],
-      "sources": [
-        {
-          "outlet": "PINKVILLA",
-          "type": "news",
-          "url": "https://www.pinkvilla.com/entertainment/south/pxjm-prabhas-to-star-in-vision-of-scene-director-jithu-madhavan-as-team-announces-new-collaboration-1406958"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/telugu/prabhas-teams-up-with-scene-director-jithu-madhavan-for-new-film-fauzi-gets-a-new-release-date-11008249/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-16T16:03:22+05:30",
-      "brief": "PxJM: Prabhas to star in ‘vision’ of Scene director Jithu Madhavan as team announces new collaboration. A Bollywood story. Covered by PINKVILLA and The Indian Express.",
-      "image": "images/pxjm-prabhas-to-star-in-vision-of-scene-director-jithu-madha.jpg",
       "image_kind": "photo"
     }
   ]
