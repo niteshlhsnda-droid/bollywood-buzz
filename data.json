@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-20 21:54 UTC",
-  "generated_at_ist": "21 Dec 2026, 03:24 AM IST",
+  "generated_at": "2026-12-20 22:24 UTC",
+  "generated_at_ist": "21 Dec 2026, 03:54 AM IST",
   "story_count": 33,
   "method": "RSS (Google News + Bollywood trade/Hollywood outlets + official studio/label YouTube trailer uploads) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
     {
-      "id": "timoth-e-chalamet-s-snl-rallying-cry-for-ai-guardrails-draws",
-      "headline": "Timothée Chalamet’s ‘SNL’ Rallying Cry For AI Guardrails Draws Praise From Elizabeth Warren, Chuck Schumer & More: “We Need To Rein In AI”",
+      "id": "rhobh-s-bozoma-saint-john-suffers-devastating-severe-injurie",
+      "headline": "‘RHOBH’s Bozoma Saint John Suffers “Devastating & Severe Injuries” In 3-Story Fall On Honeymoon",
       "summary": "",
       "date": "2026-12-20",
       "topics": [
-        "bollywood",
+        "celeb",
         "hollywood"
       ],
       "sources": [
         {
-          "outlet": "Variety",
+          "outlet": "The Hollywood Reporter",
           "type": "news",
-          "url": "https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724/"
+          "url": "https://www.hollywoodreporter.com/news/general-news/rhobh-bozoma-saint-john-injured-fall-honeymoon-hospital-1236781012/"
         },
         {
           "outlet": "Deadline",
           "type": "news",
-          "url": "https://deadline.com/2026/12/timothee-chalamet-snl-ai-guardrails-praise-1237255339/"
+          "url": "https://deadline.com/2026/12/rhobh-bozoma-saint-john-injuries-3-story-fall-honeymoon-1237255350/"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "official_source": false,
-      "published_at": "2026-12-21T03:09:37+05:30",
-      "brief": "Timothée Chalamet’s ‘SNL’ Rallying Cry For AI Guardrails Draws Praise From Elizabeth Warren, Chuck Schumer & More: “We Need To Rein In AI”. A Bollywood story. Covered by Variety and Deadline.",
-      "image_credit": "Variety",
-      "image": "images/timoth-e-chalamet-s-snl-rallying-cry-for-ai-guardrails-draws.jpg",
+      "published_at": "2026-12-21T03:51:39+05:30",
+      "brief": "‘RHOBH’s Bozoma Saint John Suffers “Devastating & Severe Injuries” In 3-Story Fall On Honeymoon. A celebrity story. Covered by The Hollywood Reporter and Deadline.",
+      "image_credit": "The Hollywood Reporter",
+      "image": "images/rhobh-s-bozoma-saint-john-suffers-devastating-severe-injurie.jpg",
       "image_kind": "photo"
     },
     {
@@ -133,6 +133,11 @@
         {
           "outlet": "Deadline",
           "type": "news",
+          "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
           "url": "https://deadline.com/2026/12/indie-film-box-office-the-debut-tops-one-million-dollars-1237255235/"
         },
         {
@@ -200,9 +205,39 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "official_source": false,
-      "published_at": "2026-12-21T01:52:12+05:30",
+      "published_at": "2026-12-21T03:30:12+05:30",
       "brief": "Avengers Doomsday Final Advance Booking: Marvel's film emerges first film to sell over 1 million tickets in National Chains, set for HISTORIC opening. Covered by 7 outlets, including Koimoi and PINKVILLA.",
       "image": "images/avengers-doomsday-final-advance-booking-marvel-s-film-emerge.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "timoth-e-chalamet-s-snl-rallying-cry-for-ai-guardrails-draws",
+      "headline": "Timothée Chalamet’s ‘SNL’ Rallying Cry For AI Guardrails Draws Praise From Elizabeth Warren, Chuck Schumer & More: “We Need To Rein In AI”",
+      "summary": "",
+      "date": "2026-12-20",
+      "topics": [
+        "bollywood",
+        "hollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/timothee-chalamet-snl-ai-guardrails-praise-1237255339/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-21T03:09:37+05:30",
+      "brief": "Timothée Chalamet’s ‘SNL’ Rallying Cry For AI Guardrails Draws Praise From Elizabeth Warren, Chuck Schumer & More: “We Need To Rein In AI”. A Bollywood story. Covered by Variety and Deadline.",
+      "image": "images/timoth-e-chalamet-s-snl-rallying-cry-for-ai-guardrails-draws.jpg",
       "image_kind": "photo"
     },
     {
@@ -419,36 +454,6 @@
       "published_at": "2026-12-21T01:15:09+05:30",
       "brief": "Bigg Boss 20 Winner: Yung DSA’s Total Fee Till Grand Finale. A Bollywood story. Covered by 3 outlets, including Koimoi and The Indian Express.",
       "image": "images/bigg-boss-20-winner-yung-dsa-s-total-fee-till-grand-finale-y.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "kat-dennings-says-a-studio-exec-oversaw-her-nick-norah-s-inf",
-      "headline": "Kat Dennings Says a Studio Exec Oversaw Her ‘Nick & Norah’s Infinite Playlist’ Costume Fitting to ‘Make Sure I Didn’t Look Too Fat’: ‘They Didn’t Want’ My ‘Upper Arms’ On Screen",
-      "summary": "",
-      "date": "2026-12-20",
-      "topics": [
-        "bollywood",
-        "hollywood"
-      ],
-      "sources": [
-        {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/kat-dennings-nick-norahs-infinite-playlist-studio-upper-arms-1236780815/"
-        },
-        {
-          "outlet": "Variety",
-          "type": "news",
-          "url": "https://variety.com/2026/film/news/kat-dennings-nick-norahs-infinite-playlist-costume-fat-1236980610/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-21T00:19:40+05:30",
-      "brief": "Kat Dennings Says a Studio Exec Oversaw Her ‘Nick & Norah’s Infinite Playlist’ Costume Fitting to ‘Make Sure I Didn’t Look Too Fat’: ‘They Didn’t Want’ My ‘Upper Arms’ On Screen. Covered by The Hollywood Reporter and Variety.",
-      "image": "images/kat-dennings-says-a-studio-exec-oversaw-her-nick-norah-s-inf.jpg",
       "image_kind": "photo"
     },
     {
