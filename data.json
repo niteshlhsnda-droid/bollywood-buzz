@@ -1,9 +1,82 @@
 {
-  "generated_at": "2026-12-21 18:57 UTC",
-  "generated_at_ist": "22 Dec 2026, 12:27 AM IST",
-  "story_count": 28,
+  "generated_at": "2026-12-21 19:27 UTC",
+  "generated_at_ist": "22 Dec 2026, 12:57 AM IST",
+  "story_count": 30,
   "method": "RSS (Google News + Bollywood trade/Hollywood outlets + official studio/label YouTube trailer uploads) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
+    {
+      "id": "dungeon-crawler-carl-to-become-franchise-as-nbcuniversal-set",
+      "headline": "‘Dungeon Crawler Carl’ To Become Franchise As NBCUniversal Sets Theatrical Movie Directed By Taika Waititi & Plans TV Universe Expansion",
+      "summary": "",
+      "date": "2026-12-21",
+      "topics": [
+        "bollywood",
+        "hollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/dungeon-crawler-carl-movie-taika-waititi-universal-series-1236781440/"
+        },
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/dungeon-crawler-carl-franchise-movie-taika-waititi-tv-shows-1237255842/"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "official_source": false,
+      "published_at": "2026-12-22T00:40:29+05:30",
+      "brief": "‘Dungeon Crawler Carl’ To Become Franchise As NBCUniversal Sets Theatrical Movie Directed By Taika Waititi & Plans TV Universe Expansion. A Bollywood story. Covered by 3 outlets, including The Hollywood Reporter and Variety.",
+      "image_credit": "The Hollywood Reporter",
+      "image": "images/dungeon-crawler-carl-to-become-franchise-as-nbcuniversal-set.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "titanique-universal-bleecker-street-ld-entertainment-acquire",
+      "headline": "‘Titanique’: Universal, Bleecker Street & LD Entertainment Acquire Screen Rights To Celine Dion-Soundtracked Musical Starring Melissa Barrera",
+      "summary": "",
+      "date": "2026-12-21",
+      "topics": [
+        "celeb",
+        "hollywood",
+        "music"
+      ],
+      "sources": [
+        {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/titanique-live-capture-film-london-performance-1236781353/"
+        },
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/2026/film/news/titanique-musical-live-capture-movie-universal-1236981538/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/titanique-universal-deal-celine-dion-melissa-barrera-1237255849/"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "official_source": false,
+      "published_at": "2026-12-22T00:33:15+05:30",
+      "brief": "‘Titanique’: Universal, Bleecker Street & LD Entertainment Acquire Screen Rights To Celine Dion-Soundtracked Musical Starring Melissa Barrera. Covered by 3 outlets, including The Hollywood Reporter and Variety.",
+      "image_credit": "The Hollywood Reporter",
+      "image": "images/titanique-universal-bleecker-street-ld-entertainment-acquire.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "robert-pattinson-s-primetime-sets-hbo-max-streaming-release-",
       "headline": "Robert Pattinson’s ‘Primetime’ Sets HBO Max Streaming Release Date",
@@ -31,7 +104,6 @@
       "official_source": false,
       "published_at": "2026-12-22T00:16:19+05:30",
       "brief": "Robert Pattinson’s ‘Primetime’ Sets HBO Max Streaming Release Date. A Bollywood story. Covered by Variety and Deadline.",
-      "image_credit": "Variety",
       "image": "images/robert-pattinson-s-primetime-sets-hbo-max-streaming-release-.jpg",
       "image_kind": "photo"
     },
