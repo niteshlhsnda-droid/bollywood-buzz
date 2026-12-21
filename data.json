@@ -1,9 +1,76 @@
 {
-  "generated_at": "2026-12-21 02:54 UTC",
-  "generated_at_ist": "21 Dec 2026, 08:24 AM IST",
-  "story_count": 32,
+  "generated_at": "2026-12-21 03:24 UTC",
+  "generated_at_ist": "21 Dec 2026, 08:54 AM IST",
+  "story_count": 31,
   "method": "RSS (Google News + Bollywood trade/Hollywood outlets + official studio/label YouTube trailer uploads) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
+    {
+      "id": "lance-henriksen-dies-millennium-aliens-right-stuff-actor-was",
+      "headline": "Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86",
+      "summary": "",
+      "date": "2026-12-21",
+      "topics": [
+        "celeb",
+        "hollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/lance-henriksen-dead-aliens-millennium-1236781165/"
+        },
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/2026/film/news/lance-henriksen-dead-aliens-millennium-1236981004/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414/"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "official_source": false,
+      "published_at": "2026-12-21T08:47:35+05:30",
+      "brief": "Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86. A celebrity story. Covered by 3 outlets, including The Hollywood Reporter and Variety.",
+      "image_credit": "The Hollywood Reporter",
+      "image": "images/lance-henriksen-dies-millennium-aliens-right-stuff-actor-was.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "the-chainsmokers-drew-taggart-hit-on-head-by-unauthorised-dr",
+      "headline": "The Chainsmokers' Drew Taggart hit on head by unauthorised drone during Gurugram concert, organisers apologise and launch investigation",
+      "summary": "",
+      "date": "2026-12-21",
+      "topics": [
+        "bollywood",
+        "music"
+      ],
+      "sources": [
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/entertainment/music/the-chainsmokers-drew-taggart-hit-on-head-by-unauthorised-drone-during-gurugram-concert-organisers-apologise-and-launch-investigation-101797819782096.html"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/entertainment/english/music/news/the-chainsmokers-lead-drew-taggart-calls-out-organisers-after-getting-hit-in-the-face-by-an-aerial-drone-i-cannot-believe-that-just-happened/articleshow/136908750.cms"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-21T08:38:18+05:30",
+      "brief": "The Chainsmokers' Drew Taggart hit on head by unauthorised drone during Gurugram concert, organisers apologise and launch investigation. A Bollywood story. Covered by Hindustan Times and Times of India.",
+      "image_credit": "Hindustan Times",
+      "image": "images/the-chainsmokers-drew-taggart-hit-on-head-by-unauthorised-dr.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "avengers-doomsday-final-advance-booking-marvel-s-film-emerge",
       "headline": "Avengers Doomsday Final Advance Booking: Marvel's film emerges first film to sell over 1 million tickets in National Chains, set for HISTORIC opening",
@@ -357,36 +424,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "kat-dennings-says-a-studio-exec-oversaw-her-nick-norah-s-inf",
-      "headline": "Kat Dennings Says a Studio Exec Oversaw Her ‘Nick & Norah’s Infinite Playlist’ Costume Fitting to ‘Make Sure I Didn’t Look Too Fat’: ‘They Didn’t Want’ My ‘Upper Arms’ On Screen",
-      "summary": "",
-      "date": "2026-12-21",
-      "topics": [
-        "bollywood",
-        "hollywood"
-      ],
-      "sources": [
-        {
-          "outlet": "Variety",
-          "type": "news",
-          "url": "https://variety.com/2026/film/news/kat-dennings-nick-norahs-infinite-playlist-costume-fat-1236980610/"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/kat-dennings-studio-executive-too-fat-1237255381/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-21T07:26:01+05:30",
-      "brief": "Kat Dennings Says a Studio Exec Oversaw Her ‘Nick & Norah’s Infinite Playlist’ Costume Fitting to ‘Make Sure I Didn’t Look Too Fat’: ‘They Didn’t Want’ My ‘Upper Arms’ On Screen. Covered by Variety and Deadline.",
-      "image": "images/kat-dennings-says-a-studio-exec-oversaw-her-nick-norah-s-inf.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "maatrubhumi-and-eetha-box-office-collection-day-12-highlight",
       "headline": "Maatrubhumi and Eetha box office collection day 12 Highlights: Shraddha Kapoor-starrer earns Rs 129.6 cr worldwide; Salman Khan’s film finally crosses Rs 50 cr mark",
       "summary": "",
@@ -411,11 +448,6 @@
           "outlet": "The Indian Express",
           "type": "news",
           "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khan-called-shraddha-kapoor-laxman-utekar-responds-as-eetha-earns-2x-of-maatrubhumi-11005015/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/bollywood/salman-maatrubhumi-shraddha-eetha-box-office-collection-day-10-live-updates-11004543/"
         },
         {
           "outlet": "Times of India",
@@ -547,35 +579,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "young-sheldon-workers-are-driving-ubers-and-losing-their-ins",
-      "headline": "‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’",
-      "summary": "",
-      "date": "2026-12-21",
-      "topics": [
-        "hollywood"
-      ],
-      "sources": [
-        {
-          "outlet": "Variety",
-          "type": "news",
-          "url": "https://variety.com/2026/tv/news/young-sheldon-losing-insurance-hollywoods-production-exodus-1236980801/"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/annie-potts-why-govt-not-helping-more-production-exodus-1237255299/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-21T05:49:47+05:30",
-      "brief": "‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’. Covered by Variety and Deadline.",
-      "image": "images/young-sheldon-workers-are-driving-ubers-and-losing-their-ins.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "avengers-doomsday-ending-explained-why-is-doom-hellbent-on-e",
       "headline": "Avengers: Doomsday Ending Explained: Why is Doom Hellbent on Ending Multiverse and How Will it Lead to Secret Wars? Find Out",
       "summary": "",
@@ -680,36 +683,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "colman-domingo-praises-kenan-thompson-s-snl-impression-of-hi",
-      "headline": "Colman Domingo Praises Kenan Thompson’s ‘SNL’ Impression Of Him: “Beyond Honored & Tickled”",
-      "summary": "",
-      "date": "2026-12-20",
-      "topics": [
-        "bollywood",
-        "hollywood"
-      ],
-      "sources": [
-        {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/colman-domingo-reacts-kenan-thompson-snl-impression-1236780962/"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/colman-domingo-praises-kenan-thompson-snl-impression-1237255251/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-21T01:17:50+05:30",
-      "brief": "Colman Domingo Praises Kenan Thompson’s ‘SNL’ Impression Of Him: “Beyond Honored & Tickled”. A Bollywood story. Covered by The Hollywood Reporter and Deadline.",
-      "image": "images/colman-domingo-praises-kenan-thompson-s-snl-impression-of-hi.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "shah-rukh-khan-s-king-beats-salman-khan-s-maatrubhumi-s-open",
       "headline": "Shah Rukh Khan's King beats Salman Khan's Maatrubhumi's opening day haul with just advance bookings, surpasses Dhurandhar 4 days before release",
       "summary": "",
@@ -718,7 +691,6 @@
         "bollywood",
         "box-office",
         "celeb",
-        "hollywood",
         "music",
         "trailer"
       ],
@@ -832,16 +804,6 @@
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/entertainment/bollywood/king-trailer-lights-up-burj-khalifa-cast-descends-on-dubai-shah-rukh-khan-strikes-his-signature-pose-suhana-khan-abhishek-bachchan-jaideep-ahlawat-101797733644856.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/entertainment/bollywood/shah-rukh-khan-says-he-does-not-fear-king-clashing-at-the-box-office-with-avengers-doomsday-wants-to-watch-film-with-fans-on-release-day-101797646850773.html"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-addresses-king-clash-with-avengers-doomsday-11011404/"
         }
       ],
       "source_count": 4,
