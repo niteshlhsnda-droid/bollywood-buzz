@@ -1,9 +1,107 @@
 {
-  "generated_at": "2026-12-21 19:57 UTC",
-  "generated_at_ist": "22 Dec 2026, 01:27 AM IST",
-  "story_count": 30,
+  "generated_at": "2026-12-21 20:27 UTC",
+  "generated_at_ist": "22 Dec 2026, 01:57 AM IST",
+  "story_count": 32,
   "method": "RSS (Google News + Bollywood trade/Hollywood outlets + official studio/label YouTube trailer uploads) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
+    {
+      "id": "frankie-valli-s-cause-of-death-revealed",
+      "headline": "Frankie Valli’s Cause of Death Revealed",
+      "summary": "",
+      "date": "2026-12-21",
+      "topics": [
+        "bollywood",
+        "hollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/2026/music/news/frankie-valli-cause-of-death-1236981648/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/frankie-valli-cause-of-death-1237255942/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-22T01:54:18+05:30",
+      "brief": "Frankie Valli’s Cause of Death Revealed. A Bollywood story. Covered by Variety and Deadline.",
+      "image_credit": "Variety",
+      "image": "images/frankie-valli-s-cause-of-death-revealed.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "skydance-s-makan-delrahim-sets-legal-leadership-team-says-to",
+      "headline": "Skydance’s Makan Delrahim Sets Legal Leadership Team, Says ‘Top Priority’ Will Be ‘Incorporating AI Into Our Work’",
+      "summary": "",
+      "date": "2026-12-21",
+      "topics": [
+        "bollywood",
+        "hollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/2026/tv/news/skydance-legal-leadership-team-ai-makan-delrahim-1236981627/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/skydance-legal-chief-makan-delrahim-unveils-senior-leadership-team-1237255893/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-22T01:37:47+05:30",
+      "brief": "Skydance’s Makan Delrahim Sets Legal Leadership Team, Says ‘Top Priority’ Will Be ‘Incorporating AI Into Our Work’. A Bollywood story. Covered by Variety and Deadline.",
+      "image_credit": "Variety",
+      "image": "images/skydance-s-makan-delrahim-sets-legal-leadership-team-says-to.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "family-guy-bob-s-burgers-and-american-dad-set-2027-release-d",
+      "headline": "‘Family Guy,’ ‘Bob’s Burgers’ and ‘American Dad’ Set 2027 Release Dates on Fox After Skipping Fall",
+      "summary": "",
+      "date": "2026-12-21",
+      "topics": [
+        "bollywood",
+        "hollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/family-guy-bobs-burgers-american-dad-2027-premiere-dates-1236781500/"
+        },
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/2026/tv/news/family-guy-bobs-burgers-american-dad-2027-release-dates-1236981624/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/fox-winter-release-dates-family-guy-bobs-burgers-1237255885/"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "official_source": false,
+      "published_at": "2026-12-22T01:30:00+05:30",
+      "brief": "‘Family Guy,’ ‘Bob’s Burgers’ and ‘American Dad’ Set 2027 Release Dates on Fox After Skipping Fall. A Bollywood story. Covered by 3 outlets, including The Hollywood Reporter and Variety.",
+      "image_credit": "The Hollywood Reporter",
+      "image": "images/family-guy-bob-s-burgers-and-american-dad-set-2027-release-d.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "dungeon-crawler-carl-to-become-franchise-as-nbcuniversal-set",
       "headline": "‘Dungeon Crawler Carl’ To Become Franchise As NBCUniversal Sets Theatrical Movie Directed By Taika Waititi & Plans TV Universe Expansion",
@@ -51,11 +149,6 @@
       ],
       "sources": [
         {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/titanique-live-capture-film-london-performance-1236781353/"
-        },
-        {
           "outlet": "Variety",
           "type": "news",
           "url": "https://variety.com/2026/film/news/titanique-musical-live-capture-movie-universal-1236981538/"
@@ -66,12 +159,12 @@
           "url": "https://deadline.com/2026/12/titanique-universal-deal-celine-dion-melissa-barrera-1237255849/"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "official_source": false,
       "published_at": "2026-12-22T00:33:15+05:30",
-      "brief": "‘Titanique’: Universal, Bleecker Street & LD Entertainment Acquire Screen Rights To Celine Dion-Soundtracked Musical Starring Melissa Barrera. Covered by 3 outlets, including The Hollywood Reporter and Variety.",
+      "brief": "‘Titanique’: Universal, Bleecker Street & LD Entertainment Acquire Screen Rights To Celine Dion-Soundtracked Musical Starring Melissa Barrera. Covered by Variety and Deadline.",
       "image": "images/titanique-universal-bleecker-street-ld-entertainment-acquire.jpg",
       "image_kind": "photo"
     },
@@ -211,36 +304,6 @@
       "published_at": "2026-12-22T00:10:17+05:30",
       "brief": "Shah Rukh Khan's King beats Salman Khan's Maatrubhumi's opening day haul with just advance bookings, surpasses Dhurandhar 4 days before release. Covered by 3 outlets, including PINKVILLA and The Indian Express.",
       "image": "images/shah-rukh-khan-s-king-beats-salman-khan-s-maatrubhumi-s-open.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "luke-kirby-to-headline-bannerman-five-others-cast-in-spy-dra",
-      "headline": "Luke Kirby To Headline ‘Bannerman’, Five Others Cast In Spy Drama Series For AMC & Netflix",
-      "summary": "",
-      "date": "2026-12-21",
-      "topics": [
-        "hollywood",
-        "ott"
-      ],
-      "sources": [
-        {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/luke-kirby-bannerman-amc-netflix-1236781420/"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/luke-kirby-star-bannerman-amc-netflix-geoffrey-arend-1237254727/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-21T23:28:58+05:30",
-      "brief": "Luke Kirby To Headline ‘Bannerman’, Five Others Cast In Spy Drama Series For AMC & Netflix. A Hollywood story. Covered by The Hollywood Reporter and Deadline.",
-      "image": "images/luke-kirby-to-headline-bannerman-five-others-cast-in-spy-dra.jpg",
       "image_kind": "photo"
     },
     {
