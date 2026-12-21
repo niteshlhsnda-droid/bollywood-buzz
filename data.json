@@ -1,9 +1,71 @@
 {
-  "generated_at": "2026-12-21 17:27 UTC",
-  "generated_at_ist": "21 Dec 2026, 10:57 PM IST",
-  "story_count": 27,
+  "generated_at": "2026-12-21 17:57 UTC",
+  "generated_at_ist": "21 Dec 2026, 11:27 PM IST",
+  "story_count": 28,
   "method": "RSS (Google News + Bollywood trade/Hollywood outlets + official studio/label YouTube trailer uploads) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
+    {
+      "id": "photos-bhumi-pednekar-imran-khan-and-gurfateh-pirzada-snappe",
+      "headline": "Photos: Bhumi Pednekar, Imran Khan and Gurfateh Pirzada snapped promoting Adhure Hum Adhure Tum at Gigi restaurant in Bandra",
+      "summary": "",
+      "date": "2026-12-21",
+      "topics": [
+        "bollywood",
+        "trailer"
+      ],
+      "sources": [
+        {
+          "outlet": "Bollywood Hungama",
+          "type": "news",
+          "url": "https://www.bollywoodhungama.com/news/parties-and-events/photos-bhumi-pednekar-imran-khan-and-gurfateh-pirzada-snapped-promoting-adhure-hum-adhure-tum-at-gigi-restaurant-in-bandra/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/adhure-hum-adhure-tum-trailer-imran-khan-bhumi-pednekar-gurfateh-pirzada-11011484/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-21T23:27:21+05:30",
+      "brief": "Photos: Bhumi Pednekar, Imran Khan and Gurfateh Pirzada snapped promoting Adhure Hum Adhure Tum at Gigi restaurant in Bandra. A Bollywood story. Covered by Bollywood Hungama and The Indian Express.",
+      "image_credit": "Bollywood Hungama",
+      "image": "images/photos-bhumi-pednekar-imran-khan-and-gurfateh-pirzada-snappe.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "tiger-woods-tmrw-sports-valued-at-1-2-billion-in-new-funding",
+      "headline": "Tiger Woods TMRW Sports Valued At $1.2 Billion In New Funding Round",
+      "summary": "",
+      "date": "2026-12-21",
+      "topics": [
+        "bollywood",
+        "hollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/business/business-news/tiger-woods-tmrw-sports-raises-money-billion-valuation-1236781275/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/tiger-woods-tmrw-sports-valuation-doubles-new-funding-round-1237255726/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-21T23:03:41+05:30",
+      "brief": "Tiger Woods TMRW Sports Valued At $1.2 Billion In New Funding Round. A Bollywood story. Covered by The Hollywood Reporter and Deadline.",
+      "image_credit": "The Hollywood Reporter",
+      "image": "images/tiger-woods-tmrw-sports-valued-at-1-2-billion-in-new-funding.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "maatrubhumi-and-eetha-box-office-collection-day-12-highlight",
       "headline": "Maatrubhumi and Eetha box office collection day 12 Highlights: Shraddha Kapoor-starrer earns Rs 129.6 cr worldwide; Salman Khan’s film finally crosses Rs 50 cr mark",
@@ -192,11 +254,6 @@
           "url": "https://www.pinkvilla.com/entertainment/box-office/dune-part-3-opening-day-box-office-timothee-chalamet-and-zendaya-starrer-debuts-with-rs-6-50-crore-on-day-1-1407017"
         },
         {
-          "outlet": "PINKVILLA",
-          "type": "news",
-          "url": "https://www.pinkvilla.com/entertainment/box-office/dune-part-3-box-office-collections-timothee-chalamet-and-zendaya-starrer-fetches-rs-3-15-crore-in-thursday-previews-1406983"
-        },
-        {
           "outlet": "The Indian Express",
           "type": "news",
           "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-box-office-collection-day-1-early-report-rs-281-crore-11010110/"
@@ -263,7 +320,6 @@
       "official_source": false,
       "published_at": "2026-12-21T21:14:31+05:30",
       "brief": "Aakasamlo Oka Tara OTT Release: When and where to watch Dulquer Salmaan, Satvika Veeravalli’s drama film online. A Bollywood story. Covered by PINKVILLA and Hindustan Times.",
-      "image_credit": "PINKVILLA",
       "image": "images/aakasamlo-oka-tara-ott-release-when-and-where-to-watch-dulqu.jpg",
       "image_kind": "photo"
     },
@@ -560,38 +616,7 @@
       "official_source": false,
       "published_at": "2026-12-21T19:51:18+05:30",
       "brief": "Bigg Boss Telugu season 10 winner Mukesh Gowda thanks fans, calls victory a 'once-in-a-lifetime moment' in first post after lifting the trophy. Covered by 3 outlets, including PINKVILLA and The Indian Express.",
-      "image_credit": "PINKVILLA",
       "image": "images/bigg-boss-telugu-season-10-winner-mukesh-gowda-thanks-fans-c.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "make-up-artists-hair-stylists-guild-awards-michael-leads-fil",
-      "headline": "Make-Up Artists & Hair Stylists Guild Awards: ‘Michael’ Leads Film Nominees As ‘SNL’ & ‘Dancing With The Stars’ Top TV",
-      "summary": "",
-      "date": "2026-12-21",
-      "topics": [
-        "celeb",
-        "hollywood"
-      ],
-      "sources": [
-        {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/2027-makeup-artists-hairstylists-guild-awards-nominations-1236781001/"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/make-up-artists-hair-stylists-guild-awards-2027-nominations-1237254771/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-21T19:30:00+05:30",
-      "brief": "Make-Up Artists & Hair Stylists Guild Awards: ‘Michael’ Leads Film Nominees As ‘SNL’ & ‘Dancing With The Stars’ Top TV. A celebrity story. Covered by The Hollywood Reporter and Deadline.",
-      "image": "images/make-up-artists-hair-stylists-guild-awards-michael-leads-fil.jpg",
       "image_kind": "photo"
     },
     {
@@ -825,7 +850,6 @@
       "official_source": false,
       "published_at": "2026-12-21T16:36:54+05:30",
       "brief": "Saiyaara stars Aneet Padda, Ahaan Panday’s next film with Mohit Suri to release in December 2027. A Bollywood story. Covered by The Indian Express and Hindustan Times.",
-      "image_credit": "The Indian Express",
       "image": "images/saiyaara-stars-aneet-padda-ahaan-panday-s-next-film-with-moh.jpg",
       "image_kind": "photo"
     },
@@ -893,7 +917,6 @@
       "official_source": true,
       "published_at": "2026-12-21T15:39:51+05:30",
       "brief": "Pushpak Vimaan trailer: Sudip Sharma swaps grit for laughs with Barun Sobti, Jaideep Ahlawat and Abhishek Banerjee. A Bollywood story. Covered by 3 outlets, including The Indian Express and Hindustan Times.",
-      "image_credit": "The Indian Express",
       "image": "images/pushpak-vimaan-trailer-sudip-sharma-swaps-grit-for-laughs-wi.jpg",
       "image_kind": "photo"
     },
