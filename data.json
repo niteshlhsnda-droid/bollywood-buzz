@@ -1,9 +1,40 @@
 {
-  "generated_at": "2026-12-21 17:57 UTC",
-  "generated_at_ist": "21 Dec 2026, 11:27 PM IST",
+  "generated_at": "2026-12-21 18:27 UTC",
+  "generated_at_ist": "21 Dec 2026, 11:57 PM IST",
   "story_count": 28,
   "method": "RSS (Google News + Bollywood trade/Hollywood outlets + official studio/label YouTube trailer uploads) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
+    {
+      "id": "luke-kirby-to-headline-bannerman-five-others-cast-in-spy-dra",
+      "headline": "Luke Kirby To Headline ‘Bannerman’, Five Others Cast In Spy Drama Series For AMC & Netflix",
+      "summary": "",
+      "date": "2026-12-21",
+      "topics": [
+        "hollywood",
+        "ott"
+      ],
+      "sources": [
+        {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/luke-kirby-bannerman-amc-netflix-1236781420/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/luke-kirby-star-bannerman-amc-netflix-geoffrey-arend-1237254727/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-21T23:28:58+05:30",
+      "brief": "Luke Kirby To Headline ‘Bannerman’, Five Others Cast In Spy Drama Series For AMC & Netflix. A Hollywood story. Covered by The Hollywood Reporter and Deadline.",
+      "image_credit": "The Hollywood Reporter",
+      "image": "images/luke-kirby-to-headline-bannerman-five-others-cast-in-spy-dra.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "photos-bhumi-pednekar-imran-khan-and-gurfateh-pirzada-snappe",
       "headline": "Photos: Bhumi Pednekar, Imran Khan and Gurfateh Pirzada snapped promoting Adhure Hum Adhure Tum at Gigi restaurant in Bandra",
@@ -31,39 +62,7 @@
       "official_source": false,
       "published_at": "2026-12-21T23:27:21+05:30",
       "brief": "Photos: Bhumi Pednekar, Imran Khan and Gurfateh Pirzada snapped promoting Adhure Hum Adhure Tum at Gigi restaurant in Bandra. A Bollywood story. Covered by Bollywood Hungama and The Indian Express.",
-      "image_credit": "Bollywood Hungama",
       "image": "images/photos-bhumi-pednekar-imran-khan-and-gurfateh-pirzada-snappe.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "tiger-woods-tmrw-sports-valued-at-1-2-billion-in-new-funding",
-      "headline": "Tiger Woods TMRW Sports Valued At $1.2 Billion In New Funding Round",
-      "summary": "",
-      "date": "2026-12-21",
-      "topics": [
-        "bollywood",
-        "hollywood"
-      ],
-      "sources": [
-        {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/business/business-news/tiger-woods-tmrw-sports-raises-money-billion-valuation-1236781275/"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/tiger-woods-tmrw-sports-valuation-doubles-new-funding-round-1237255726/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-21T23:03:41+05:30",
-      "brief": "Tiger Woods TMRW Sports Valued At $1.2 Billion In New Funding Round. A Bollywood story. Covered by The Hollywood Reporter and Deadline.",
-      "image_credit": "The Hollywood Reporter",
-      "image": "images/tiger-woods-tmrw-sports-valued-at-1-2-billion-in-new-funding.jpg",
       "image_kind": "photo"
     },
     {
@@ -229,11 +228,6 @@
           "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-scores-975-million-worldwide-gets-2nd-biggest-opening-after-endgame-despite-poor-reviews-as-dune-part-three-earns-181-million-101797823716988.html"
         },
         {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/"
-        },
-        {
           "outlet": "PINKVILLA",
           "type": "news",
           "url": "https://www.pinkvilla.com/entertainment/box-office/dune-part-3-opening-weekend-box-office-collections-timothee-chalamet-and-zendaya-starrer-collects-rs-27-crore-in-3-days-including-previews-1407044"
@@ -267,19 +261,14 @@
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/entertainment/hollywood/dune-part-three-box-office-collection-day-3-timoth-e-chalamet-and-robert-pattinsons-sci-fi-saga-shows-no-growth-on-first-sunday-crosses-24-crore-101797775414981.html"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/"
         }
       ],
-      "source_count": 6,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "official_source": false,
       "published_at": "2026-12-21T22:17:40+05:30",
-      "brief": "Maatrubhumi and Eetha box office collection day 12 Highlights: Shraddha Kapoor-starrer earns Rs 129.6 cr worldwide; Salman Khan’s film finally crosses Rs 50 cr mark. Covered by 6 outlets, including Koimoi and Times of India.",
+      "brief": "Maatrubhumi and Eetha box office collection day 12 Highlights: Shraddha Kapoor-starrer earns Rs 129.6 cr worldwide; Salman Khan’s film finally crosses Rs 50 cr mark. Covered by 5 outlets, including Koimoi and Times of India.",
       "image": "images/maatrubhumi-and-eetha-box-office-collection-day-12-highlight.jpg",
       "image_kind": "photo"
     },
