@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21 02:24 UTC",
-  "generated_at_ist": "21 Dec 2026, 07:54 AM IST",
-  "story_count": 33,
+  "generated_at": "2026-12-21 02:54 UTC",
+  "generated_at_ist": "21 Dec 2026, 08:24 AM IST",
+  "story_count": 32,
   "method": "RSS (Google News + Bollywood trade/Hollywood outlets + official studio/label YouTube trailer uploads) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
     {
@@ -96,11 +96,6 @@
           "url": "https://www.hollywoodreporter.com/lists/avengers-doomsday-character-deaths-who-died/"
         },
         {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-record-opening-spider-man-dune-1236780889/"
-        },
-        {
           "outlet": "Variety",
           "type": "news",
           "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/"
@@ -139,6 +134,11 @@
           "outlet": "PINKVILLA",
           "type": "news",
           "url": "https://www.pinkvilla.com/entertainment/box-office/avengers-doomsday-box-office-collections-marvel-superhero-epic-soars-to-rs-322-cr-in-three-days-in-india-1407026"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/opinion-entertainment/avengers-doomsday-marvel-does-not-practice-what-it-preaches-about-grief-11013668/"
         },
         {
           "outlet": "The Indian Express",
@@ -195,9 +195,165 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "official_source": false,
-      "published_at": "2026-12-21T07:30:39+05:30",
+      "published_at": "2026-12-21T07:58:24+05:30",
       "brief": "Avengers Doomsday Final Advance Booking: Marvel's film emerges first film to sell over 1 million tickets in National Chains, set for HISTORIC opening. Covered by 8 outlets, including Koimoi and PINKVILLA.",
       "image": "images/avengers-doomsday-final-advance-booking-marvel-s-film-emerge.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "bigg-boss-20-winner-yung-dsa-s-total-fee-till-grand-finale-y",
+      "headline": "Bigg Boss 20 Winner: Yung DSA’s Total Fee Till Grand Finale – Youngest Winner Of The Show Is The Lowest-Paid Finalist Of This Season!",
+      "summary": "",
+      "date": "2026-12-21",
+      "topics": [
+        "bollywood",
+        "celeb",
+        "tv"
+      ],
+      "sources": [
+        {
+          "outlet": "Koimoi",
+          "type": "news",
+          "url": "https://www.koimoi.com/bigg-boss/bigg-boss-20-1st-runner-up-qazi-touqeers-total-earnings-till-grand-finale-166-higher-than-bb20-winner-yung-dsa/"
+        },
+        {
+          "outlet": "Koimoi",
+          "type": "news",
+          "url": "https://www.koimoi.com/bigg-boss/bigg-boss-20-winner-yung-dsas-total-fee-till-grand-finale-youngest-winner-of-the-show-is-the-lowest-paid-finalist-of-this-season/"
+        },
+        {
+          "outlet": "Koimoi",
+          "type": "news",
+          "url": "https://www.koimoi.com/bigg-boss/bigg-boss-20-2nd-runner-up-scout-ops-total-fee-till-grand-finale-200-higher-than-prize-money-highest-paid-finalist-of-the-show/"
+        },
+        {
+          "outlet": "Koimoi",
+          "type": "news",
+          "url": "https://www.koimoi.com/bigg-boss/bigg-boss-20-3rd-runner-up-gullus-total-fee-till-grand-finale-1-6x-higher-than-last-seasons-3rd-runner-up-tanya-mittal/"
+        },
+        {
+          "outlet": "Koimoi",
+          "type": "news",
+          "url": "https://www.koimoi.com/bigg-boss/bigg-boss-20-4th-runner-up-arishfa-khans-total-fee-till-grand-finale-95-higher-than-prize-money-of-salman-khans-show/"
+        },
+        {
+          "outlet": "Koimoi",
+          "type": "news",
+          "url": "https://www.koimoi.com/bigg-boss/bigg-boss-20-grand-finale-yung-dsa-lifts-the-trophy-beating-qazi-touqeer-finishes-a-massive-season-with-12-25-billion-votes/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-winner-is-yung-dsa-qazi-touqeer-is-runner-up-11013348/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/tamil/bigg-boss-tamil-10-winner-ttf-vasan-wins-vijay-sethupathi-hosted-show-jason-kaushi-is-runner-up-11013954/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/telugu/bigg-boss-telugu-10-finale-winner-live-updates-vote-result-nagarjuna-11013398/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/tamil/bigg-boss-tamil-10-finale-winner-live-updates-vote-result-vijay-sethupathi-11013357/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-finale-winner-live-updates-vote-results-salman-khan-11011677/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/telugu/bigg-boss-telugu-10-winner-is-thrigun-reveals-screen-poll-11012835/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-winner-is-qazi-touqeer-says-screen-poll-11011567/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-finale-date-time-finalists-prize-money-guests-11009658/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/television/arijit-singh-supports-qazi-touqeer-bigg-boss-20-grand-finale-youre-a-winner-11007693/"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/entertainment/tv/yung-dsa-22-becomes-the-youngest-winner-ever-as-he-beats-qazi-touqeer-to-lift-bigg-boss-20s-trophy-101797790163690.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/entertainment/tv/bigg-boss-20-winner-live-updates-grand-finale-salman-khan-prize-money-top-5-finalists-qazi-touqeer-scoutop-gullu-arishfa-101797759335053.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/entertainment/tv/bigg-boss-20-finale-prediction-qazi-touqeer-and-scoutop-set-to-beat-arishfa-khan-gullu-and-yung-dsa-to-enter-top-2-101797743515436.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/entertainment/tv/bigg-boss-20-finale-ht-readers-pick-qazi-touqeer-to-win-with-over-half-the-votes-scoutop-comes-second-gullu-yungdsa-101797747353731.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/entertainment/tv/bigg-boss-20-grand-finale-when-and-where-to-watch-salman-khan-show-top-5-finalists-prize-money-guest-list-qazi-touqeer-scoutop-arishfa-kan-gullu-101797682643429.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/entertainment/tv/bigg-boss-20-finale-how-digital-creators-and-reality-show-stars-eclipsed-tv-actors-this-season-101797681171184.html"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/opinion-entertainment/qazi-touqeer-was-a-rockstar-in-2005-bigg-boss-20-showed-us-he-still-is-11014156/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/telugu/mukesh-gowda-wins-bigg-boss-telugu-season-10-thrigun-is-runner-up-11014141/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/tamil/bigg-boss-tamil-10-winner-is-lakshmi-priya-reveals-screen-poll-11012864/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-grand-finale-live-streaming-when-where-to-watch-tv-telecast-11010253/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-finale-voting-online-how-to-vote-voting-lines-closing-time-11008785/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-aamrapali-dubey-gets-evicted-days-before-grand-finale-11008870/"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "official_source": false,
+      "published_at": "2026-12-21T07:58:07+05:30",
+      "brief": "Bigg Boss 20 Winner: Yung DSA’s Total Fee Till Grand Finale. A Bollywood story. Covered by 3 outlets, including Koimoi and The Indian Express.",
+      "image": "images/bigg-boss-20-winner-yung-dsa-s-total-fee-till-grand-finale-y.jpg",
       "image_kind": "photo"
     },
     {
@@ -554,157 +710,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "bigg-boss-20-winner-yung-dsa-s-total-fee-till-grand-finale-y",
-      "headline": "Bigg Boss 20 Winner: Yung DSA’s Total Fee Till Grand Finale – Youngest Winner Of The Show Is The Lowest-Paid Finalist Of This Season!",
-      "summary": "",
-      "date": "2026-12-20",
-      "topics": [
-        "bollywood",
-        "celeb",
-        "tv"
-      ],
-      "sources": [
-        {
-          "outlet": "Koimoi",
-          "type": "news",
-          "url": "https://www.koimoi.com/bigg-boss/bigg-boss-20-1st-runner-up-qazi-touqeers-total-earnings-till-grand-finale-166-higher-than-bb20-winner-yung-dsa/"
-        },
-        {
-          "outlet": "Koimoi",
-          "type": "news",
-          "url": "https://www.koimoi.com/bigg-boss/bigg-boss-20-winner-yung-dsas-total-fee-till-grand-finale-youngest-winner-of-the-show-is-the-lowest-paid-finalist-of-this-season/"
-        },
-        {
-          "outlet": "Koimoi",
-          "type": "news",
-          "url": "https://www.koimoi.com/bigg-boss/bigg-boss-20-2nd-runner-up-scout-ops-total-fee-till-grand-finale-200-higher-than-prize-money-highest-paid-finalist-of-the-show/"
-        },
-        {
-          "outlet": "Koimoi",
-          "type": "news",
-          "url": "https://www.koimoi.com/bigg-boss/bigg-boss-20-3rd-runner-up-gullus-total-fee-till-grand-finale-1-6x-higher-than-last-seasons-3rd-runner-up-tanya-mittal/"
-        },
-        {
-          "outlet": "Koimoi",
-          "type": "news",
-          "url": "https://www.koimoi.com/bigg-boss/bigg-boss-20-4th-runner-up-arishfa-khans-total-fee-till-grand-finale-95-higher-than-prize-money-of-salman-khans-show/"
-        },
-        {
-          "outlet": "Koimoi",
-          "type": "news",
-          "url": "https://www.koimoi.com/bigg-boss/bigg-boss-20-grand-finale-yung-dsa-lifts-the-trophy-beating-qazi-touqeer-finishes-a-massive-season-with-12-25-billion-votes/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-winner-is-yung-dsa-qazi-touqeer-is-runner-up-11013348/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/tamil/bigg-boss-tamil-10-winner-ttf-vasan-wins-vijay-sethupathi-hosted-show-jason-kaushi-is-runner-up-11013954/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/telugu/bigg-boss-telugu-10-finale-winner-live-updates-vote-result-nagarjuna-11013398/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/tamil/bigg-boss-tamil-10-finale-winner-live-updates-vote-result-vijay-sethupathi-11013357/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-finale-winner-live-updates-vote-results-salman-khan-11011677/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/telugu/bigg-boss-telugu-10-winner-is-thrigun-reveals-screen-poll-11012835/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-winner-is-qazi-touqeer-says-screen-poll-11011567/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-finale-date-time-finalists-prize-money-guests-11009658/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/television/arijit-singh-supports-qazi-touqeer-bigg-boss-20-grand-finale-youre-a-winner-11007693/"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/entertainment/tv/yung-dsa-22-becomes-the-youngest-winner-ever-as-he-beats-qazi-touqeer-to-lift-bigg-boss-20s-trophy-101797790163690.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/entertainment/tv/bigg-boss-20-winner-live-updates-grand-finale-salman-khan-prize-money-top-5-finalists-qazi-touqeer-scoutop-gullu-arishfa-101797759335053.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/entertainment/tv/bigg-boss-20-finale-prediction-qazi-touqeer-and-scoutop-set-to-beat-arishfa-khan-gullu-and-yung-dsa-to-enter-top-2-101797743515436.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/entertainment/tv/bigg-boss-20-finale-ht-readers-pick-qazi-touqeer-to-win-with-over-half-the-votes-scoutop-comes-second-gullu-yungdsa-101797747353731.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/entertainment/tv/bigg-boss-20-grand-finale-when-and-where-to-watch-salman-khan-show-top-5-finalists-prize-money-guest-list-qazi-touqeer-scoutop-arishfa-kan-gullu-101797682643429.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/entertainment/tv/bigg-boss-20-finale-how-digital-creators-and-reality-show-stars-eclipsed-tv-actors-this-season-101797681171184.html"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/telugu/mukesh-gowda-wins-bigg-boss-telugu-season-10-thrigun-is-runner-up-11014141/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/tamil/bigg-boss-tamil-10-winner-is-lakshmi-priya-reveals-screen-poll-11012864/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-grand-finale-live-streaming-when-where-to-watch-tv-telecast-11010253/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-finale-voting-online-how-to-vote-voting-lines-closing-time-11008785/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-aamrapali-dubey-gets-evicted-days-before-grand-finale-11008870/"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "official_source": false,
-      "published_at": "2026-12-21T01:15:09+05:30",
-      "brief": "Bigg Boss 20 Winner: Yung DSA’s Total Fee Till Grand Finale. A Bollywood story. Covered by 3 outlets, including Koimoi and The Indian Express.",
-      "image": "images/bigg-boss-20-winner-yung-dsa-s-total-fee-till-grand-finale-y.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "shah-rukh-khan-s-king-beats-salman-khan-s-maatrubhumi-s-open",
       "headline": "Shah Rukh Khan's King beats Salman Khan's Maatrubhumi's opening day haul with just advance bookings, surpasses Dhurandhar 4 days before release",
       "summary": "",
@@ -1002,35 +1007,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "jeetendra-says-doctor-warned-he-could-have-died-in-two-month",
-      "headline": "Jeetendra says doctor warned he could have died in two months if he hadn’t quit drinking, recalls how Ektaa Kapoor helped him",
-      "summary": "",
-      "date": "2026-12-20",
-      "topics": [
-        "bollywood"
-      ],
-      "sources": [
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/entertainment/bollywood/jeetendra-says-doctor-warned-he-could-have-died-in-two-months-if-he-hadn-t-quit-drinking-recalls-how-ektaa-kapoor-helped-him-101797764245843.html"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/jeetendra-reveals-he-would-have-died-within-two-months-had-he-continued-drinking-i-wouldnt-have-survived/articleshow/136893233.cms"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-20T17:02:11+05:30",
-      "brief": "Jeetendra says doctor warned he could have died in two months if he hadn’t quit drinking, recalls how Ektaa Kapoor helped him. A Bollywood story. Covered by Hindustan Times and Times of India.",
-      "image": "images/jeetendra-says-doctor-warned-he-could-have-died-in-two-month.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "amitabh-bachchan-s-former-sister-in-law-ramola-bachchan-says",
       "headline": "Amitabh Bachchan’s former sister-in-law Ramola Bachchan says Jalsa bungalow's transfer to Jaya ‘fraudulent’, challenges it",
       "summary": "",
@@ -1194,19 +1170,14 @@
           "outlet": "The Indian Express",
           "type": "news",
           "url": "https://indianexpress.com/article/entertainment/telugu/chiranjeevi-recalls-daughter-sreejas-elopement-denies-opposing-marriage-we-are-not-so-petty-11012797/"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/chiranjeevi-says-he-isnt-so-petty-as-to-oppose-love-as-he-recalls-daughter-sreeja-konidela-elopement-in-2007-101797616955678.html"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "official_source": false,
       "published_at": "2026-12-19T19:30:07+05:30",
-      "brief": "Chiranjeevi reveals he isn't petty and will not oppose love as he recalls daughter Sreeja Konidela's past. A Bollywood story. Covered by 3 outlets, including PINKVILLA and The Indian Express.",
+      "brief": "Chiranjeevi reveals he isn't petty and will not oppose love as he recalls daughter Sreeja Konidela's past. A Bollywood story. Covered by PINKVILLA and The Indian Express.",
       "image": "images/chiranjeevi-reveals-he-isn-t-petty-and-will-not-oppose-love-.jpg",
       "image_kind": "photo"
     },
