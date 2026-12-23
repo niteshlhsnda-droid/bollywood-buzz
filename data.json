@@ -1,9 +1,38 @@
 {
-  "generated_at": "2026-12-23 20:27 UTC",
-  "generated_at_ist": "24 Dec 2026, 01:57 AM IST",
-  "story_count": 35,
+  "generated_at": "2026-12-23 20:57 UTC",
+  "generated_at_ist": "24 Dec 2026, 02:27 AM IST",
+  "story_count": 36,
   "method": "RSS (Google News + Bollywood trade/Hollywood outlets + official studio/label YouTube trailer uploads) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
+    {
+      "id": "avengers-doomsday-co-director-joe-russo-responds-to-negative",
+      "headline": "Avengers Doomsday co-director Joe Russo responds to negative reviews: ‘Form your own opinions’",
+      "summary": "",
+      "date": "2026-12-23",
+      "topics": [
+        "hollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-co-director-joe-russo-responds-to-negative-reviews-form-your-own-opinions-11010439/"
+        },
+        {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/joe-russo-avengers-doomsday-tweets-1236783264/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-24T02:22:21+05:30",
+      "brief": "Avengers Doomsday co-director Joe Russo responds to negative reviews: ‘Form your own opinions’. A Hollywood story. Covered by The Indian Express and The Hollywood Reporter.",
+      "image": "images/avengers-doomsday-co-director-joe-russo-responds-to-negative.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "president-trump-marks-clint-eastwood-s-death-with-clips-from",
       "headline": "President Trump Marks Clint Eastwood’s Death With Clips From Infamous 2012 RNC Speech",
@@ -80,7 +109,6 @@
       "official_source": false,
       "published_at": "2026-12-24T01:30:08+05:30",
       "brief": "M. Night Shyamalan’s Next Movie Sets 2028 Release From Warner Bros. as Ryan Reynolds’ ‘Animal Friends’ Removed From Calendar. A Hollywood story. Covered by 3 outlets, including The Hollywood Reporter and Variety.",
-      "image_credit": "The Hollywood Reporter",
       "image": "images/m-night-shyamalan-s-next-movie-sets-2028-release-from-warner.jpg",
       "image_kind": "photo"
     },
