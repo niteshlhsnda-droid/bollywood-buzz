@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23 19:57 UTC",
-  "generated_at_ist": "24 Dec 2026, 01:27 AM IST",
-  "story_count": 34,
+  "generated_at": "2026-12-23 20:27 UTC",
+  "generated_at_ist": "24 Dec 2026, 01:57 AM IST",
+  "story_count": 35,
   "method": "RSS (Google News + Bollywood trade/Hollywood outlets + official studio/label YouTube trailer uploads) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
     {
@@ -25,34 +25,63 @@
           "url": "https://variety.com/2026/film/news/where-to-stream-clint-eastwood-movies-1236983821/"
         },
         {
-          "outlet": "The Hollywood Reporter",
+          "outlet": "Deadline",
           "type": "news",
-          "url": "https://www.hollywoodreporter.com/gallery/clint-eastwood-life-career-pictures-1236783137/"
-        },
-        {
-          "outlet": "Variety",
-          "type": "news",
-          "url": "https://variety.com/2026/film/news/clint-eastwood-cause-of-death-1236983366/"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/entertainment/clint-eastwood-the-good-the-never-bad-and-the-rarely-ugly-101798008544334.html"
+          "url": "https://deadline.com/2026/12/clint-eastwood-cause-of-death-1237257541/"
         },
         {
           "outlet": "The Hollywood Reporter",
           "type": "news",
           "url": "https://www.hollywoodreporter.com/news/politics-news/president-trump-clint-eastwood-death-2012-rnc-speech-1236783291/"
+        },
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/2026/film/news/clint-eastwood-cause-of-death-1236983366/"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "official_source": false,
+      "published_at": "2026-12-24T01:36:40+05:30",
+      "brief": "President Trump Marks Clint Eastwood’s Death With Clips From Infamous 2012 RNC Speech. A Bollywood story. Covered by 4 outlets, including Hindustan Times and Variety.",
+      "image": "images/president-trump-marks-clint-eastwood-s-death-with-clips-from.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "m-night-shyamalan-s-next-movie-sets-2028-release-from-warner",
+      "headline": "M. Night Shyamalan’s Next Movie Sets 2028 Release From Warner Bros. as Ryan Reynolds’ ‘Animal Friends’ Removed From Calendar",
+      "summary": "",
+      "date": "2026-12-23",
+      "topics": [
+        "hollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/m-night-shyamalan-release-warner-bros-animal-friends-nasty-1236783254/"
+        },
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/2026/film/news/the-revenge-of-la-llorona-release-date-m-night-shyamalan-1236983961/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/new-m-night-shyamalan-release-date-animal-friends-news-1237257537/"
         }
       ],
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "official_source": false,
-      "published_at": "2026-12-24T01:07:42+05:30",
-      "brief": "President Trump Marks Clint Eastwood’s Death With Clips From Infamous 2012 RNC Speech. A Bollywood story. Covered by 3 outlets, including Hindustan Times and Variety.",
-      "image_credit": "Hindustan Times",
-      "image": "images/president-trump-marks-clint-eastwood-s-death-with-clips-from.jpg",
+      "published_at": "2026-12-24T01:30:08+05:30",
+      "brief": "M. Night Shyamalan’s Next Movie Sets 2028 Release From Warner Bros. as Ryan Reynolds’ ‘Animal Friends’ Removed From Calendar. A Hollywood story. Covered by 3 outlets, including The Hollywood Reporter and Variety.",
+      "image_credit": "The Hollywood Reporter",
+      "image": "images/m-night-shyamalan-s-next-movie-sets-2028-release-from-warner.jpg",
       "image_kind": "photo"
     },
     {
@@ -81,195 +110,14 @@
       "official_source": false,
       "published_at": "2026-12-24T00:59:13+05:30",
       "brief": "‘Virat had a massive entourage, Dravid carried his own kit, SRK was approachable,' says writer. A Bollywood story. Covered by The Indian Express and Times of India.",
-      "image_credit": "The Indian Express",
       "image": "images/virat-had-a-massive-entourage-dravid-carried-his-own-kit-srk.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "clint-eastwood-remembered-by-leonardo-dicaprio-morgan-freema",
-      "headline": "Clint Eastwood Remembered by Leonardo DiCaprio, Morgan Freeman, Hilary Swank and More: “A Legend and an Absolute Original”",
-      "summary": "",
-      "date": "2026-12-23",
-      "topics": [
-        "bollywood",
-        "hollywood"
-      ],
-      "sources": [
-        {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-tributes-hollywood-reactions-1236782675/"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/leonardo-dicaprio-clint-eastwood-tribute-1237257479/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-24T00:18:34+05:30",
-      "brief": "Clint Eastwood Remembered by Leonardo DiCaprio, Morgan Freeman, Hilary Swank and More: “A Legend and an Absolute Original”. A Bollywood story. Covered by The Hollywood Reporter and Deadline.",
-      "image_credit": "The Hollywood Reporter",
-      "image": "images/clint-eastwood-remembered-by-leonardo-dicaprio-morgan-freema.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "i-will-make-him-live-in-that-court-karan-johar-explains-defa",
-      "headline": "‘I will make him live in that court’: Karan Johar explains defamation suit against CarryMinati",
-      "summary": "",
-      "date": "2026-12-23",
-      "topics": [
-        "bollywood"
-      ],
-      "sources": [
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-explains-defamation-suit-carryminati-make-him-live-in-court-11018563/"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/karan-johar-explains-why-he-filed-defamation-suit-against-carryminati-you-are-making-fun-of-that-effeminate-side-of-me-if-he-does-it-again-i-will-take-him-back-to-court/articleshow/136992190.cms"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-23T23:11:22+05:30",
-      "brief": "‘I will make him live in that court’: Karan Johar explains defamation suit against CarryMinati. A Bollywood story. Covered by The Indian Express and Times of India.",
-      "image": "images/i-will-make-him-live-in-that-court-karan-johar-explains-defa.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "koffee-with-karan-season-9-samay-raina-roasts-malaika-arora-",
-      "headline": "Koffee With Karan Season 9: Samay Raina roasts Malaika Arora, Farah Khan says the comedian's dance will make her seek therapy",
-      "summary": "",
-      "date": "2026-12-23",
-      "topics": [
-        "bollywood"
-      ],
-      "sources": [
-        {
-          "outlet": "Bollywood Hungama",
-          "type": "news",
-          "url": "https://www.bollywoodhungama.com/news/features/koffee-with-karan-season-9-samay-raina-takes-a-dig-at-malaika-aroras-stand-up-comedy-says-bohat-ganda-tha-yaar-woh/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/bollywood/samay-raina-yawns-koffee-with-karan-rapid-fire-never-seen-the-show-11018580/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/web-series/samay-raina-says-indias-got-latent-less-vulgar-than-koffee-with-karan-watch-11015807/"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/entertainment/bollywood/koffee-with-karan-season-9-samay-raina-roasts-malaika-arora-farah-khan-says-the-comedians-dance-will-make-her-seek-therapy-101797903765716.html"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "official_source": false,
-      "published_at": "2026-12-23T22:55:46+05:30",
-      "brief": "Koffee With Karan Season 9: Samay Raina roasts Malaika Arora, Farah Khan says the comedian's dance will make her seek therapy. A Bollywood story. Covered by 3 outlets, including Bollywood Hungama and The Indian Express.",
-      "image": "images/koffee-with-karan-season-9-samay-raina-roasts-malaika-arora-.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "clint-eastwood-remembered-tv-s-rawhide-star-on-the-directors",
-      "headline": "Clint Eastwood Remembered: TV’s ‘Rawhide’ Star On The Directors Who Made Him A Hollywood Legend",
-      "summary": "",
-      "date": "2026-12-23",
-      "topics": [
-        "celeb",
-        "hollywood"
-      ],
-      "sources": [
-        {
-          "outlet": "PINKVILLA",
-          "type": "news",
-          "url": "https://www.pinkvilla.com/entertainment/hollywood/clint-eastwood-legendary-actor-and-oscar-winning-director-passes-away-at-96-1407083"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/hollywood/clint-eastwood-hollywoods-iconic-tough-guy-oscar-winning-director-dies-11017259/"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/entertainment/hollywood/clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96-101797994271724.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/entertainment/hollywood/clint-eastwood-steely-gunslinger-turned-star-director-101797992246247.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/entertainment/hollywood/clint-eastwood-dies-legendary-actor-oscar-winning-director-hollywood-filmmaker-death-news-101797990398365.html"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/clint-eastwood-remembered-sergio-leone-don-siegel-1237257124/"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "official_source": false,
-      "published_at": "2026-12-23T22:30:00+05:30",
-      "brief": "Clint Eastwood Remembered: TV’s ‘Rawhide’ Star On The Directors Who Made Him A Hollywood Legend. A celebrity story. Covered by 4 outlets, including PINKVILLA and The Indian Express.",
-      "image_credit": "PINKVILLA",
-      "image": "images/clint-eastwood-remembered-tv-s-rawhide-star-on-the-directors.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "aneet-padda-pens-sweet-note-for-saiyaara-co-star-ahaan-panda",
-      "headline": "Aneet Padda pens sweet note for Saiyaara co-star Ahaan Panday on his birthday, calls him best man in the whole wide world",
-      "summary": "",
-      "date": "2026-12-23",
-      "topics": [
-        "bollywood",
-        "celeb"
-      ],
-      "sources": [
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/bollywood/after-saiyaara-ahaan-panday-aneet-padda-reunite-with-mohit-suri-for-romantic-film-11015064/"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/entertainment/bollywood/aneet-padda-pens-sweet-note-for-saiyaara-co-star-ahaan-panday-on-his-birthday-calls-him-best-man-in-the-whole-wide-world-101798044634712.html"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-23T22:29:23+05:30",
-      "brief": "Aneet Padda pens sweet note for Saiyaara co-star Ahaan Panday on his birthday, calls him best man in the whole wide world. A Bollywood story. Covered by The Indian Express and Hindustan Times.",
-      "image": "images/aneet-padda-pens-sweet-note-for-saiyaara-co-star-ahaan-panda.jpg",
       "image_kind": "photo"
     },
     {
       "id": "florence-pugh-holds-the-record-for-the-biggest-domestic-box-",
       "headline": "Florence Pugh holds the record for the biggest domestic box office weekend by an actor with $443 million after Avengers Doomsday and Dune Part Three",
       "summary": "",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "topics": [
         "bollywood",
         "box-office",
@@ -422,6 +270,11 @@
         {
           "outlet": "PINKVILLA",
           "type": "news",
+          "url": "https://www.pinkvilla.com/entertainment/box-office/king-final-advance-booking-box-office-shah-rukh-khans-film-sells-3-05-lakh-tickets-in-national-chains-set-for-promising-start-1407103"
+        },
+        {
+          "outlet": "PINKVILLA",
+          "type": "news",
           "url": "https://www.pinkvilla.com/entertainment/box-office/king-box-office-shah-rukh-khan-cross-usd-4-million-advance-overseas-eyes-usd-5-million-final-1407097"
         },
         {
@@ -478,11 +331,6 @@
           "outlet": "PINKVILLA",
           "type": "news",
           "url": "https://www.pinkvilla.com/entertainment/box-office/king-advance-booking-box-office-shah-rukh-khans-action-thriller-sells-1-25-lakh-tickets-in-national-chains-3-days-ahead-release-1407036"
-        },
-        {
-          "outlet": "PINKVILLA",
-          "type": "news",
-          "url": "https://www.pinkvilla.com/entertainment/box-office/eetha-box-office-collections-shraddha-kapoors-film-registers-65-per-cent-spike-on-3rd-saturday-nets-rs-111-crore-in-16-days-1407030"
         },
         {
           "outlet": "Times of India",
@@ -554,9 +402,187 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "official_source": false,
-      "published_at": "2026-12-23T22:14:47+05:30",
+      "published_at": "2026-12-24T00:38:30+05:30",
       "brief": "Florence Pugh holds the record for the biggest domestic box office weekend by an actor with $443 million after Avengers Doomsday and Dune Part Three. Covered by 6 outlets, including Bollywood Hungama and The Indian Express.",
       "image": "images/florence-pugh-holds-the-record-for-the-biggest-domestic-box-.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "clint-eastwood-remembered-by-leonardo-dicaprio-morgan-freema",
+      "headline": "Clint Eastwood Remembered by Leonardo DiCaprio, Morgan Freeman, Hilary Swank and More: “A Legend and an Absolute Original”",
+      "summary": "",
+      "date": "2026-12-23",
+      "topics": [
+        "bollywood",
+        "hollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-tributes-hollywood-reactions-1236782675/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/leonardo-dicaprio-clint-eastwood-tribute-1237257479/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-24T00:18:34+05:30",
+      "brief": "Clint Eastwood Remembered by Leonardo DiCaprio, Morgan Freeman, Hilary Swank and More: “A Legend and an Absolute Original”. A Bollywood story. Covered by The Hollywood Reporter and Deadline.",
+      "image": "images/clint-eastwood-remembered-by-leonardo-dicaprio-morgan-freema.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "i-will-make-him-live-in-that-court-karan-johar-explains-defa",
+      "headline": "‘I will make him live in that court’: Karan Johar explains defamation suit against CarryMinati",
+      "summary": "",
+      "date": "2026-12-23",
+      "topics": [
+        "bollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-explains-defamation-suit-carryminati-make-him-live-in-court-11018563/"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/karan-johar-explains-why-he-filed-defamation-suit-against-carryminati-you-are-making-fun-of-that-effeminate-side-of-me-if-he-does-it-again-i-will-take-him-back-to-court/articleshow/136992190.cms"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-23T23:11:22+05:30",
+      "brief": "‘I will make him live in that court’: Karan Johar explains defamation suit against CarryMinati. A Bollywood story. Covered by The Indian Express and Times of India.",
+      "image": "images/i-will-make-him-live-in-that-court-karan-johar-explains-defa.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "koffee-with-karan-season-9-samay-raina-roasts-malaika-arora-",
+      "headline": "Koffee With Karan Season 9: Samay Raina roasts Malaika Arora, Farah Khan says the comedian's dance will make her seek therapy",
+      "summary": "",
+      "date": "2026-12-23",
+      "topics": [
+        "bollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "Bollywood Hungama",
+          "type": "news",
+          "url": "https://www.bollywoodhungama.com/news/features/koffee-with-karan-season-9-samay-raina-takes-a-dig-at-malaika-aroras-stand-up-comedy-says-bohat-ganda-tha-yaar-woh/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/samay-raina-yawns-koffee-with-karan-rapid-fire-never-seen-the-show-11018580/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/web-series/samay-raina-says-indias-got-latent-less-vulgar-than-koffee-with-karan-watch-11015807/"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/koffee-with-karan-season-9-samay-raina-roasts-malaika-arora-farah-khan-says-the-comedians-dance-will-make-her-seek-therapy-101797903765716.html"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "official_source": false,
+      "published_at": "2026-12-23T22:55:46+05:30",
+      "brief": "Koffee With Karan Season 9: Samay Raina roasts Malaika Arora, Farah Khan says the comedian's dance will make her seek therapy. A Bollywood story. Covered by 3 outlets, including Bollywood Hungama and The Indian Express.",
+      "image": "images/koffee-with-karan-season-9-samay-raina-roasts-malaika-arora-.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "clint-eastwood-remembered-tv-s-rawhide-star-on-the-directors",
+      "headline": "Clint Eastwood Remembered: TV’s ‘Rawhide’ Star On The Directors Who Made Him A Hollywood Legend",
+      "summary": "",
+      "date": "2026-12-23",
+      "topics": [
+        "celeb",
+        "hollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "PINKVILLA",
+          "type": "news",
+          "url": "https://www.pinkvilla.com/entertainment/hollywood/clint-eastwood-legendary-actor-and-oscar-winning-director-passes-away-at-96-1407083"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/hollywood/clint-eastwood-hollywoods-iconic-tough-guy-oscar-winning-director-dies-11017259/"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/entertainment/hollywood/clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96-101797994271724.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/entertainment/hollywood/clint-eastwood-steely-gunslinger-turned-star-director-101797992246247.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/entertainment/hollywood/clint-eastwood-dies-legendary-actor-oscar-winning-director-hollywood-filmmaker-death-news-101797990398365.html"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/clint-eastwood-remembered-sergio-leone-don-siegel-1237257124/"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "official_source": false,
+      "published_at": "2026-12-23T22:30:00+05:30",
+      "brief": "Clint Eastwood Remembered: TV’s ‘Rawhide’ Star On The Directors Who Made Him A Hollywood Legend. A celebrity story. Covered by 4 outlets, including PINKVILLA and The Indian Express.",
+      "image": "images/clint-eastwood-remembered-tv-s-rawhide-star-on-the-directors.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "aneet-padda-pens-sweet-note-for-saiyaara-co-star-ahaan-panda",
+      "headline": "Aneet Padda pens sweet note for Saiyaara co-star Ahaan Panday on his birthday, calls him best man in the whole wide world",
+      "summary": "",
+      "date": "2026-12-23",
+      "topics": [
+        "bollywood",
+        "celeb"
+      ],
+      "sources": [
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/after-saiyaara-ahaan-panday-aneet-padda-reunite-with-mohit-suri-for-romantic-film-11015064/"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/aneet-padda-pens-sweet-note-for-saiyaara-co-star-ahaan-panday-on-his-birthday-calls-him-best-man-in-the-whole-wide-world-101798044634712.html"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-23T22:29:23+05:30",
+      "brief": "Aneet Padda pens sweet note for Saiyaara co-star Ahaan Panday on his birthday, calls him best man in the whole wide world. A Bollywood story. Covered by The Indian Express and Hindustan Times.",
+      "image": "images/aneet-padda-pens-sweet-note-for-saiyaara-co-star-ahaan-panda.jpg",
       "image_kind": "photo"
     },
     {
@@ -626,11 +652,6 @@
           "outlet": "Times of India",
           "type": "news",
           "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/imtiaz-ali-reacts-as-naseeruddin-shah-faces-backlash-over-dhurandhar-remarks-he-does-not-mince-his-words-when-hes-uncomfortable/articleshow/136981543.cms"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/he-has-different-way-of-thinking-anup-jalota-backs-naseeruddin-shah-over-dhurandhar-remarks/articleshow/136980636.cms"
         },
         {
           "outlet": "The Indian Express",
@@ -1220,7 +1241,6 @@
       "official_source": false,
       "published_at": "2026-12-23T12:16:24+05:30",
       "brief": "Sandeep Reddy Vanga takes a veiled dig at ‘attention-seeking actors’ after Naseeruddin Shah slams Dhurandhar. A celebrity story. Covered by The Indian Express and Hindustan Times.",
-      "image_credit": "The Indian Express",
       "image": "images/sandeep-reddy-vanga-takes-a-veiled-dig-at-attention-seeking-.jpg",
       "image_kind": "photo"
     },
