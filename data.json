@@ -1,9 +1,40 @@
 {
-  "generated_at": "2026-12-24 04:54 UTC",
-  "generated_at_ist": "24 Dec 2026, 10:24 AM IST",
-  "story_count": 33,
+  "generated_at": "2026-12-24 05:24 UTC",
+  "generated_at_ist": "24 Dec 2026, 10:54 AM IST",
+  "story_count": 36,
   "method": "RSS (Google News + Bollywood trade/Hollywood outlets + official studio/label YouTube trailer uploads) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
+    {
+      "id": "emily-in-paris-star-ashley-park-says-season-6-doesn-t-feel-l",
+      "headline": "‘Emily in Paris’ Star Ashley Park Says Season 6 ‘Doesn’t Feel Like the End’: ‘There’s Always Potential for More’",
+      "summary": "",
+      "date": "2026-12-24",
+      "topics": [
+        "celeb",
+        "hollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/2026/tv/news/emily-in-paris-ashley-park-lily-collins-season-6-1236984156/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/emily-in-paris-stars-tease-always-potential-more-1237257817/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-24T10:48:54+05:30",
+      "brief": "‘Emily in Paris’ Star Ashley Park Says Season 6 ‘Doesn’t Feel Like the End’: ‘There’s Always Potential for More’. A celebrity story. Covered by Variety and Deadline.",
+      "image_credit": "Variety",
+      "image": "images/emily-in-paris-star-ashley-park-says-season-6-doesn-t-feel-l.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "king-box-office-day-1-advance-booking-final-shah-rukh-khan-b",
       "headline": "King Box Office Day 1 Advance Booking (Final): Shah Rukh Khan Beats Awarapan 2 As 6th Biggest Opener Of 2026 Even Before FDFS, Finishes As 3rd Best Pre-Sales!",
@@ -21,87 +52,22 @@
         {
           "outlet": "Bollywood Hungama",
           "type": "news",
-          "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-shah-rukh-khans-king-ends-with-the-promise-of-a-sequel/"
-        },
-        {
-          "outlet": "Bollywood Hungama",
-          "type": "news",
-          "url": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khans-king-goes-bigger-crosses-20000-shows-across-india-on-day-1/"
-        },
-        {
-          "outlet": "Bollywood Hungama",
-          "type": "news",
-          "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-day-1-advance-booking-explodes-shah-rukh-khan-starrer-crosses-9-lakh-tickets-hits-rs-28-30-crores/"
-        },
-        {
-          "outlet": "Koimoi",
-          "type": "news",
-          "url": "https://www.koimoi.com/bollywood/king-movie-review-quicker-raghav-juyal-terrified-with-shah-rukh-khans-dehshat-in-the-1st-frame-what-a-beginning-to-the-end-of-2026/"
-        },
-        {
-          "outlet": "Koimoi",
-          "type": "news",
-          "url": "https://www.koimoi.com/box-office/king-box-office-day-1-advance-booking-final-shah-rukh-khan-beats-awarapan-2-as-6th-biggest-opener-of-2026-even-before-fdfs-finishes-as-3rd-best-pre-sales/"
-        },
-        {
-          "outlet": "Koimoi",
-          "type": "news",
-          "url": "https://www.koimoi.com/box-office/king-north-america-box-office-advance-sales-final-shah-rukh-khan-already-delivers-9th-biggest-all-time-bollywood-opener-in-the-usa-with-pre-sales/"
-        },
-        {
-          "outlet": "Koimoi",
-          "type": "news",
-          "url": "https://www.koimoi.com/box-office/king-advance-booking-no-imax-no-solo-window-pure-2d-muscle-shah-rukh-khans-star-power-rewrites-the-box-office-rulebook/"
+          "url": "https://www.bollywoodhungama.com/news/box-office-special-features/avengers-doomsday-box-office-day-7-marvel-blockbuster-crosses-rs-414-crores-in-first-week-wednesday-collections-drop-just-1/"
         },
         {
           "outlet": "PINKVILLA",
           "type": "news",
-          "url": "https://www.pinkvilla.com/entertainment/box-office/king-final-advance-booking-box-office-shah-rukh-khans-film-sells-3-05-lakh-tickets-in-national-chains-set-for-promising-start-1407103"
+          "url": "https://www.pinkvilla.com/entertainment/box-office/avengers-doomsday-box-office-collections-sees-a-drop-on-monday-in-india-cume-rises-to-rs-442-cr-in-5-days-1407066"
         },
         {
           "outlet": "PINKVILLA",
           "type": "news",
-          "url": "https://www.pinkvilla.com/entertainment/box-office/king-box-office-shah-rukh-khan-cross-usd-4-million-advance-overseas-eyes-usd-5-million-final-1407097"
+          "url": "https://www.pinkvilla.com/entertainment/box-office/top-first-four-day-box-office-collections-at-indian-box-office-avengers-doomsday-secures-5th-spot-who-rules-at-no-1-1407043"
         },
         {
           "outlet": "PINKVILLA",
           "type": "news",
-          "url": "https://www.pinkvilla.com/entertainment/box-office/king-advance-booking-shah-rukh-khan-starrer-on-course-to-rs-20-cr-plus-advance-for-first-day-set-for-a-very-good-opening-1407094"
-        },
-        {
-          "outlet": "PINKVILLA",
-          "type": "news",
-          "url": "https://www.pinkvilla.com/entertainment/box-office/king-advance-booking-box-office-shah-rukh-khan-and-suhana-khans-film-sells-1-95-lakh-tickets-in-national-chains-targets-3-lakh-final-1407081"
-        },
-        {
-          "outlet": "PINKVILLA",
-          "type": "news",
-          "url": "https://www.pinkvilla.com/entertainment/box-office/pinkvilla-predicts-first-day-box-office-forecast-for-golmaal-5-final-update-for-shah-rukh-khan-starrer-king-1407074"
-        },
-        {
-          "outlet": "PINKVILLA",
-          "type": "news",
-          "url": "https://www.pinkvilla.com/entertainment/box-office/king-advance-booking-box-office-shah-rukh-khan-and-siddharth-anands-film-sells-1-55-lakh-tickets-in-national-chains-2-days-ahead-release-1407061"
-        },
-        {
-          "outlet": "PINKVILLA",
-          "type": "news",
-          "url": "https://www.pinkvilla.com/entertainment/box-office/king-advance-booking-box-office-shah-rukh-khans-action-thriller-sells-1-25-lakh-tickets-in-national-chains-3-days-ahead-release-1407036"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/opinion-entertainment/king-shah-rukh-khan-doesnt-just-release-films-he-creates-occasions-11018207/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/bollywood/long-before-king-shah-rukh-khan-was-always-an-action-daddy-11017854/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/bollywood/king-movie-release-date-shah-rukh-khan-cast-ticket-price-advance-booking-11017893/"
+          "url": "https://www.pinkvilla.com/entertainment/box-office/avengers-doomsday-box-office-collections-scores-biggest-hollywood-opening-in-india-with-rs-416-cr-weekend-1407038"
         },
         {
           "outlet": "The Indian Express",
@@ -116,22 +82,12 @@
         {
           "outlet": "The Indian Express",
           "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/bollywood/mithun-chakraborty-reveals-what-he-told-shah-rukh-khan-amid-king-screening-row-leave-it-to-me-11016155/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
           "url": "https://indianexpress.com/article/entertainment/bollywood/king-advance-box-office-shah-rukh-khan-film-earns-rs-39-cr-surpasses-salman-khans-maatrubhumi-11015822/"
         },
         {
           "outlet": "The Indian Express",
           "type": "news",
           "url": "https://indianexpress.com/article/entertainment/bollywood/king-advance-booking-shah-rukh-khan-film-earns-rs-28-cr-but-still-trails-jawan-and-pathaan-11015197/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/bollywood/abhishek-bachchan-king-is-dostana-2-shah-rukh-khan-kisses-jaideep-ahlawat-11013598/"
         },
         {
           "outlet": "The Indian Express",
@@ -146,11 +102,6 @@
         {
           "outlet": "The Indian Express",
           "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-strikes-signature-pose-as-king-trailer-lights-up-burj-khalifa-suhana-joins-him-11013341/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
           "url": "https://indianexpress.com/article/entertainment/bollywood/king-advance-booking-shah-rukh-khan-film-beats-jawan-sells-2-09-lakh-tickets-earns-rs-8-34-cr-11012648/"
         },
         {
@@ -161,27 +112,12 @@
         {
           "outlet": "The Indian Express",
           "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-praises-sachin-jigar-duos-music-in-king-picks-his-favourite-song-11011979/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
           "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-addresses-king-clash-with-avengers-doomsday-11011404/"
         },
         {
           "outlet": "The Indian Express",
           "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-king-gets-u-a-16-certificate-cbfc-flags-religious-reference-violent-scenes-11010811/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
           "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-box-office-collection-day-1-early-report-rs-281-crore-11010110/"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/entertainment/bollywood/king-movie-release-review-live-updates-shah-rukh-khan-deepika-padukone-abhishek-bachchan-suhana-khan-box-office-101798083257481.html"
         },
         {
           "outlet": "Hindustan Times",
@@ -214,9 +150,14 @@
           "url": "https://www.hindustantimes.com/entertainment/bollywood/shah-rukh-khan-starrer-crosses-30-crore-in-advance-bookings-ahead-of-christmas-release-yet-to-break-the-records-of-jawan-and-pathaan-101797916751281.html"
         },
         {
-          "outlet": "Times of India",
+          "outlet": "Bollywood Hungama",
           "type": "news",
-          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-movie-review-release-live-update-shah-rukh-khan-deepika-padukone-abhishek-bachchan-suhana_khan-king-review-and-box-office-collection/liveblog/137000354.cms"
+          "url": "https://www.bollywoodhungama.com/news/box-office-special-features/all-india-box-office-report-23-december-avengers-doomsday-grabs-65-of-indias-rs-30-43-crore-business-eetha-drops-17-ahead-of-kings-release/"
+        },
+        {
+          "outlet": "Bollywood Hungama",
+          "type": "news",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-shah-rukh-khans-king-ends-with-the-promise-of-a-sequel/"
         },
         {
           "outlet": "Bollywood Hungama",
@@ -231,12 +172,47 @@
         {
           "outlet": "Bollywood Hungama",
           "type": "news",
-          "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-shah-rukh-khans-king-runtime-break-up-out-first-half-is-1-hour-44-minutes-long-2%c2%bd-minutes-shorter-than-dhurandhar-the-revenges-first-half/"
+          "url": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khans-king-goes-bigger-crosses-20000-shows-across-india-on-day-1/"
         },
         {
           "outlet": "Koimoi",
           "type": "news",
-          "url": "https://www.koimoi.com/box-office/athimanoharam-box-office-day-1-advance-booking-final-mohanlal-beats-im-game-registers-3rd-biggest-mollywood-opener-of-2026-ahead-of-fdfs/"
+          "url": "https://www.koimoi.com/bollywood/king-movie-review-quicker-raghav-juyal-terrified-with-shah-rukh-khans-dehshat-in-the-1st-frame-what-a-beginning-to-the-end-of-2026/"
+        },
+        {
+          "outlet": "Koimoi",
+          "type": "news",
+          "url": "https://www.koimoi.com/box-office/king-box-office-day-1-advance-booking-final-shah-rukh-khan-beats-awarapan-2-as-6th-biggest-opener-of-2026-even-before-fdfs-finishes-as-3rd-best-pre-sales/"
+        },
+        {
+          "outlet": "Koimoi",
+          "type": "news",
+          "url": "https://www.koimoi.com/box-office/king-north-america-box-office-advance-sales-final-shah-rukh-khan-already-delivers-9th-biggest-all-time-bollywood-opener-in-the-usa-with-pre-sales/"
+        },
+        {
+          "outlet": "Koimoi",
+          "type": "news",
+          "url": "https://www.koimoi.com/box-office/king-advance-booking-no-imax-no-solo-window-pure-2d-muscle-shah-rukh-khans-star-power-rewrites-the-box-office-rulebook/"
+        },
+        {
+          "outlet": "PINKVILLA",
+          "type": "news",
+          "url": "https://www.pinkvilla.com/entertainment/box-office/king-box-office-opening-report-shah-rukh-khan-and-siddharth-anands-action-thriller-off-to-very-good-start-1407105"
+        },
+        {
+          "outlet": "PINKVILLA",
+          "type": "news",
+          "url": "https://www.pinkvilla.com/entertainment/box-office/king-final-advance-booking-box-office-shah-rukh-khans-film-sells-3-05-lakh-tickets-in-national-chains-set-for-promising-start-1407103"
+        },
+        {
+          "outlet": "PINKVILLA",
+          "type": "news",
+          "url": "https://www.pinkvilla.com/entertainment/box-office/king-box-office-shah-rukh-khan-cross-usd-4-million-advance-overseas-eyes-usd-5-million-final-1407097"
+        },
+        {
+          "outlet": "PINKVILLA",
+          "type": "news",
+          "url": "https://www.pinkvilla.com/entertainment/box-office/king-advance-booking-shah-rukh-khan-starrer-on-course-to-rs-20-cr-plus-advance-for-first-day-set-for-a-very-good-opening-1407094"
         },
         {
           "outlet": "PINKVILLA",
@@ -246,12 +222,32 @@
         {
           "outlet": "PINKVILLA",
           "type": "news",
+          "url": "https://www.pinkvilla.com/entertainment/box-office/avengers-doomsday-box-office-collections-holds-well-on-tuesday-soaring-to-rs-466-cr-in-six-days-1407084"
+        },
+        {
+          "outlet": "PINKVILLA",
+          "type": "news",
+          "url": "https://www.pinkvilla.com/entertainment/box-office/king-advance-booking-box-office-shah-rukh-khan-and-suhana-khans-film-sells-1-95-lakh-tickets-in-national-chains-targets-3-lakh-final-1407081"
+        },
+        {
+          "outlet": "PINKVILLA",
+          "type": "news",
+          "url": "https://www.pinkvilla.com/entertainment/box-office/pinkvilla-predicts-first-day-box-office-forecast-for-golmaal-5-final-update-for-shah-rukh-khan-starrer-king-1407074"
+        },
+        {
+          "outlet": "PINKVILLA",
+          "type": "news",
           "url": "https://www.pinkvilla.com/entertainment/box-office/dune-part-3-first-monday-box-office-collections-timothee-chalamet-and-zendaya-starrer-maintains-decent-hold-nears-rs-30-crore-mark-1407065"
         },
         {
           "outlet": "PINKVILLA",
           "type": "news",
-          "url": "https://www.pinkvilla.com/entertainment/box-office/avengers-doomsday-box-office-collections-sees-a-drop-on-monday-in-india-cume-rises-to-rs-442-cr-in-5-days-1407066"
+          "url": "https://www.pinkvilla.com/entertainment/box-office/eetha-box-office-collections-shraddha-kapoor-starrer-holds-well-on-3rd-monday-collects-rs-120-crore-in-18-days-1407064"
+        },
+        {
+          "outlet": "PINKVILLA",
+          "type": "news",
+          "url": "https://www.pinkvilla.com/entertainment/box-office/king-advance-booking-box-office-shah-rukh-khan-and-siddharth-anands-film-sells-1-55-lakh-tickets-in-national-chains-2-days-ahead-release-1407061"
         },
         {
           "outlet": "PINKVILLA",
@@ -266,7 +262,17 @@
         {
           "outlet": "PINKVILLA",
           "type": "news",
-          "url": "https://www.pinkvilla.com/entertainment/box-office/avengers-doomsday-box-office-collections-scores-biggest-hollywood-opening-in-india-with-rs-416-cr-weekend-1407038"
+          "url": "https://www.pinkvilla.com/entertainment/box-office/king-advance-booking-box-office-shah-rukh-khans-action-thriller-sells-1-25-lakh-tickets-in-national-chains-3-days-ahead-release-1407036"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/opinion-entertainment/king-shah-rukh-khan-doesnt-just-release-films-he-creates-occasions-11018207/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/long-before-king-shah-rukh-khan-was-always-an-action-daddy-11017854/"
         },
         {
           "outlet": "The Indian Express",
@@ -274,32 +280,67 @@
           "url": "https://indianexpress.com/article/entertainment/bollywood/king-movie-review-release-live-updates-shah-rukh-khan-suhana-khan-deepika-padukone-11018041/"
         },
         {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/king-movie-release-date-shah-rukh-khan-cast-ticket-price-advance-booking-11017893/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/mithun-chakraborty-reveals-what-he-told-shah-rukh-khan-amid-king-screening-row-leave-it-to-me-11016155/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/abhishek-bachchan-king-is-dostana-2-shah-rukh-khan-kisses-jaideep-ahlawat-11013598/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-strikes-signature-pose-as-king-trailer-lights-up-burj-khalifa-suhana-joins-him-11013341/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-praises-sachin-jigar-duos-music-in-king-picks-his-favourite-song-11011979/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-king-gets-u-a-16-certificate-cbfc-flags-religious-reference-violent-scenes-11010811/"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/king-movie-release-review-live-updates-shah-rukh-khan-deepika-padukone-abhishek-bachchan-suhana-khan-box-office-101798083257481.html"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-movie-review-release-live-update-shah-rukh-khan-deepika-padukone-abhishek-bachchan-suhana_khan-king-review-and-box-office-collection/liveblog/137000354.cms"
+        },
+        {
+          "outlet": "Bollywood Hungama",
+          "type": "news",
+          "url": "https://www.bollywoodhungama.com/news/box-office-special-features/eetha-box-office-day-20-shraddha-kapoor-film-collects-rs-2-44-crores-maharashtra-contributes-58/"
+        },
+        {
+          "outlet": "Koimoi",
+          "type": "news",
+          "url": "https://www.koimoi.com/box-office/athimanoharam-box-office-day-1-advance-booking-final-mohanlal-beats-im-game-registers-3rd-biggest-mollywood-opener-of-2026-ahead-of-fdfs/"
+        },
+        {
           "outlet": "PINKVILLA",
           "type": "news",
           "url": "https://www.pinkvilla.com/entertainment/box-office/eetha-box-office-shraddha-kapoor-starrer-records-25-per-cent-spike-on-3rd-tuesday-nets-rs-123-crore-in-19-days-1407087"
-        },
-        {
-          "outlet": "PINKVILLA",
-          "type": "news",
-          "url": "https://www.pinkvilla.com/entertainment/box-office/avengers-doomsday-box-office-collections-holds-well-on-tuesday-soaring-to-rs-466-cr-in-six-days-1407084"
-        },
-        {
-          "outlet": "PINKVILLA",
-          "type": "news",
-          "url": "https://www.pinkvilla.com/entertainment/box-office/eetha-box-office-collections-shraddha-kapoor-starrer-holds-well-on-3rd-monday-collects-rs-120-crore-in-18-days-1407064"
-        },
-        {
-          "outlet": "PINKVILLA",
-          "type": "news",
-          "url": "https://www.pinkvilla.com/entertainment/box-office/top-first-four-day-box-office-collections-at-indian-box-office-avengers-doomsday-secures-5th-spot-who-rules-at-no-1-1407043"
         }
       ],
       "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "official_source": false,
-      "published_at": "2026-12-24T10:22:23+05:30",
-      "brief": "King Box Office Day 1 Advance Booking (Final): Shah Rukh Khan Beats Awarapan 2 As 6th Biggest Opener Of 2026 Even Before FDFS, Finishes As 3rd Best Pre-Sales! Covered by 6 outlets, including Bollywood Hungama and Koimoi.",
+      "published_at": "2026-12-24T10:38:07+05:30",
+      "brief": "King Box Office Day 1 Advance Booking (Final): Shah Rukh Khan Beats Awarapan 2 As 6th Biggest Opener Of 2026 Even Before FDFS, Finishes As 3rd Best Pre-Sales! Covered by 6 outlets, including Bollywood Hungama and PINKVILLA.",
       "image": "images/king-box-office-day-1-advance-booking-final-shah-rukh-khan-b.jpg",
       "image_kind": "photo"
     },
@@ -330,7 +371,6 @@
       "official_source": false,
       "published_at": "2026-12-24T09:56:13+05:30",
       "brief": "Aishwarya Rai, Abhishek Bachchan twin in black at Anil Kapoor’s birthday; Salman Khan attends. A Bollywood story. Covered by The Indian Express and Times of India.",
-      "image_credit": "The Indian Express",
       "image": "images/aishwarya-rai-abhishek-bachchan-twin-in-black-at-anil-kapoor.jpg",
       "image_kind": "photo"
     },
@@ -457,86 +497,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "aneet-padda-pens-sweet-note-for-saiyaara-co-star-ahaan-panda",
-      "headline": "Aneet Padda pens sweet note for Saiyaara co-star Ahaan Panday on his birthday, calls him best man in the whole wide world",
-      "summary": "",
-      "date": "2026-12-24",
-      "topics": [
-        "bollywood",
-        "celeb"
-      ],
-      "sources": [
-        {
-          "outlet": "Bollywood Hungama",
-          "type": "news",
-          "url": "https://www.bollywoodhungama.com/news/features/aneet-padda-calls-ahaan-panday-best-man-in-the-whole-wide-world-in-heartfelt-birthday-wish-see-post/"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/entertainment/bollywood/aneet-padda-pens-sweet-note-for-saiyaara-co-star-ahaan-panday-on-his-birthday-calls-him-best-man-in-the-whole-wide-world-101798044634712.html"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/aneet-padda-pens-adorable-birthday-note-for-ahaan-panday-amid-dating-speculation-fans-say-this-was-a-hard-launch/articleshow/136996159.cms"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/bollywood/after-saiyaara-ahaan-panday-aneet-padda-reunite-with-mohit-suri-for-romantic-film-11015064/"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "official_source": false,
-      "published_at": "2026-12-24T09:14:56+05:30",
-      "brief": "Aneet Padda pens sweet note for Saiyaara co-star Ahaan Panday on his birthday, calls him best man in the whole wide world. A Bollywood story. Covered by 4 outlets, including Bollywood Hungama and Hindustan Times.",
-      "image": "images/aneet-padda-pens-sweet-note-for-saiyaara-co-star-ahaan-panda.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "inside-anil-kapoor-s-70th-birthday-bash-shah-rukh-khan-hugs-",
-      "headline": "Inside Anil Kapoor’s 70th birthday bash: Shah Rukh Khan hugs King co-star, Akshay Kumar and R Madhavan crack up guests as they arrive with balloons",
-      "summary": "",
-      "date": "2026-12-24",
-      "topics": [
-        "bollywood",
-        "celeb"
-      ],
-      "sources": [
-        {
-          "outlet": "Bollywood Hungama",
-          "type": "news",
-          "url": "https://www.bollywoodhungama.com/news/features/anil-kapoors-70th-birthday-bash-shah-rukh-khan-salman-khan-hrithik-roshan-and-others-attend-star-studded-celebration/"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/entertainment/bollywood/inside-anil-kapoor-70th-birthday-bash-shah-rukh-khan-hugs-king-co-star-akshay-kumar-and-r-madhavan-crack-up-guests-as-they-arrive-with-balloons-101798076273837.html"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/entertainment/bollywood/shah-rukh-khan-salman-khan-aamir-khan-rekha-hrithik-roshan-and-more-stars-celebrate-25-years-of-excel-entertainment-101798032403424.html"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-akshay-kumar-r-madhavan-kartik-aaryan-suniel-shetty-and-more-arrive-as-anil-kapoor-rings-in-his-70th-birthday-with-bollywood-friends-pics/articleshow/136994953.cms"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "official_source": false,
-      "published_at": "2026-12-24T09:08:28+05:30",
-      "brief": "Inside Anil Kapoor’s 70th birthday bash: Shah Rukh Khan hugs King co-star, Akshay Kumar and R Madhavan crack up guests as they arrive with balloons. Covered by 3 outlets, including Bollywood Hungama and Hindustan Times.",
-      "image": "images/inside-anil-kapoor-s-70th-birthday-bash-shah-rukh-khan-hugs-.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "rakesh-bedi-reacts-to-naseeruddin-shah-s-will-kick-the-guy-o",
       "headline": "Rakesh Bedi reacts to Naseeruddin Shah's ‘will kick the guy out if offered a film like Dhurandhar’ jibe, asks ‘Who offered him a role?’",
       "summary": "",
@@ -588,6 +548,36 @@
       "published_at": "2026-12-24T08:28:24+05:30",
       "brief": "Rakesh Bedi reacts to Naseeruddin Shah's ‘will kick the guy out if offered a film like Dhurandhar’ jibe, asks ‘Who offered him a role?’. A Bollywood story. Covered by The Indian Express and Hindustan Times.",
       "image": "images/rakesh-bedi-reacts-to-naseeruddin-shah-s-will-kick-the-guy-o.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "inside-anil-kapoor-s-70th-birthday-bash-shah-rukh-khan-hugs-",
+      "headline": "Inside Anil Kapoor’s 70th birthday bash: Shah Rukh Khan hugs King co-star, Akshay Kumar and R Madhavan crack up guests as they arrive with balloons",
+      "summary": "",
+      "date": "2026-12-24",
+      "topics": [
+        "bollywood",
+        "celeb"
+      ],
+      "sources": [
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/inside-anil-kapoor-70th-birthday-bash-shah-rukh-khan-hugs-king-co-star-akshay-kumar-and-r-madhavan-crack-up-guests-as-they-arrive-with-balloons-101798076273837.html"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-akshay-kumar-r-madhavan-kartik-aaryan-suniel-shetty-and-more-arrive-as-anil-kapoor-rings-in-his-70th-birthday-with-bollywood-friends-pics/articleshow/136994953.cms"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-24T07:36:25+05:30",
+      "brief": "Inside Anil Kapoor’s 70th birthday bash: Shah Rukh Khan hugs King co-star, Akshay Kumar and R Madhavan crack up guests as they arrive with balloons. Covered by Hindustan Times and Times of India.",
+      "image": "images/inside-anil-kapoor-s-70th-birthday-bash-shah-rukh-khan-hugs-.jpg",
       "image_kind": "photo"
     },
     {
@@ -715,6 +705,41 @@
       "image_kind": "photo"
     },
     {
+      "id": "aneet-padda-pens-sweet-note-for-saiyaara-co-star-ahaan-panda",
+      "headline": "Aneet Padda pens sweet note for Saiyaara co-star Ahaan Panday on his birthday, calls him best man in the whole wide world",
+      "summary": "",
+      "date": "2026-12-24",
+      "topics": [
+        "bollywood",
+        "celeb"
+      ],
+      "sources": [
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/after-saiyaara-ahaan-panday-aneet-padda-reunite-with-mohit-suri-for-romantic-film-11015064/"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/aneet-padda-pens-sweet-note-for-saiyaara-co-star-ahaan-panday-on-his-birthday-calls-him-best-man-in-the-whole-wide-world-101798044634712.html"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/aneet-padda-pens-adorable-birthday-note-for-ahaan-panday-amid-dating-speculation-fans-say-this-was-a-hard-launch/articleshow/136996159.cms"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "official_source": false,
+      "published_at": "2026-12-24T03:40:01+05:30",
+      "brief": "Aneet Padda pens sweet note for Saiyaara co-star Ahaan Panday on his birthday, calls him best man in the whole wide world. A Bollywood story. Covered by 3 outlets, including The Indian Express and Hindustan Times.",
+      "image": "images/aneet-padda-pens-sweet-note-for-saiyaara-co-star-ahaan-panda.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "virat-had-a-massive-entourage-dravid-carried-his-own-kit-srk",
       "headline": "‘Virat had a massive entourage, Dravid carried his own kit, SRK was approachable,' says writer",
       "summary": "",
@@ -741,35 +766,6 @@
       "published_at": "2026-12-24T00:59:13+05:30",
       "brief": "‘Virat had a massive entourage, Dravid carried his own kit, SRK was approachable,' says writer. A Bollywood story. Covered by The Indian Express and Times of India.",
       "image": "images/virat-had-a-massive-entourage-dravid-carried-his-own-kit-srk.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "i-will-make-him-live-in-that-court-karan-johar-explains-defa",
-      "headline": "‘I will make him live in that court’: Karan Johar explains defamation suit against CarryMinati",
-      "summary": "",
-      "date": "2026-12-23",
-      "topics": [
-        "bollywood"
-      ],
-      "sources": [
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-explains-defamation-suit-carryminati-make-him-live-in-court-11018563/"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/karan-johar-explains-why-he-filed-defamation-suit-against-carryminati-you-are-making-fun-of-that-effeminate-side-of-me-if-he-does-it-again-i-will-take-him-back-to-court/articleshow/136992190.cms"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-23T23:11:22+05:30",
-      "brief": "‘I will make him live in that court’: Karan Johar explains defamation suit against CarryMinati. A Bollywood story. Covered by The Indian Express and Times of India.",
-      "image": "images/i-will-make-him-live-in-that-court-karan-johar-explains-defa.jpg",
       "image_kind": "photo"
     },
     {
@@ -887,6 +883,58 @@
       "image_kind": "photo"
     },
     {
+      "id": "dulquer-salmaan-and-satvika-veeravalli-s-aakasamlo-oka-tara-",
+      "headline": "Dulquer Salmaan and Satvika Veeravalli's Aakasamlo Oka Tara gets OTT release date on Netflix after  ₹80 crore box office run, glowing reviews",
+      "summary": "",
+      "date": "2026-12-23",
+      "topics": [
+        "bollywood",
+        "box-office",
+        "ott",
+        "trailer"
+      ],
+      "sources": [
+        {
+          "outlet": "PINKVILLA",
+          "type": "news",
+          "url": "https://www.pinkvilla.com/entertainment/south/5-malayalam-ott-releases-to-watch-this-week-naslens-bachelor-party-deux-to-sandeep-pradeeps-cosmic-samson-1407072"
+        },
+        {
+          "outlet": "Netflix India",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=t54WIJ6Tim4"
+        },
+        {
+          "outlet": "Netflix India",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=Htpi1NTywPQ"
+        },
+        {
+          "outlet": "Netflix India",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=aN_zMI9v20A"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/dulquer-salmaan-and-satvika-veeravallis-aakasamlo-oka-tara-gets-ott-release-date-on-netflix-after-80-crore-box-office-run-glowing-reviews-101797932723516.html"
+        },
+        {
+          "outlet": "Netflix India",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=NfLQuTFmaMU"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "official_source": true,
+      "published_at": "2026-12-23T20:30:06+05:30",
+      "brief": "Dulquer Salmaan and Satvika Veeravalli's Aakasamlo Oka Tara gets OTT release date on Netflix after  ₹80 crore box office run, glowing reviews. Covered by 3 outlets, including PINKVILLA and Netflix India.",
+      "image": "images/dulquer-salmaan-and-satvika-veeravalli-s-aakasamlo-oka-tara-.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "mahesh-babu-is-all-smiles-at-nephew-siddharth-galla-s-post-w",
       "headline": "Mahesh Babu is all smiles at nephew Siddharth Galla's post-wedding bash; Namrata Shirodkar welcomes his wife Hyein Kim to family",
       "summary": "",
@@ -914,6 +962,32 @@
       "published_at": "2026-12-23T19:44:51+05:30",
       "brief": "Mahesh Babu is all smiles at nephew Siddharth Galla's post-wedding bash; Namrata Shirodkar welcomes his wife Hyein Kim to family. A Bollywood story. Covered by The Indian Express and Hindustan Times.",
       "image": "images/mahesh-babu-is-all-smiles-at-nephew-siddharth-galla-s-post-w.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "pehla-pyaar-doosri-baar-official-trailer-luv-ranjan-sparsh-w",
+      "headline": "Pehla Pyaar Doosri Baar | Official Trailer | Luv Ranjan | Sparsh W, Kunal V, Sargun K | Netflix",
+      "summary": "",
+      "date": "2026-12-23",
+      "topics": [
+        "bollywood",
+        "ott",
+        "trailer"
+      ],
+      "sources": [
+        {
+          "outlet": "Netflix India",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=ChUzG1682PY"
+        }
+      ],
+      "source_count": 1,
+      "genuineness": "single",
+      "genuineness_label": "Single source",
+      "official_source": true,
+      "published_at": "2026-12-23T19:00:00+05:30",
+      "brief": "Pehla Pyaar Doosri Baar | Official Trailer | Luv Ranjan | Sparsh W, Kunal V, Sargun K. A Bollywood story. So far carried by Netflix India.",
+      "image": "images/pehla-pyaar-doosri-baar-official-trailer-luv-ranjan-sparsh-w.jpg",
       "image_kind": "photo"
     },
     {
@@ -1465,6 +1539,37 @@
       "published_at": "2026-12-22T10:38:35+05:30",
       "brief": "Sreenath Bhasi in trouble again as Kochi police take Malayalam actor into custody on suspicion of drunk driving after car crashes into divider. Covered by The Indian Express and Hindustan Times.",
       "image": "images/sreenath-bhasi-in-trouble-again-as-kochi-police-take-malayal.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "pushpak-viman-trailer-jaideep-ahlawat-barun-sobti-abhishek-b",
+      "headline": "Pushpak Viman trailer: Jaideep Ahlawat, Barun Sobti, Abhishek Banerjee serve up crime and chaos",
+      "summary": "",
+      "date": "2026-12-21",
+      "topics": [
+        "bollywood",
+        "ott",
+        "trailer"
+      ],
+      "sources": [
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/pushpak-viman-trailer-jaideep-ahlawat-barun-sobti-abhishek-banerjee-serve-up-crime-and-chaos-11014866/"
+        },
+        {
+          "outlet": "Netflix India",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=xA8PqJ5xa8M"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": true,
+      "published_at": "2026-12-21T15:39:51+05:30",
+      "brief": "Pushpak Viman trailer: Jaideep Ahlawat, Barun Sobti, Abhishek Banerjee serve up crime and chaos. A Bollywood story. Covered by The Indian Express and Netflix India.",
+      "image": "images/pushpak-viman-trailer-jaideep-ahlawat-barun-sobti-abhishek-b.jpg",
       "image_kind": "photo"
     },
     {
