@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24 04:24 UTC",
-  "generated_at_ist": "24 Dec 2026, 09:54 AM IST",
+  "generated_at": "2026-12-24 04:54 UTC",
+  "generated_at_ist": "24 Dec 2026, 10:24 AM IST",
   "story_count": 33,
   "method": "RSS (Google News + Bollywood trade/Hollywood outlets + official studio/label YouTube trailer uploads) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
@@ -21,7 +21,7 @@
         {
           "outlet": "Bollywood Hungama",
           "type": "news",
-          "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-day-2-advance-booking-shah-rukh-khan-starrer-crosses-rs-12-63-crores-for-christmas-3-77-lakh-tickets-sold/"
+          "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-shah-rukh-khans-king-ends-with-the-promise-of-a-sequel/"
         },
         {
           "outlet": "Bollywood Hungama",
@@ -32,6 +32,11 @@
           "outlet": "Bollywood Hungama",
           "type": "news",
           "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-day-1-advance-booking-explodes-shah-rukh-khan-starrer-crosses-9-lakh-tickets-hits-rs-28-30-crores/"
+        },
+        {
+          "outlet": "Koimoi",
+          "type": "news",
+          "url": "https://www.koimoi.com/bollywood/king-movie-review-quicker-raghav-juyal-terrified-with-shah-rukh-khans-dehshat-in-the-1st-frame-what-a-beginning-to-the-end-of-2026/"
         },
         {
           "outlet": "Koimoi",
@@ -216,17 +221,22 @@
         {
           "outlet": "Bollywood Hungama",
           "type": "news",
+          "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-day-3-advance-booking-shah-rukh-khan-starrer-crosses-2-lakh-tickets-for-saturday-collects-rs-6-49-crores/"
+        },
+        {
+          "outlet": "Bollywood Hungama",
+          "type": "news",
+          "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-day-2-advance-booking-shah-rukh-khan-starrer-crosses-rs-12-63-crores-for-christmas-3-77-lakh-tickets-sold/"
+        },
+        {
+          "outlet": "Bollywood Hungama",
+          "type": "news",
           "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-shah-rukh-khans-king-runtime-break-up-out-first-half-is-1-hour-44-minutes-long-2%c2%bd-minutes-shorter-than-dhurandhar-the-revenges-first-half/"
         },
         {
           "outlet": "Koimoi",
           "type": "news",
           "url": "https://www.koimoi.com/box-office/athimanoharam-box-office-day-1-advance-booking-final-mohanlal-beats-im-game-registers-3rd-biggest-mollywood-opener-of-2026-ahead-of-fdfs/"
-        },
-        {
-          "outlet": "Koimoi",
-          "type": "news",
-          "url": "https://www.koimoi.com/bollywood/king-movie-review-quicker-raghav-juyal-terrified-with-shah-rukh-khans-dehshat-in-the-1st-frame-what-a-beginning-to-the-end-of-2026/"
         },
         {
           "outlet": "PINKVILLA",
@@ -288,9 +298,40 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "official_source": false,
-      "published_at": "2026-12-24T09:48:03+05:30",
+      "published_at": "2026-12-24T10:22:23+05:30",
       "brief": "King Box Office Day 1 Advance Booking (Final): Shah Rukh Khan Beats Awarapan 2 As 6th Biggest Opener Of 2026 Even Before FDFS, Finishes As 3rd Best Pre-Sales! Covered by 6 outlets, including Bollywood Hungama and Koimoi.",
       "image": "images/king-box-office-day-1-advance-booking-final-shah-rukh-khan-b.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "aishwarya-rai-abhishek-bachchan-twin-in-black-at-anil-kapoor",
+      "headline": "Aishwarya Rai, Abhishek Bachchan twin in black at Anil Kapoor’s birthday; Salman Khan attends",
+      "summary": "",
+      "date": "2026-12-24",
+      "topics": [
+        "bollywood",
+        "celeb"
+      ],
+      "sources": [
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/aishwarya-rai-abhishek-bachchan-twin-in-black-salman-khan-shah-rukh-anil-kapoor-birthday-11018985/"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/abhishek-bachchan-and-aishwarya-rai-bachchan-arrive-hand-in-hand-and-twin-in-black-shah-rukh-khan-makes-a-rare-appearance-poses-for-the-media-at-anil-kapoors-70th-birthday-bash-pics-inside/articleshow/136995630.cms"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-24T09:56:13+05:30",
+      "brief": "Aishwarya Rai, Abhishek Bachchan twin in black at Anil Kapoor’s birthday; Salman Khan attends. A Bollywood story. Covered by The Indian Express and Times of India.",
+      "image_credit": "The Indian Express",
+      "image": "images/aishwarya-rai-abhishek-bachchan-twin-in-black-at-anil-kapoor.jpg",
       "image_kind": "photo"
     },
     {
@@ -319,7 +360,6 @@
       "official_source": false,
       "published_at": "2026-12-24T09:31:53+05:30",
       "brief": "Samay Raina calls Medha Shankr 'very good friend' on Koffee With Karan 9 amid dating rumours, says he prefers keeping relationships private. Covered by Hindustan Times and Times of India.",
-      "image_credit": "Hindustan Times",
       "image": "images/samay-raina-calls-medha-shankr-very-good-friend-on-koffee-wi.jpg",
       "image_kind": "photo"
     },
@@ -349,7 +389,6 @@
       "official_source": false,
       "published_at": "2026-12-24T09:30:12+05:30",
       "brief": "Mohammed Zeeshan Ayyub says Bollywood's Excel-sheet approach is killing originality in films and shows, questions the obsession with algorithms. Covered by The Indian Express and Hindustan Times.",
-      "image_credit": "The Indian Express",
       "image": "images/mohammed-zeeshan-ayyub-says-bollywood-s-excel-sheet-approach.jpg",
       "image_kind": "photo"
     },
@@ -380,7 +419,6 @@
       "official_source": false,
       "published_at": "2026-12-24T09:21:12+05:30",
       "brief": "Taylor Sheridan Refunded Jennifer Lawrence for an Acting Class as a Teen Because She Was Already ‘Perfect’ and ‘Going to Have an Academy Award in 5 Years’. Covered by The Hollywood Reporter and Variety.",
-      "image_credit": "The Hollywood Reporter",
       "image": "images/taylor-sheridan-refunded-jennifer-lawrence-for-an-acting-cla.jpg",
       "image_kind": "photo"
     },
@@ -528,11 +566,6 @@
           "url": "https://www.hindustantimes.com/entertainment/bollywood/naseeruddin-shah-says-he-would-kick-the-guy-out-of-his-house-if-offered-a-film-like-dhurandhar-101797917292319.html"
         },
         {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ek-bade-kalakaar-ko-shobha-nahi-deta-raza-murad-criticises-naseeruddin-shah-over-his-dhurandhar-remarks/articleshow/136989550.cms"
-        },
-        {
           "outlet": "The Indian Express",
           "type": "news",
           "url": "https://indianexpress.com/article/entertainment/bollywood/naseeruddin-shah-would-have-rejected-dhurandhar-anti-national-dimagi-naxal-11015954/"
@@ -548,12 +581,12 @@
           "url": "https://www.hindustantimes.com/entertainment/bollywood/madhur-bhandarkar-says-naseeruddin-shahs-comment-on-kicking-dhurandhar-maker-is-completely-inappropriate-101797942897650.html"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "official_source": false,
       "published_at": "2026-12-24T08:28:24+05:30",
-      "brief": "Rakesh Bedi reacts to Naseeruddin Shah's ‘will kick the guy out if offered a film like Dhurandhar’ jibe, asks ‘Who offered him a role?’. A Bollywood story. Covered by 3 outlets, including The Indian Express and Hindustan Times.",
+      "brief": "Rakesh Bedi reacts to Naseeruddin Shah's ‘will kick the guy out if offered a film like Dhurandhar’ jibe, asks ‘Who offered him a role?’. A Bollywood story. Covered by The Indian Express and Hindustan Times.",
       "image": "images/rakesh-bedi-reacts-to-naseeruddin-shah-s-will-kick-the-guy-o.jpg",
       "image_kind": "photo"
     },
@@ -737,40 +770,6 @@
       "published_at": "2026-12-23T23:11:22+05:30",
       "brief": "‘I will make him live in that court’: Karan Johar explains defamation suit against CarryMinati. A Bollywood story. Covered by The Indian Express and Times of India.",
       "image": "images/i-will-make-him-live-in-that-court-karan-johar-explains-defa.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "koffee-with-karan-season-9-samay-raina-takes-a-dig-at-malaik",
-      "headline": "Koffee With Karan Season 9: Samay Raina takes a dig at Malaika Arora’s stand-up comedy; says, “Bohat ganda tha yaar woh”",
-      "summary": "",
-      "date": "2026-12-23",
-      "topics": [
-        "bollywood"
-      ],
-      "sources": [
-        {
-          "outlet": "Bollywood Hungama",
-          "type": "news",
-          "url": "https://www.bollywoodhungama.com/news/features/koffee-with-karan-season-9-samay-raina-takes-a-dig-at-malaika-aroras-stand-up-comedy-says-bohat-ganda-tha-yaar-woh/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/bollywood/samay-raina-yawns-koffee-with-karan-rapid-fire-never-seen-the-show-11018580/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/web-series/samay-raina-says-indias-got-latent-less-vulgar-than-koffee-with-karan-watch-11015807/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-23T22:55:46+05:30",
-      "brief": "Koffee With Karan Season 9: Samay Raina takes a dig at Malaika Arora’s stand-up comedy; says, “Bohat ganda tha yaar woh”. A Bollywood story. Covered by Bollywood Hungama and The Indian Express.",
-      "image": "images/koffee-with-karan-season-9-samay-raina-takes-a-dig-at-malaik.jpg",
       "image_kind": "photo"
     },
     {
