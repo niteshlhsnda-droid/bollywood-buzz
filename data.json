@@ -1,71 +1,9 @@
 {
-  "generated_at": "2026-12-27 18:24 UTC",
-  "generated_at_ist": "27 Dec 2026, 11:54 PM IST",
+  "generated_at": "2026-12-27 18:54 UTC",
+  "generated_at_ist": "28 Dec 2026, 12:24 AM IST",
   "story_count": 25,
   "method": "RSS (Google News + Bollywood trade/Hollywood outlets + official studio/label YouTube trailer uploads) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
-    {
-      "id": "doomsday-at-118m-leads-near-record-christmas-frame-jumanji-5",
-      "headline": "‘Doomsday’ At $118M Leads Near-Record Christmas Frame; ‘Jumanji’ $56M Opening 2nd Best In Franchise – Sunday AM Box Office",
-      "summary": "",
-      "date": "2026-12-27",
-      "topics": [
-        "box-office",
-        "hollywood"
-      ],
-      "sources": [
-        {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-27T23:17:17+05:30",
-      "brief": "‘Doomsday’ At $118M Leads Near-Record Christmas Frame; ‘Jumanji’ $56M Opening 2nd Best In Franchise. A box-office story. Covered by The Hollywood Reporter and Deadline.",
-      "image_credit": "The Hollywood Reporter",
-      "image": "images/doomsday-at-118m-leads-near-record-christmas-frame-jumanji-5.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "carrie-fisher-remembered-by-daughter-billie-lourd-in-emotion",
-      "headline": "Carrie Fisher Remembered by Daughter Billie Lourd in Emotional Tribute 10 Years After Her Death: ‘There Is No Time Limit on Grief’",
-      "summary": "",
-      "date": "2026-12-27",
-      "topics": [
-        "bollywood",
-        "hollywood"
-      ],
-      "sources": [
-        {
-          "outlet": "Variety",
-          "type": "news",
-          "url": "https://variety.com/2026/film/news/carrie-fisher-tribute-billie-lourd-10-years-after-death-1236984762/"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/billie-lourd-remembers-carrie-fisher-10-years-after-death-1237259025/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-27T23:10:27+05:30",
-      "brief": "Carrie Fisher Remembered by Daughter Billie Lourd in Emotional Tribute 10 Years After Her Death: ‘There Is No Time Limit on Grief’. A Bollywood story. Covered by Variety and Deadline.",
-      "image_credit": "Variety",
-      "image": "images/carrie-fisher-remembered-by-daughter-billie-lourd-in-emotion.jpg",
-      "image_kind": "photo"
-    },
     {
       "id": "shah-rukh-khan-praises-suhana-khan-s-dedication-for-king-wit",
       "headline": "Shah Rukh Khan praises Suhana Khan’s dedication for King with a glimpse of her intense training: “May you always work this hard and dream even bigger, Suhana”",
@@ -512,16 +450,115 @@
           "outlet": "Variety",
           "type": "news",
           "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034/"
         }
       ],
-      "source_count": 7,
+      "source_count": 8,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "official_source": false,
-      "published_at": "2026-12-27T22:18:51+05:30",
-      "brief": "Shah Rukh Khan praises Suhana Khan’s dedication for King with a glimpse of her intense training: “May you always work this hard and dream even bigger, Suhana”. Covered by 7 outlets, including Bollywood Hungama and Koimoi.",
-      "image_credit": "Bollywood Hungama",
+      "published_at": "2026-12-28T00:06:41+05:30",
+      "brief": "Shah Rukh Khan praises Suhana Khan’s dedication for King with a glimpse of her intense training: “May you always work this hard and dream even bigger, Suhana”. Covered by 8 outlets, including Bollywood Hungama and Koimoi.",
       "image": "images/shah-rukh-khan-praises-suhana-khan-s-dedication-for-king-wit.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "hilary-swank-welcomes-her-third-child-with-philip-schneider-",
+      "headline": "Hilary Swank welcomes her third child with Philip Schneider at 52, shares adorable pic with newborn on Christmas",
+      "summary": "",
+      "date": "2026-12-27",
+      "topics": [
+        "bollywood",
+        "hollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "PINKVILLA",
+          "type": "news",
+          "url": "https://www.pinkvilla.com/entertainment/hollywood/hilary-swank-welcomes-baby-no-3-with-husband-philip-schneider-at-52-celebrates-christmas-with-newborn-1407146"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/entertainment/hollywood/hilary-swank-welcomes-her-third-child-with-philip-schneider-at-52-shares-adorable-pic-with-newborn-on-christmas-101798257987274.html"
+        },
+        {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/hilary-swank-gives-birth-baby-52-1236786104/"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "official_source": false,
+      "published_at": "2026-12-28T00:01:49+05:30",
+      "brief": "Hilary Swank welcomes her third child with Philip Schneider at 52, shares adorable pic with newborn on Christmas. A Bollywood story. Covered by 3 outlets, including PINKVILLA and Hindustan Times.",
+      "image": "images/hilary-swank-welcomes-her-third-child-with-philip-schneider-.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "doomsday-at-118m-leads-near-record-christmas-frame-jumanji-5",
+      "headline": "‘Doomsday’ At $118M Leads Near-Record Christmas Frame; ‘Jumanji’ $56M Opening 2nd Best In Franchise – Sunday AM Box Office",
+      "summary": "",
+      "date": "2026-12-27",
+      "topics": [
+        "box-office",
+        "hollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-27T23:17:17+05:30",
+      "brief": "‘Doomsday’ At $118M Leads Near-Record Christmas Frame; ‘Jumanji’ $56M Opening 2nd Best In Franchise. A box-office story. Covered by The Hollywood Reporter and Deadline.",
+      "image": "images/doomsday-at-118m-leads-near-record-christmas-frame-jumanji-5.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "carrie-fisher-remembered-by-daughter-billie-lourd-in-emotion",
+      "headline": "Carrie Fisher Remembered by Daughter Billie Lourd in Emotional Tribute 10 Years After Her Death: ‘There Is No Time Limit on Grief’",
+      "summary": "",
+      "date": "2026-12-27",
+      "topics": [
+        "bollywood",
+        "hollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/2026/film/news/carrie-fisher-tribute-billie-lourd-10-years-after-death-1236984762/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/billie-lourd-remembers-carrie-fisher-10-years-after-death-1237259025/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-27T23:10:27+05:30",
+      "brief": "Carrie Fisher Remembered by Daughter Billie Lourd in Emotional Tribute 10 Years After Her Death: ‘There Is No Time Limit on Grief’. A Bollywood story. Covered by Variety and Deadline.",
+      "image": "images/carrie-fisher-remembered-by-daughter-billie-lourd-in-emotion.jpg",
       "image_kind": "photo"
     },
     {
@@ -635,11 +672,6 @@
           "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/monster-teaser-salman-khan-treats-fans-on-birthday-with-violent-new-avatar-kalyug-hai-dialogue-and-slick-action/articleshow/137078809.cms"
         },
         {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/chiranjeevi-wishes-salman-khan-on-his-61st-birthday-calls-him-his-dearest-brother-and-celebrates-their-special-bond/articleshow/137077482.cms"
-        },
-        {
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/entertainment/bollywood/salman-khan-flaunts-biceps-in-black-ganji-as-he-celebrates-61st-birthday-with-fans-and-monster-team-nayanthara-101798369489188.html"
@@ -725,7 +757,6 @@
       "official_source": false,
       "published_at": "2026-12-27T18:11:37+05:30",
       "brief": "J.K. Rowling’s Family Gives HBO’s ‘Harry Potter’ Series a 10/10: “This Time, We Did It Right,” Calls Snape Actor Paapa Essiedu “Phenomenal”. Covered by 3 outlets, including The Indian Express and Hindustan Times.",
-      "image_credit": "The Indian Express",
       "image": "images/j-k-rowling-s-family-gives-hbo-s-harry-potter-series-a-10-10.jpg",
       "image_kind": "photo"
     },
@@ -786,7 +817,6 @@
       "official_source": false,
       "published_at": "2026-12-27T16:14:51+05:30",
       "brief": "'King' row: CBFC chief denies watching every film as SRK starrer faces post-release cuts. A Bollywood story. Covered by The Indian Express and Times of India.",
-      "image_credit": "The Indian Express",
       "image": "images/king-row-cbfc-chief-denies-watching-every-film-as-srk-starre.jpg",
       "image_kind": "photo"
     },
@@ -983,7 +1013,6 @@
       "official_source": false,
       "published_at": "2026-12-27T11:14:22+05:30",
       "brief": "Naseeruddin Shah says he would have rejected Dhurandhar: ‘I’d kick the guy out of my house’. A Bollywood story. Covered by The Indian Express and Hindustan Times.",
-      "image_credit": "The Indian Express",
       "image": "images/naseeruddin-shah-says-he-would-have-rejected-dhurandhar-i-d-.jpg",
       "image_kind": "photo"
     },
@@ -1141,35 +1170,6 @@
       "published_at": "2026-12-26T16:19:48+05:30",
       "brief": "Shashwat Sachdev breaks down Dhurandhar's chart-topping success, reveals Ranveer Singh suggested Hanumankind for title track Jogi. A Bollywood story. Covered by The Indian Express and Hindustan Times.",
       "image": "images/shashwat-sachdev-breaks-down-dhurandhar-s-chart-topping-succ.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "hilary-swank-welcomes-her-third-child-with-philip-schneider-",
-      "headline": "Hilary Swank welcomes her third child with Philip Schneider at 52, shares adorable pic with newborn on Christmas",
-      "summary": "",
-      "date": "2026-12-26",
-      "topics": [
-        "bollywood"
-      ],
-      "sources": [
-        {
-          "outlet": "PINKVILLA",
-          "type": "news",
-          "url": "https://www.pinkvilla.com/entertainment/hollywood/hilary-swank-welcomes-baby-no-3-with-husband-philip-schneider-at-52-celebrates-christmas-with-newborn-1407146"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/entertainment/hollywood/hilary-swank-welcomes-her-third-child-with-philip-schneider-at-52-shares-adorable-pic-with-newborn-on-christmas-101798257987274.html"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-26T13:59:38+05:30",
-      "brief": "Hilary Swank welcomes her third child with Philip Schneider at 52, shares adorable pic with newborn on Christmas. A Bollywood story. Covered by PINKVILLA and Hindustan Times.",
-      "image": "images/hilary-swank-welcomes-her-third-child-with-philip-schneider-.jpg",
       "image_kind": "photo"
     },
     {
