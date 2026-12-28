@@ -1,9 +1,101 @@
 {
-  "generated_at": "2026-12-28 10:24 UTC",
-  "generated_at_ist": "28 Dec 2026, 03:54 PM IST",
-  "story_count": 24,
+  "generated_at": "2026-12-28 10:54 UTC",
+  "generated_at_ist": "28 Dec 2026, 04:24 PM IST",
+  "story_count": 26,
   "method": "RSS (Google News + Bollywood trade/Hollywood outlets + official studio/label YouTube trailer uploads) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
+    {
+      "id": "piyush-mishra-reveals-why-he-quit-theatre-after-20-years-say",
+      "headline": "Piyush Mishra reveals why he quit theatre after 20 years; says, “The left ideology ruined my mind”",
+      "summary": "",
+      "date": "2026-12-28",
+      "topics": [
+        "bollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "Bollywood Hungama",
+          "type": "news",
+          "url": "https://www.bollywoodhungama.com/news/features/piyush-mishra-reveals-why-he-quit-theatre-after-20-years-says-the-left-ideology-ruined-my-mind/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/the-great-indian-kapil-show-piyush-mishra-on-why-he-quit-theatre-after-20-years-11022627/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-28T16:12:06+05:30",
+      "brief": "Piyush Mishra reveals why he quit theatre after 20 years; says, “The left ideology ruined my mind”. A Bollywood story. Covered by Bollywood Hungama and The Indian Express.",
+      "image_credit": "Bollywood Hungama",
+      "image": "images/piyush-mishra-reveals-why-he-quit-theatre-after-20-years-say.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "kit-harington-says-controversy-around-j-k-rowling-and-harry-",
+      "headline": "Kit Harington Says Controversy Around J.K. Rowling and ‘Harry Potter’ Is ‘Not Something I Really Want to Get Into’: ‘People Have Very Strong Feelings… I Have My Own’",
+      "summary": "",
+      "date": "2026-12-28",
+      "topics": [
+        "celeb",
+        "hollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-kit-harington-lockhart-jk-rowling-views-bond-1236786337/"
+        },
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/2026/tv/news/harry-potter-kit-harington-j-k-rowling-controversy-1236984835/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-28T16:11:53+05:30",
+      "brief": "Kit Harington Says Controversy Around J.K. Rowling and ‘Harry Potter’ Is ‘Not Something I Really Want to Get Into’: ‘People Have Very Strong Feelings… I Have My Own’. Covered by The Hollywood Reporter and Variety.",
+      "image_credit": "The Hollywood Reporter",
+      "image": "images/kit-harington-says-controversy-around-j-k-rowling-and-harry-.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "dune-part-3-opening-week-box-office-timoth-e-chalamet-and-ze",
+      "headline": "Dune Part 3 Opening Week Box Office: Timothée Chalamet and Zendaya's film collects Rs 37 crore in 7 days, surpasses Dune 2 in India",
+      "summary": "",
+      "date": "2026-12-28",
+      "topics": [
+        "bollywood",
+        "box-office"
+      ],
+      "sources": [
+        {
+          "outlet": "Koimoi",
+          "type": "news",
+          "url": "https://www.koimoi.com/box-office/dune-3-india-box-office-day-10-timothee-chalamet-zendayas-threequel-might-wrap-its-run-crossing-the-50-crore-mark/"
+        },
+        {
+          "outlet": "PINKVILLA",
+          "type": "news",
+          "url": "https://www.pinkvilla.com/entertainment/box-office/dune-part-3-opening-week-box-office-timothee-chalamet-and-zendayas-film-collects-rs-37-crore-in-7-days-surpasses-dune-2-in-india-1407133"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-28T16:06:52+05:30",
+      "brief": "Dune Part 3 Opening Week Box Office: Timothée Chalamet and Zendaya's film collects Rs 37 crore in 7 days, surpasses Dune 2 in India. A Bollywood story. Covered by Koimoi and PINKVILLA.",
+      "image_credit": "PINKVILLA",
+      "image": "images/dune-part-3-opening-week-box-office-timoth-e-chalamet-and-ze.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "athimanoharam-box-office-collection-day-1-mohanlal-film-gros",
       "headline": "Athimanoharam box office collection Day 1: Mohanlal film grosses Rs 10.85 cr, beats Thudarum",
@@ -79,16 +171,6 @@
           "outlet": "Bollywood Hungama",
           "type": "news",
           "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-box-office-shah-rukh-khan-starrer-earns-a-whopping-98-84-from-hindi-in-opening-weekend-telugu-and-tamil-contribute-just-rs-1-88-crores-combined/"
-        },
-        {
-          "outlet": "Bollywood Hungama",
-          "type": "news",
-          "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-overseas-box-office-shah-rukh-khan-starrer-records-his-third-biggest-opening-weekend-with-usd-13-40-million/"
-        },
-        {
-          "outlet": "PINKVILLA",
-          "type": "news",
-          "url": "https://www.pinkvilla.com/entertainment/box-office/box-office-shah-rukh-khans-king-fetches-usd-12-50-million-overseas-grosses-rs-314-crore-worldwide-1407174"
         },
         {
           "outlet": "PINKVILLA",
@@ -214,6 +296,11 @@
           "outlet": "The Indian Express",
           "type": "news",
           "url": "https://indianexpress.com/article/entertainment/bollywood/king-box-office-collection-day-3-shah-rukh-khan-suhana-khan-live-updates-11021954/"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/king-8-cuts-durga-puja-scene-deleted-shah-rukh-khan-suhana-khan-fight-scene-trimmed-11021947/"
         },
         {
           "outlet": "The Indian Express",
@@ -363,6 +450,11 @@
         {
           "outlet": "Times of India",
           "type": "news",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khans-king-co-star-voices-regret-over-deleted-durga-puja-sequenceyears-of-hard-work-behind-2-minute-scene/articleshow/137103969.cms"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
           "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/unshakable-siddharth-anand-lauds-shah-rukh-khan-as-king-storms-past-rs-165-crore-amid-paid-negativity-claims/articleshow/137099832.cms"
         },
         {
@@ -374,6 +466,11 @@
           "outlet": "Koimoi",
           "type": "news",
           "url": "https://www.koimoi.com/box-office/avengers-doomsday-india-box-office-day-11-a-solid-2nd-sunday-with-0-drop-from-2nd-saturday-only-30-28-crore-away-from-final-milestone/"
+        },
+        {
+          "outlet": "PINKVILLA",
+          "type": "news",
+          "url": "https://www.pinkvilla.com/entertainment/box-office/box-office-shah-rukh-khans-king-fetches-usd-12-50-million-overseas-grosses-rs-314-crore-worldwide-1407174"
         },
         {
           "outlet": "PINKVILLA",
@@ -448,22 +545,12 @@
         {
           "outlet": "The Indian Express",
           "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/bollywood/king-8-cuts-durga-puja-scene-deleted-shah-rukh-khan-suhana-khan-fight-scene-trimmed-11021947/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
           "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-king-siddharth-anand-delete-durga-puja-scene-after-controversy-11021808/"
         },
         {
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://www.hindustantimes.com/entertainment/bollywood/shah-rukh-khan-king-co-star-pens-emotional-note-after-removal-of-controversial-goddess-durga-scene-says-hard-work-can-never-be-erased-101798376632770.html"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khans-king-co-star-voices-regret-over-deleted-durga-puja-sequenceyears-of-hard-work-behind-2-minute-scene/articleshow/137103969.cms"
         }
       ],
       "source_count": 6,
@@ -472,7 +559,6 @@
       "official_source": false,
       "published_at": "2026-12-28T15:30:18+05:30",
       "brief": "King Box Office: Shah Rukh Khan starrer earns a whopping 98.84% from Hindi in opening weekend; Telugu and Tamil contribute just Rs. 1.88 crores combined. Covered by 6 outlets, including Bollywood Hungama and PINKVILLA.",
-      "image_credit": "Bollywood Hungama",
       "image": "images/king-box-office-shah-rukh-khan-starrer-earns-a-whopping-98-8.jpg",
       "image_kind": "photo"
     },
@@ -483,8 +569,7 @@
       "date": "2026-12-28",
       "topics": [
         "bollywood",
-        "box-office",
-        "hollywood"
+        "box-office"
       ],
       "sources": [
         {
@@ -501,11 +586,6 @@
           "outlet": "Koimoi",
           "type": "news",
           "url": "https://www.koimoi.com/box-office/highest-grossers/top-10-highest-grossing-bollywood-films-of-2026-at-the-indian-box-office/"
-        },
-        {
-          "outlet": "Koimoi",
-          "type": "news",
-          "url": "https://www.koimoi.com/box-office/hollywood-highest/all-time-highest-hollywood-grossers-in-india/"
         },
         {
           "outlet": "Hindustan Times",
@@ -750,36 +830,6 @@
       "published_at": "2026-12-28T11:53:26+05:30",
       "brief": "Chinmayi Sripaada says good thing Virat Kohli, Anushka Sharma left India after Kabini incident; Madhuri Dixit’s husband Shriram Nene backs him. Covered by The Indian Express and Hindustan Times.",
       "image": "images/chinmayi-sripaada-says-good-thing-virat-kohli-anushka-sharma.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "norbert-putnam-bassist-for-elvis-presley-and-producer-of-car",
-      "headline": "Norbert Putnam, Bassist for Elvis Presley and Producer of Career-Making Jimmy Buffett and Dan Fogelberg Hits, Dies at 84",
-      "summary": "",
-      "date": "2026-12-28",
-      "topics": [
-        "bollywood",
-        "hollywood"
-      ],
-      "sources": [
-        {
-          "outlet": "Variety",
-          "type": "news",
-          "url": "https://variety.com/2026/music/obituaries-people-news/norbert-putnam-dead-producer-elvis-presley-jimmy-buffett-1236984552/"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/norbert-putnam-musician-dead-bass-player-producer-1237259116/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-28T11:30:10+05:30",
-      "brief": "Norbert Putnam, Bassist for Elvis Presley and Producer of Career-Making Jimmy Buffett and Dan Fogelberg Hits, Dies at 84. A Bollywood story. Covered by Variety and Deadline.",
-      "image": "images/norbert-putnam-bassist-for-elvis-presley-and-producer-of-car.jpg",
       "image_kind": "photo"
     },
     {
