@@ -1,9 +1,41 @@
 {
-  "generated_at": "2026-12-28 22:54 UTC",
-  "generated_at_ist": "29 Dec 2026, 04:24 AM IST",
-  "story_count": 28,
+  "generated_at": "2026-12-28 23:24 UTC",
+  "generated_at_ist": "29 Dec 2026, 04:54 AM IST",
+  "story_count": 29,
   "method": "RSS (Google News + Bollywood trade/Hollywood outlets + official studio/label YouTube trailer uploads) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
+    {
+      "id": "daniel-lillford-dies-character-actor-played-private-colonel-",
+      "headline": "Daniel Lillford Dies: Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’",
+      "summary": "",
+      "date": "2026-12-28",
+      "topics": [
+        "celeb",
+        "hollywood",
+        "trailer"
+      ],
+      "sources": [
+        {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/daniel-lillford-dead-trailer-park-boys-actor-1236786540/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/daniel-lillford-dies-private-colonel-leslie-dancer-trailer-park-boys-1237259357/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-29T04:29:41+05:30",
+      "brief": "Daniel Lillford Dies: Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’. A celebrity story. Covered by The Hollywood Reporter and Deadline.",
+      "image_credit": "The Hollywood Reporter",
+      "image": "images/daniel-lillford-dies-character-actor-played-private-colonel-.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "bridgerton-season-5-teaser-francesca-takes-the-lead-as-the-s",
       "headline": "Bridgerton Season 5 teaser: Francesca takes the lead as the show explores queer romance",
@@ -136,11 +168,6 @@
       ],
       "sources": [
         {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/eve-brenner-dead-great-mouse-detective-baskets-star-trek-1236786408/"
-        },
-        {
           "outlet": "Variety",
           "type": "news",
           "url": "https://variety.com/2026/film/people-news/eve-brenner-dead-mouse-detective-1236985227/"
@@ -151,12 +178,12 @@
           "url": "https://deadline.com/2026/12/eve-brenner-dead-great-mouse-detective-1237259324/"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "official_source": false,
       "published_at": "2026-12-29T02:50:24+05:30",
-      "brief": "Eve Brenner Dies: ‘Great Mouse Detective’s Mouse Queen, Longtime TV & Film Character Actor Was 101. A celebrity story. Covered by 3 outlets, including The Hollywood Reporter and Variety.",
+      "brief": "Eve Brenner Dies: ‘Great Mouse Detective’s Mouse Queen, Longtime TV & Film Character Actor Was 101. A celebrity story. Covered by Variety and Deadline.",
       "image": "images/eve-brenner-dies-great-mouse-detective-s-mouse-queen-longtim.jpg",
       "image_kind": "photo"
     },
