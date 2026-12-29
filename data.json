@@ -1,9 +1,40 @@
 {
-  "generated_at": "2026-12-29 20:55 UTC",
-  "generated_at_ist": "30 Dec 2026, 02:25 AM IST",
-  "story_count": 20,
+  "generated_at": "2026-12-29 21:25 UTC",
+  "generated_at_ist": "30 Dec 2026, 02:55 AM IST",
+  "story_count": 21,
   "method": "RSS (Google News + Bollywood trade/Hollywood outlets + official studio/label YouTube trailer uploads) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
+    {
+      "id": "broadway-box-office-has-bountiful-christmas-week-hamilton-to",
+      "headline": "Broadway Box Office Has Bountiful Christmas Week; ‘Hamilton’ Tops $4 Million Take",
+      "summary": "",
+      "date": "2026-12-29",
+      "topics": [
+        "box-office",
+        "hollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/business/business-news/broadway-box-office-christmas-week-1236786923/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/broadway-box-office-december-27-2026-1237259724/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-30T02:44:36+05:30",
+      "brief": "Broadway Box Office Has Bountiful Christmas Week; ‘Hamilton’ Tops $4 Million Take. A box-office story. Covered by The Hollywood Reporter and Deadline.",
+      "image_credit": "The Hollywood Reporter",
+      "image": "images/broadway-box-office-has-bountiful-christmas-week-hamilton-to.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "clint-eastwood-s-daughter-francesca-eastwood-remembers-him-a",
       "headline": "Clint Eastwood's daughter Francesca Eastwood remembers him as ‘powerful, gentle and kind’ in heartfelt tribute, shares the last photo she took of him",
