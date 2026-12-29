@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29 15:25 UTC",
-  "generated_at_ist": "29 Dec 2026, 08:55 PM IST",
-  "story_count": 24,
+  "generated_at": "2026-12-29 15:55 UTC",
+  "generated_at_ist": "29 Dec 2026, 09:25 PM IST",
+  "story_count": 23,
   "method": "RSS (Google News + Bollywood trade/Hollywood outlets + official studio/label YouTube trailer uploads) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
     {
@@ -406,7 +406,17 @@
         {
           "outlet": "Hindustan Times",
           "type": "news",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/king-stuntwoman-involved-in-controversial-durga-puja-fight-sequence-says-negative-comments-on-might-not-affect-shah-rukh-khan-but-it-affects-her-101798558253630.html"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
           "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-12-marvel-spectacle-outpaces-spider-man-brand-new-day-crosses-481-crore-101798462777982.html"
+        },
+        {
+          "outlet": "Times of India",
+          "type": "news",
+          "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/nani-praises-vishnu-vishal-and-mamitha-baijus-irandu-vaanam-as-the-sci-fi-romance-wins-hearts-says-every-moment-every-performance-worked-like-magic/articleshow/137145154.cms"
         },
         {
           "outlet": "Koimoi",
@@ -443,10 +453,43 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "official_source": false,
-      "published_at": "2026-12-29T20:46:19+05:30",
+      "published_at": "2026-12-29T21:18:11+05:30",
       "brief": "Top 10 Highest-Grossing Bollywood Films of 2026 at Worldwide Box Office: Ramayana rules with Rs. 1907 crore, King heads for Rs. 500 crore plus final. Covered by 6 outlets, including Bollywood Hungama and The Indian Express.",
-      "image_credit": "Bollywood Hungama",
       "image": "images/top-10-highest-grossing-bollywood-films-of-2026-at-worldwide.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "naseeruddin-shah-offers-sympathies-to-virat-kohli-anushka-sh",
+      "headline": "Naseeruddin Shah offers sympathies to Virat Kohli, Anushka Sharma after Kabini incident, calls cricketer 'inspirational' 8 years after criticising him",
+      "summary": "",
+      "date": "2026-12-29",
+      "topics": [
+        "bollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "Bollywood Hungama",
+          "type": "news",
+          "url": "https://www.bollywoodhungama.com/news/features/kashmera-shah-supports-virat-kohli-and-anushka-sharma-after-kabini-highway-incident-as-a-mother-his-post-made-my-heart-sink/"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/naseeruddin-shah-offers-sympathies-to-virat-kohli-anushka-sharma-after-kabini-incident-calls-cricketer-inspirational-8-years-after-criticising-him-101798509602688.html"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/naseeruddin-shah-backs-virat-kohli-after-kabini-incident-8-years-after-calling-him-worst-behaved-11024009/"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "official_source": false,
+      "published_at": "2026-12-29T21:04:44+05:30",
+      "brief": "Naseeruddin Shah offers sympathies to Virat Kohli, Anushka Sharma after Kabini incident, calls cricketer 'inspirational' 8 years after criticising him. Covered by 3 outlets, including Bollywood Hungama and Hindustan Times.",
+      "image": "images/naseeruddin-shah-offers-sympathies-to-virat-kohli-anushka-sh.jpg",
       "image_kind": "photo"
     },
     {
@@ -481,7 +524,6 @@
       "official_source": false,
       "published_at": "2026-12-29T20:12:20+05:30",
       "brief": "Huma Qureshi’s new rental deal: Actress leases her 936 sq ft Mumbai apartment for 11 months. A Bollywood story. Covered by 3 outlets, including Bollywood Hungama and Hindustan Times.",
-      "image_credit": "Bollywood Hungama",
       "image": "images/huma-qureshi-s-new-rental-deal-actress-leases-her-936-sq-ft-.jpg",
       "image_kind": "photo"
     },
@@ -538,11 +580,6 @@
           "outlet": "The Indian Express",
           "type": "news",
           "url": "https://indianexpress.com/article/entertainment/telugu/how-k-balachander-described-chiranjeevi-mix-of-kamal-haasan-and-rajinikanth-11021696/"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/telugu/chiranjeevi-gets-kamal-haasan-talking-on-netflix-talk-show-megaverse-11016850/"
         },
         {
           "outlet": "Hindustan Times",
@@ -615,35 +652,6 @@
       "published_at": "2026-12-29T17:13:56+05:30",
       "brief": "Karthik Subbaraj likens Irandu Vaanam to a Christopher Nolan sci-fi; former ISRO scientist Nambi Narayanan calls film moving ‘in the age of violence’. Covered by Hindustan Times and Times of India.",
       "image": "images/karthik-subbaraj-likens-irandu-vaanam-to-a-christopher-nolan.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "taapsee-pannu-reacts-to-genelia-deshmukh-getting-trolled-for",
-      "headline": "Taapsee Pannu reacts to Genelia Deshmukh getting trolled for her “I am not a feminist” remark; says, “Every human being has the right to have an opinion”",
-      "summary": "",
-      "date": "2026-12-29",
-      "topics": [
-        "bollywood"
-      ],
-      "sources": [
-        {
-          "outlet": "Bollywood Hungama",
-          "type": "news",
-          "url": "https://www.bollywoodhungama.com/news/features/taapsee-pannu-reacts-to-genelia-deshmukh-getting-trolled-for-her-i-am-not-a-feminist-remark-says-every-human-being-has-the-right-to-have-an-opinion/"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/htcity/cinema/exclusive-taapsee-pannu-weighs-in-on-the-feminism-debate-genelia-deshmukh-getting-trolled-for-her-opinion-101798478346004.html"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-29T16:32:25+05:30",
-      "brief": "Taapsee Pannu reacts to Genelia Deshmukh getting trolled for her “I am not a feminist” remark; says, “Every human being has the right to have an opinion”. Covered by Bollywood Hungama and Hindustan Times.",
-      "image": "images/taapsee-pannu-reacts-to-genelia-deshmukh-getting-trolled-for.jpg",
       "image_kind": "photo"
     },
     {
@@ -916,35 +924,6 @@
       "published_at": "2026-12-29T09:30:00+05:30",
       "brief": "John Abraham gets emotional as he reveals about his mother’s dementia, says it is heartbreaking that she no longer recognises him. A Bollywood story. Covered by The Indian Express and Hindustan Times.",
       "image": "images/john-abraham-gets-emotional-as-he-reveals-about-his-mother-s.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "naseeruddin-shah-offers-sympathies-to-virat-kohli-anushka-sh",
-      "headline": "Naseeruddin Shah offers sympathies to Virat Kohli, Anushka Sharma after Kabini incident, calls cricketer 'inspirational' 8 years after criticising him",
-      "summary": "",
-      "date": "2026-12-29",
-      "topics": [
-        "bollywood"
-      ],
-      "sources": [
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/bollywood/naseeruddin-shah-backs-virat-kohli-after-kabini-incident-8-years-after-calling-him-worst-behaved-11024009/"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/entertainment/bollywood/naseeruddin-shah-offers-sympathies-to-virat-kohli-anushka-sharma-after-kabini-incident-calls-cricketer-inspirational-8-years-after-criticising-him-101798509602688.html"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-29T08:23:35+05:30",
-      "brief": "Naseeruddin Shah offers sympathies to Virat Kohli, Anushka Sharma after Kabini incident, calls cricketer 'inspirational' 8 years after criticising him. Covered by The Indian Express and Hindustan Times.",
-      "image": "images/naseeruddin-shah-offers-sympathies-to-virat-kohli-anushka-sh.jpg",
       "image_kind": "photo"
     },
     {
