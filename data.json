@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29 21:55 UTC",
-  "generated_at_ist": "30 Dec 2026, 03:25 AM IST",
+  "generated_at": "2026-12-29 22:25 UTC",
+  "generated_at_ist": "30 Dec 2026, 03:55 AM IST",
   "story_count": 22,
   "method": "RSS (Google News + Bollywood trade/Hollywood outlets + official studio/label YouTube trailer uploads) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
     {
-      "id": "seth-rogen-s-mom-slams-author-joyce-carol-oates-for-calling-",
-      "headline": "Seth Rogen’s Mom Slams Author Joyce Carol Oates for Calling Him ‘Thoroughly Unattractive’ in ‘The Invite’: ‘You Are Not a Nice Person!’",
+      "id": "judge-rules-trump-media-s-service-offering-preferential-acce",
+      "headline": "Judge Rules Trump Media’s Service Offering ‘Preferential’ Access to President’s Truth Social Posts Is Likely Unconstitutional",
       "summary": "",
       "date": "2026-12-29",
       "topics": [
@@ -15,24 +15,24 @@
       ],
       "sources": [
         {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/joyce-carol-body-shame-seth-rogen-the-invite-1236786768/"
-        },
-        {
           "outlet": "Variety",
           "type": "news",
-          "url": "https://variety.com/2026/film/news/seth-rogen-mom-slams-joyce-carol-oates-unattractive-1236985654/"
+          "url": "https://variety.com/2026/digital/news/judge-rules-trump-media-preferential-truth-social-posts-unconstitutional-1236985660/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/truth-truth-social-posts-first-amendment-violation-1237259806/"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "official_source": false,
-      "published_at": "2026-12-30T03:02:34+05:30",
-      "brief": "Seth Rogen’s Mom Slams Author Joyce Carol Oates for Calling Him ‘Thoroughly Unattractive’ in ‘The Invite’: ‘You Are Not a Nice Person!’. A Bollywood story. Covered by The Hollywood Reporter and Variety.",
-      "image_credit": "The Hollywood Reporter",
-      "image": "images/seth-rogen-s-mom-slams-author-joyce-carol-oates-for-calling-.jpg",
+      "published_at": "2026-12-30T03:40:33+05:30",
+      "brief": "Judge Rules Trump Media’s Service Offering ‘Preferential’ Access to President’s Truth Social Posts Is Likely Unconstitutional. A Bollywood story. Covered by Variety and Deadline.",
+      "image_credit": "Variety",
+      "image": "images/judge-rules-trump-media-s-service-offering-preferential-acce.jpg",
       "image_kind": "photo"
     },
     {
@@ -450,11 +450,6 @@
           "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khan-and-his-production-house-take-king-trailer-down-amid-backlash-over-durga-puja-fight-scene/articleshow/137141038.cms"
         },
         {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-second-monday-1237259575/"
-        },
-        {
           "outlet": "Bollywood Hungama",
           "type": "news",
           "url": "https://www.bollywoodhungama.com/news/features/king-arshad-warsi-praises-siddharth-anands-vision-and-shah-rukh-khans-performance-calls-him-the-one-and-only-king/"
@@ -560,12 +555,12 @@
           "url": "https://www.koimoi.com/box-office/amba-box-office-its-the-highest-grossing-gujarati-film-of-2026-leading-the-2-film-by-a-whopping-113/"
         }
       ],
-      "source_count": 7,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "official_source": false,
       "published_at": "2026-12-29T23:46:58+05:30",
-      "brief": "Top 10 Highest-Grossing Bollywood Films of 2026 at Worldwide Box Office: Ramayana rules with Rs. 1907 crore, King heads for Rs. 500 crore plus final. Covered by 7 outlets, including Bollywood Hungama and Koimoi.",
+      "brief": "Top 10 Highest-Grossing Bollywood Films of 2026 at Worldwide Box Office: Ramayana rules with Rs. 1907 crore, King heads for Rs. 500 crore plus final. Covered by 6 outlets, including Bollywood Hungama and Koimoi.",
       "image": "images/top-10-highest-grossing-bollywood-films-of-2026-at-worldwide.jpg",
       "image_kind": "photo"
     },
