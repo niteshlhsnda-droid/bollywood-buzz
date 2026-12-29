@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29 15:55 UTC",
-  "generated_at_ist": "29 Dec 2026, 09:25 PM IST",
-  "story_count": 23,
+  "generated_at": "2026-12-29 16:25 UTC",
+  "generated_at_ist": "29 Dec 2026, 09:55 PM IST",
+  "story_count": 20,
   "method": "RSS (Google News + Bollywood trade/Hollywood outlets + official studio/label YouTube trailer uploads) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
     {
@@ -67,6 +67,11 @@
           "outlet": "The Indian Express",
           "type": "news",
           "url": "https://indianexpress.com/article/entertainment/bollywood/king-box-office-collection-prediction-day-1-shah-rukh-khan-advance-booking-11017535/"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/complaint-filed-against-shah-rukh-khan-producers-over-portrayal-of-burqa-clad-woman-in-king-101798560303372.html"
         },
         {
           "outlet": "Hindustan Times",
@@ -421,12 +426,7 @@
         {
           "outlet": "Koimoi",
           "type": "news",
-          "url": "https://www.koimoi.com/box-office/reality-box-office-day-4-kiran-abbavaram-beats-balakrishnas-dada-on-1st-monday-despite-49-drop/"
-        },
-        {
-          "outlet": "Koimoi",
-          "type": "news",
-          "url": "https://www.koimoi.com/box-office/dada-box-office-collection-day-5-registers-nandamuri-balakrishnas-lowest-1st-monday-in-the-post-covid-era/"
+          "url": "https://www.koimoi.com/box-office/amba-box-office-its-the-highest-grossing-gujarati-film-of-2026-leading-the-2-film-by-a-whopping-113/"
         },
         {
           "outlet": "PINKVILLA",
@@ -453,7 +453,7 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "official_source": false,
-      "published_at": "2026-12-29T21:18:11+05:30",
+      "published_at": "2026-12-29T21:42:24+05:30",
       "brief": "Top 10 Highest-Grossing Bollywood Films of 2026 at Worldwide Box Office: Ramayana rules with Rs. 1907 crore, King heads for Rs. 500 crore plus final. Covered by 6 outlets, including Bollywood Hungama and The Indian Express.",
       "image": "images/top-10-highest-grossing-bollywood-films-of-2026-at-worldwide.jpg",
       "image_kind": "photo"
@@ -718,35 +718,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "producer-distributor-asks-filmmakers-to-reconsider-january-1",
-      "headline": "Producer-distributor asks filmmakers to reconsider January 1 releases amid bottleneck of over 8 films, including Asareeri and Mysaa",
-      "summary": "",
-      "date": "2026-12-29",
-      "topics": [
-        "bollywood"
-      ],
-      "sources": [
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/producer-distributor-asks-filmmakers-to-reconsider-january-1-releases-amid-bottleneck-of-over-8-films-including-asareeri-and-mysaa-101798530779753.html"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/tamil-and-telugu-producer-distributor-urge-filmmakers-to-reconsider-january-1-release-dates-amid-screen-crunch-for-8-films/articleshow/137136214.cms"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-29T15:49:02+05:30",
-      "brief": "Producer-distributor asks filmmakers to reconsider January 1 releases amid bottleneck of over 8 films, including Asareeri and Mysaa. A Bollywood story. Covered by Hindustan Times and Times of India.",
-      "image": "images/producer-distributor-asks-filmmakers-to-reconsider-january-1.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "pritam-is-struggling-to-accept-his-mother-s-death-recalls-fi",
       "headline": "Pritam is struggling to accept his mother's death, recalls final moments with her in emotional tribute",
       "summary": "",
@@ -802,35 +773,6 @@
       "published_at": "2026-12-29T15:30:00+05:30",
       "brief": "The Push for a Federal Film and TV Tax Credit Will Resume in 2027, Vows Adam Schiff. A Hollywood story. Covered by The Hollywood Reporter and Variety.",
       "image": "images/the-push-for-a-federal-film-and-tv-tax-credit-will-resume-in.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "amitabh-bachchan-sent-a-voice-note-daily-to-help-raju-srivas",
-      "headline": "Amitabh Bachchan sent a voice note daily to help Raju Srivastava during 41-day coma, says family",
-      "summary": "",
-      "date": "2026-12-29",
-      "topics": [
-        "bollywood"
-      ],
-      "sources": [
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/bollywood/amitabh-bachchan-voice-notes-raju-srivastava-41-days-coma-eyes-moved-11025227/"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/amitabh-bachchan-sent-daily-voice-notes-to-raju-srivastava-while-he-was-in-a-coma-for-41-days-the-comedians-children-recall-the-stars-emotional-gesture/articleshow/137134796.cms"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-29T14:57:37+05:30",
-      "brief": "Amitabh Bachchan sent a voice note daily to help Raju Srivastava during 41-day coma, says family. A Bollywood story. Covered by The Indian Express and Times of India.",
-      "image": "images/amitabh-bachchan-sent-a-voice-note-daily-to-help-raju-srivas.jpg",
       "image_kind": "photo"
     },
     {
@@ -924,37 +866,6 @@
       "published_at": "2026-12-29T09:30:00+05:30",
       "brief": "John Abraham gets emotional as he reveals about his mother’s dementia, says it is heartbreaking that she no longer recognises him. A Bollywood story. Covered by The Indian Express and Hindustan Times.",
       "image": "images/john-abraham-gets-emotional-as-he-reveals-about-his-mother-s.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "daniel-lillford-dies-character-actor-played-private-colonel-",
-      "headline": "Daniel Lillford Dies: Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’",
-      "summary": "",
-      "date": "2026-12-28",
-      "topics": [
-        "celeb",
-        "hollywood",
-        "trailer"
-      ],
-      "sources": [
-        {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/daniel-lillford-dead-trailer-park-boys-actor-1236786540/"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/daniel-lillford-dies-private-colonel-leslie-dancer-trailer-park-boys-1237259357/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-29T04:29:41+05:30",
-      "brief": "Daniel Lillford Dies: Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’. A celebrity story. Covered by The Hollywood Reporter and Deadline.",
-      "image": "images/daniel-lillford-dies-character-actor-played-private-colonel-.jpg",
       "image_kind": "photo"
     },
     {
