@@ -1,9 +1,40 @@
 {
-  "generated_at": "2026-12-29 21:25 UTC",
-  "generated_at_ist": "30 Dec 2026, 02:55 AM IST",
-  "story_count": 21,
+  "generated_at": "2026-12-29 21:55 UTC",
+  "generated_at_ist": "30 Dec 2026, 03:25 AM IST",
+  "story_count": 22,
   "method": "RSS (Google News + Bollywood trade/Hollywood outlets + official studio/label YouTube trailer uploads) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
+    {
+      "id": "seth-rogen-s-mom-slams-author-joyce-carol-oates-for-calling-",
+      "headline": "Seth Rogen’s Mom Slams Author Joyce Carol Oates for Calling Him ‘Thoroughly Unattractive’ in ‘The Invite’: ‘You Are Not a Nice Person!’",
+      "summary": "",
+      "date": "2026-12-29",
+      "topics": [
+        "bollywood",
+        "hollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/joyce-carol-body-shame-seth-rogen-the-invite-1236786768/"
+        },
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/2026/film/news/seth-rogen-mom-slams-joyce-carol-oates-unattractive-1236985654/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-30T03:02:34+05:30",
+      "brief": "Seth Rogen’s Mom Slams Author Joyce Carol Oates for Calling Him ‘Thoroughly Unattractive’ in ‘The Invite’: ‘You Are Not a Nice Person!’. A Bollywood story. Covered by The Hollywood Reporter and Variety.",
+      "image_credit": "The Hollywood Reporter",
+      "image": "images/seth-rogen-s-mom-slams-author-joyce-carol-oates-for-calling-.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "broadway-box-office-has-bountiful-christmas-week-hamilton-to",
       "headline": "Broadway Box Office Has Bountiful Christmas Week; ‘Hamilton’ Tops $4 Million Take",
@@ -31,7 +62,6 @@
       "official_source": false,
       "published_at": "2026-12-30T02:44:36+05:30",
       "brief": "Broadway Box Office Has Bountiful Christmas Week; ‘Hamilton’ Tops $4 Million Take. A box-office story. Covered by The Hollywood Reporter and Deadline.",
-      "image_credit": "The Hollywood Reporter",
       "image": "images/broadway-box-office-has-bountiful-christmas-week-hamilton-to.jpg",
       "image_kind": "photo"
     },
