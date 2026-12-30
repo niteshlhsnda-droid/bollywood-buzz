@@ -1,12 +1,85 @@
 {
-  "generated_at": "2026-12-30 23:28 UTC",
-  "generated_at_ist": "31 Dec 2026, 04:58 AM IST",
-  "story_count": 52,
+  "generated_at": "2026-12-30 23:58 UTC",
+  "generated_at_ist": "31 Dec 2026, 05:28 AM IST",
+  "story_count": 54,
   "method": "RSS (Google News + Bollywood trade/Hollywood outlets + official studio/label YouTube trailer uploads) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
     {
+      "id": "netflix-wins-christmas-day-nfl-showdown-bills-broncos-set-ch",
+      "headline": "Netflix Wins Christmas Day NFL Showdown, Bills-Broncos Set Christmas and Streaming Records",
+      "summary": "",
+      "date": "2026-12-30",
+      "topics": [
+        "hollywood",
+        "ott"
+      ],
+      "sources": [
+        {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/netflix-christmas-day-nfl-showdown-bills-broncos-ratings-1236787651/"
+        },
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/2026/tv/news/bills-broncos-christmas-game-netflix-viewership-record-1236986544/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/record-breaking-nfl-football-christmas-day-netflix-1237260298/"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "official_source": false,
+      "published_at": "2026-12-31T05:26:30+05:30",
+      "brief": "Netflix Wins Christmas Day NFL Showdown, Bills-Broncos Set Christmas and Streaming Records. A Hollywood story. Covered by 3 outlets, including The Hollywood Reporter and Variety.",
+      "image_credit": "The Hollywood Reporter",
+      "image": "images/netflix-wins-christmas-day-nfl-showdown-bills-broncos-set-ch.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "king-s-new-year-honors-list-netflix-uk-chief-anne-mensah-and",
+      "headline": "King’s New Year Honors List: Netflix UK Chief Anne Mensah And ‘Wallace & Gromit’ Creator Nick Park Feted",
+      "summary": "",
+      "date": "2026-12-30",
+      "topics": [
+        "celeb",
+        "hollywood",
+        "ott"
+      ],
+      "sources": [
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://www.hindustantimes.com/entertainment/tv/wallace-and-gromit-creator-and-f1-champion-star-in-uk-new-year-honours-101798669876642.html"
+        },
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://variety.com/2026/film/global/nick-park-knighted-in-uk-new-year-honors-list-1236986581/"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://deadline.com/2026/12/king-new-year-honors-netflix-anne-mensah-nick-park-1237260071/"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "official_source": false,
+      "published_at": "2026-12-31T05:12:12+05:30",
+      "brief": "King’s New Year Honors List: Netflix UK Chief Anne Mensah And ‘Wallace & Gromit’ Creator Nick Park Feted. A celebrity story. Covered by 3 outlets, including Hindustan Times and Variety.",
+      "image_credit": "Hindustan Times",
+      "image": "images/king-s-new-year-honors-list-netflix-uk-chief-anne-mensah-and.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "clint-eastwood-s-death-certificate-confirms-he-was-cremated-",
-      "headline": "Clint Eastwood's death certificate confirms he was cremated; Hollywood legend's final resting place revealed - The Times of India",
+      "headline": "Clint Eastwood's death certificate confirms he was cremated; Hollywood legend's final resting place revea - The Times of India",
       "summary": "",
       "date": "2026-12-31",
       "topics": [
@@ -21,7 +94,7 @@
         {
           "outlet": "The Times of India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOdWUxVDlKbWdLQXZZVlAzZG5XZ1c0MkxIMkJEZGV4OU0tWGI1WUpJQ2lYbTFQTUhmQ0VxazRTV2t3U0pITS1IOFNSSHF2RFA3d3UwMHlRWUd1Y3d6dDVZbWIta0t1NHR5N0k1X29KV1k1UW9IX0d2WHByOFFRMlM1bjBLM3ZnX1pQTnplNEdwMFBYYUFRUjhJbU01VGpZMWhxYnF0SWc3eWdDb2xZeUFLQ2M0VHFuMjhkX1NRQzRxUVlQUF81RDVTemNjZTdla2pERHJNeWJQaGtNek9haWpDZmQzeEYzcVkteUoxQkJzVERqbHhucmlFU0RwaXhQQUVjSFhDOFVlRnMteXJVMkdWeWRRTC1SR1ZHcjNHcFJPMmQ3THFWZHJnd2pmd04?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOdWUxVDlKbWdLQXZZVlAzZG5XZ1c0MkxIMkJEZGV4OU0tWGI1WUpJQ2lYbTFQTUhmQ0VxazRTV2t3U0pITS1IOFNSSHF2RFA3d3UwMHlRWUd1Y3d6dDVZbWIta0t1NHR5N0k1X29KV1k1UW9IX0d2WHByOFFRMlM1bjBLM3ZnX1pQTnplNEdwMFBYYUFRUjhJbU01VGpZMWhxYnF0SWc3eWdDb2xZeUFLQ2M0VHFuMjhkX1NRQzRxUVlQUF81RDVTemNjZTdla2pERHJNeWJQaGtNek9haWpDZmQzeEYzcVkteUoxQkJzVERqbHhucmlFU0RwaXhQQUVjSFhDOFVlRnMteXJVMkdWeWRRTC1SR1ZHcjNHcFJPMmQ3THFWZHJnd2pmd07SAbICQVVfeXFMUDZBUlhhSmpmWkNZTnJLcGgycWFKUGhVcjg1b21nOFN4bnZYWElMbGowN01kOTh2M1dMZk9iYjNWOGZsVEF3QjNqSlN1WVh4bzFjek96S2NEMGNfRU03TTBhZWhycWdHNGw1anZqNUVxX1NsX3RXdW9CMmVhcS00T09mX0UyamgwaDY1SlptcmtzMTVfcWpHZHpjeFdQODdBUk96cF9xb3JqNGRYb25xbzljRUJkdl8tVDhtaDRULWlRZEI1QmloX1lidnZLSWNYckQ4dV9zdlctOUVmTDUyd1hMdENQc3hGLXBObDEwVVZKSnMzWlNQQ1BEMkl2S1lCUHpnT2ZlSnRlcVNzQ19qRUcwSDJuTWZlb3FlMnpfNVpCSjJwSF9yV2JodFQwOTFadUp3?oc=5"
         },
         {
           "outlet": "Times of India",
@@ -39,14 +112,13 @@
       "genuineness_label": "Verified",
       "official_source": false,
       "published_at": "2026-12-31T04:45:50+05:30",
-      "brief": "Clint Eastwood's death certificate confirms he was cremated; Hollywood legend's final resting place revealed. A Hollywood story. Covered by 3 outlets, including The Hollywood Reporter and The Times of India.",
-      "image_credit": "The Hollywood Reporter",
+      "brief": "Clint Eastwood's death certificate confirms he was cremated; Hollywood legend's final resting place revea. A Hollywood story. Covered by 3 outlets, including The Hollywood Reporter and The Times of India.",
       "image": "images/clint-eastwood-s-death-certificate-confirms-he-was-cremated-.jpg",
       "image_kind": "photo"
     },
     {
-      "id": "hollywood-chamber-of-commerce-to-honor-rapper-lil-wayne-with",
-      "headline": "HOLLYWOOD CHAMBER OF COMMERCE TO HONOR RAPPER LIL WAYNE WITH STAR ON THE HOLLYWOOD WALK OF FAME - Hollywood Walk of Fame",
+      "id": "weezy-opens-2027-lil-wayne-set-to-claim-the-first-hollywood-",
+      "headline": "Weezy Opens 2027: Lil Wayne Set To Claim The First Hollywood Walk Of Fame Star Of The New Year - Capital FM Africa",
       "summary": "",
       "date": "2026-12-30",
       "topics": [
@@ -55,9 +127,9 @@
       ],
       "sources": [
         {
-          "outlet": "XXL Mag",
+          "outlet": "The Source Magazine",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QTWlpamhOZFZJeFZDRnliWEk4dzhGaFJoS3FfcXVEZTZ2Z0dSRzkxRHNrSmhSUGt1THN0VDlqdEJ2X0RjdnVYd1RtWWlsNWdwZjlvTXo5aFFxdGNqMk5MR3hZNFFYbTBuYmhkcTMydw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMzRfMU9HOXgzREZzNXZwR1BBWW5remM3Z3N4ZHA3UldWcmZoWEFqemdELTE0ZHN2OHRMM1NJcHY3SGFlRjBBbjRoUFJhdnp2XzhFRzdUYVpGRFVwNHFkeTlUbDZUMVpPRnhkT0VIZUhqQU1pRXNwWjFjbTVITkJYLUIzemVWeU1RcEdGeUpUTWU5WHFsQzl0SlNPZ3A?oc=5"
         },
         {
           "outlet": "Magzter",
@@ -73,20 +145,15 @@
           "outlet": "NBC Los Angeles",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORzVvdmp6MGpyOUNyVTZmd21xLTY5d0pUODRiQ0VGQ2d1Qnl2LVlUcl9oS2NBaXlqZ1BPcnFfclNfdThUOXJ5bFZaUXVtXzNsSUFaNnk3REozYlRMWVZsSk5rTjNnTjVrQXBQU09iMW9iRU1ScW9wdWl6cTBnNml5dkVFdU9WUUlZZm85bmd3T2M1RjNmUDBKMDhrcHVYSlR5ZWs4SHFzUUdDaVFxVlNDN1ZB0gG6AUFVX3lxTFBzUWFHLU1XMnh0R0tFVWVJZW5KbXRkTzEwa3lScXVGaFMwR19zeS1WdWN3ZlRMTl9NaTZqRzlQbG1tNWMwX2NtWjRYSEJSRzItU3VKMUVIWDJtMUlUMDcwLUN3cjc5UWY1cjNBMC1iUUo0MUVrWjJPLUV0X2dMN3lkeHFTckFoWkMwOHNOcWxfazMtRFVKeFhkejBmS21nUDlNWnZBdGxvZTlnN2w4VnExV2ZqZ3NqSk9SQQ?oc=5"
-        },
-        {
-          "outlet": "Hollywood Walk of Fame",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUVVIa1pnRFZrODNHZG9rQWtDMmgxcnI3YlZwc0VPWnpLT2lQUWwyQVc4NksxWDA3S2ZVaHQtS3RPZ0FZU2x4YkREV0QtWkRqSXVlZEhYVE5OeFowZWthOGdxbDF5b3RTY2tKVUFxY2dXTFF0amplQUNJN3prNjR4NWFxblFHdF9ScDhFQllwYTlCbDJRbGpRT0NsSDZMbzR6bHhOc0FLLWsyYVptZkx2d1JYN0EybnlEWEk1cFZvZkhqWmpXN0tVX2J4dnE1WGM?oc=5"
         }
       ],
-      "source_count": 5,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "official_source": false,
       "published_at": "2026-12-31T04:42:58+05:30",
-      "brief": "HOLLYWOOD CHAMBER OF COMMERCE TO HONOR RAPPER LIL WAYNE WITH STAR ON THE HOLLYWOOD WALK OF FAME. A celebrity story. Covered by 5 outlets, including XXL Mag and Magzter.",
-      "image": "images/hollywood-chamber-of-commerce-to-honor-rapper-lil-wayne-with.jpg",
+      "brief": "Weezy Opens 2027: Lil Wayne Set To Claim The First Hollywood Walk Of Fame Star Of The New Year. A celebrity story. Covered by 4 outlets, including The Source Magazine and Magzter.",
+      "image": "images/weezy-opens-2027-lil-wayne-set-to-claim-the-first-hollywood-.jpg",
       "image_kind": "photo"
     },
     {
@@ -174,11 +241,6 @@
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWmlPV3NDTjBGSHk2RS1EamV4ZWVuXzFLWnhTMTBXcWh3dkV0aE5NSU04NHY1M0xaOVdoSXVYTDdKeWNZVTJ5WU41NUtYTDE4YjdnX3loVDQ0eEdCdWRwWVBkWFhFZTkzdXdBdDNXa3ljU2c1OEM4c2FWT0taNGZaNVlFdVVHMnhsNzUzaEw1WVlnN3ZfZThwU200N1Z3QVllZGhZN2p0NnVQMFNOUVdTZlp5Q1NhR2hVRlFtUDFhd1ZwODZYakE?oc=5"
         },
         {
-          "outlet": "Sacnilk",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pR1ZsQTFBRUpPMG81WmNUbXNONHRCajk0azUtRzQ1X1FMSzE1ajJFbjhFYndIVnlQd0RTYzcwT3RBc01IV1R0UWVaRkhQc1pRdmI0TExTVnBjTUppS21pdTFGTk9oOGdwTjZYMkF3dnBHaU5DbXBtemlLWlo0UQ?oc=5"
-        },
-        {
           "outlet": "Koimoi",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQXhIQUcwZU80TzhyNnRnTUhSdFl6aTdKZWc4SnowVGFLcFFyRWdGc0VaYTFXUTVHRm1VekVpRDVkTDBZZzFfWk1nUU5HLUNUTk9uY1pwR3ZnMVBURC01Q2NaU19iek1HaS1ZVmxzWHhXQmRVVkZPdHNtQTA0WU94ZUdaZnNzN0cxYkZpSg?oc=5"
@@ -219,14 +281,14 @@
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLcnAzZnVYcV93c3hGdFF5Y242Y0pES0VBRVZKaEs3NF9NMGhsa1lubEJHWVpEU0t3cGJ0ZTZQTS02em1oOTV4QlFNcjhHM1FzT2VIbEt2WHRmWEEyZFZGUzRWRUJYZF9jUXlQTHU0YnVycFVjUGpr?oc=5"
         },
         {
-          "outlet": "News18",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRzlYQnIxQ0hJckJTdEtwd25sUXQyTC1KQ0FyQUVac2p1aWs1OFhYZXJEV0U4ZERvNUJxUWRVTUlsYWFMSGVIbjB6QWtkeEtkMGozelpwanZVZlNwZHFuQkVHWWlxTHZhblRaWVR5RzNjZXNOMXhGQ1BabEZ0MGtUR1VRVWNpdHRja2ZDQUhXYUE2Yk10WUtubEk0elUzaEdtVDRDYUJKT3N4VHhMZjI4U0RLLUFzZEMtMXp6VWFUdFI4azBNTjZOX2VsTUhGanRfRWg2cXpscm8xQ1JqUzZjQ0FwZmZ4ZVROMWfSAe8BQVVfeXFMUEFpZTQ1d0hCUkZGcG1VeUg0akY2QU1HNGtKcl90emx5VVRvbHVwZ1RheHNORlJiTkVWc2tJYXVheGJYbmpwNXZNOEZWaXgwN0FCWXFZZTdKQlAtYXozeG1NQnY1WTBDUUotNnZ3T0JEeUxDYWxKV0MtSURwOF9VeVFRQnowQ3VqUGlfSEp5ZkhpRUkzdTVIcHkxR3Z0WVBaaGZscWZTRU13Uzd6OExJOFhQX2xRZEhtQ3lXVUFscWF0eFhsdnpfMGxwemwtTjNxMWVYZWVlWlBMOEpxbV9JNlFEZk5TNGlGSnF2bXVzYTA?oc=5"
-        },
-        {
           "outlet": "Bollywood Hungama",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOXEtZ1I3REgyekRVeVB4TFRGbG93OXp1ZFlkc0o5NmNYSmI2UklOelVnTFhLcUNoTnVPVnBSWGdYcmVXdjUyMUtHck5xSFBvakxtSDMtVDZ3OWd0T3lHY3RiYUNBdlZFQzYxbGhWQUlUcE9FYWpNYkJXM1pZUXRvbmNpZGo?oc=5"
+        },
+        {
+          "outlet": "News18",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRzlYQnIxQ0hJckJTdEtwd25sUXQyTC1KQ0FyQUVac2p1aWs1OFhYZXJEV0U4ZERvNUJxUWRVTUlsYWFMSGVIbjB6QWtkeEtkMGozelpwanZVZlNwZHFuQkVHWWlxTHZhblRaWVR5RzNjZXNOMXhGQ1BabEZ0MGtUR1VRVWNpdHRja2ZDQUhXYUE2Yk10WUtubEk0elUzaEdtVDRDYUJKT3N4VHhMZjI4U0RLLUFzZEMtMXp6VWFUdFI4azBNTjZOX2VsTUhGanRfRWg2cXpscm8xQ1JqUzZjQ0FwZmZ4ZVROMWfSAe8BQVVfeXFMUEFpZTQ1d0hCUkZGcG1VeUg0akY2QU1HNGtKcl90emx5VVRvbHVwZ1RheHNORlJiTkVWc2tJYXVheGJYbmpwNXZNOEZWaXgwN0FCWXFZZTdKQlAtYXozeG1NQnY1WTBDUUotNnZ3T0JEeUxDYWxKV0MtSURwOF9VeVFRQnowQ3VqUGlfSEp5ZkhpRUkzdTVIcHkxR3Z0WVBaaGZscWZTRU13Uzd6OExJOFhQX2xRZEhtQ3lXVUFscWF0eFhsdnpfMGxwemwtTjNxMWVYZWVlWlBMOEpxbV9JNlFEZk5TNGlGSnF2bXVzYTA?oc=5"
         },
         {
           "outlet": "NDTV",
@@ -244,11 +306,6 @@
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa1ZPLWpYWEVPd0VrWmRtLUdGa2FUVEFGVjZKNEg5S2VEaUxiNklEd2RfaE5vMVRUd21DaE1WSlo3YVlOSUluMmduVTU4Vl9uLWpIRHhpem11QnlseDJJVlRYdnBSc1M5NjNNQWFtLWs5enAzUmFWVGJ3M3pObkw5M29qTDNFUWxDY1d4bjJxVWV5S1MzdENTeWdhYnpCRkI0amxIekJMYUI?oc=5"
         },
         {
-          "outlet": "India Today",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPa2tOc1ZkN3VHa3BoNk9nTU53WWJZNXRmS0RublVJLU1faDcxTkpxVE1YVEpFUzc2X3hORUc4dXB4T2Z6TWs4SWROaHBoYnp0cnVDNGZENmRGVExiemJpdGhGcnh1eVNuTnkza2hVWGJmRjFHSU4tdG5uT0hjWmh0S2ZZRlFuaTZhSVBsRXk0eFRORTQxTTBaa05LM2JROHVrRG5ZdlVZeTc0dU5pdnVuaTdvUW5oa1pFUTJsY1R3M2cyeERFZk94TWFuR01uV3FhQ1UtZjhhMW55RUUyODQ1amJPRTZiR3E4cnlFU0dfNFY2WjJ6clHSAfsBQVVfeXFMTU9wWDhOMjNUMng4TUFFYmZhcjdtam5jNnhsVXVPc2xBTW1CbW1XZm1DVG1MSFREbm5XWms4c3o1WmtKNXVhUGJTQ1BoQzY1Vkg0Z19jTVQtOW12N2d6RGFmRGJQODhuZzgyc3g0aGNGMUduaEd2VzVDOGVfTVpGbW94dXVjbHk0M2xveDh0VU9xRzdWemJOUzM1c3lqcllNYXJQcUVGb1lzaXE5ZWpEVThyV0pMRmdWSk5CVnVGTjJxZ19QNXNmaUtqRGFkS1JzbVZfd0pFdlE0azFqdl9JMUxnSGhKeTRNd1NEQWhEZUlCbzF5Wk1lUTd3TVE?oc=5"
-        },
-        {
           "outlet": "Bollywood Hungama",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5UVzZiM0x0OFlhZ1ZUMkRRMmZxZEs4eUd4YjFRcy0zdlRzWnV3TXdFWU0zM1dYVDV0Wng0U2V4NGkwNlZaWDJSLU1va3p0SFBGOFFGTUNlVy02bnBwNjBmU05zZ25kOHNON3Juamhsdw?oc=5"
@@ -257,6 +314,11 @@
           "outlet": "Sacnilk",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOalNFNG1JLUdyb3hvb2Q0eVR4cFVKbVVMR3ZpNEJyNE80TE5BZ0tnQ093b0NJUkZnSEdVaFlWZWtrUzRPYlpjbEV6ZDZ1MjNXSmo4dk9pWW5OSHJoMlNjc0xlcFhheER4cHdzVGhGbFM3UHk4UFFzY3VkbUsxbTRYWlc3MTd4OWc2N1pxM1FUeXIxNWd4cjJoay1YbnJVcWhuV3QySnBqVW1YWE9mdVZPZzR4VEpYU29JcHhfVlRvU04xdw?oc=5"
+        },
+        {
+          "outlet": "India Today",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPa2tOc1ZkN3VHa3BoNk9nTU53WWJZNXRmS0RublVJLU1faDcxTkpxVE1YVEpFUzc2X3hORUc4dXB4T2Z6TWs4SWROaHBoYnp0cnVDNGZENmRGVExiemJpdGhGcnh1eVNuTnkza2hVWGJmRjFHSU4tdG5uT0hjWmh0S2ZZRlFuaTZhSVBsRXk0eFRORTQxTTBaa05LM2JROHVrRG5ZdlVZeTc0dU5pdnVuaTdvUW5oa1pFUTJsY1R3M2cyeERFZk94TWFuR01uV3FhQ1UtZjhhMW55RUUyODQ1amJPRTZiR3E4cnlFU0dfNFY2WjJ6clHSAfsBQVVfeXFMTU9wWDhOMjNUMng4TUFFYmZhcjdtam5jNnhsVXVPc2xBTW1CbW1XZm1DVG1MSFREbm5XWms4c3o1WmtKNXVhUGJTQ1BoQzY1Vkg0Z19jTVQtOW12N2d6RGFmRGJQODhuZzgyc3g0aGNGMUduaEd2VzVDOGVfTVpGbW94dXVjbHk0M2xveDh0VU9xRzdWemJOUzM1c3lqcllNYXJQcUVGb1lzaXE5ZWpEVThyV0pMRmdWSk5CVnVGTjJxZ19QNXNmaUtqRGFkS1JzbVZfd0pFdlE0azFqdl9JMUxnSGhKeTRNd1NEQWhEZUlCbzF5Wk1lUTd3TVE?oc=5"
         },
         {
           "outlet": "Koimoi",
@@ -282,11 +344,6 @@
           "outlet": "Koimoi",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQXZrRmY4TzNYTFgzc3JqbTJBekdhZzdhTVU1Qmdtd2pnZGVRZ1ZtVmZYYlc0d3NveTdSSWd1N0VKU2R2S1ZPaC1SX1UzR1l3YU9QdFA1X0NsT0tQSE92cUc2V29aYmVLQTllZU1mTG9ZczFNZ1ZCTlF2NVQxbjVCcVJLQ3NsN0xJdXByQWZzTmtLbl9SSlNUNnJyWDJXYkRfQUVHcVlNLXYtQlB4UGNja0hmeEhBeWtu?oc=5"
-        },
-        {
-          "outlet": "Bollywood Hungama",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LYzZUZnp4Um4xR2JBdW5yRHEzTVlrY3Z5Y2J2RFVONmYzd0wwalk2U3VyX0dTZmFYSTNkVmNiaUYzRm0yb2QzVW9OdGRJcGJudjVaT1VKWEFQUzc0SFdtRTVEaFZNakgxck5r?oc=5"
         },
         {
           "outlet": "Bollywood Hungama",
@@ -361,12 +418,12 @@
         {
           "outlet": "Bollywood Hungama",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VTEZLM2ktNE1Ba1AycWdVZmdUR0dWUGdpVThwS05CYmFIeWVjUE5hZ0gxU1VKM1RENlZYMDRUa0Z0LWFuUkRDS19uSGkzdTJCTnJuUl94N0drN0ZMY0UzMm9aYjhaNm82MkgwcGd3SUloQ0U?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SVW9vQzNsYmVleTF6dHhOSlVIMWM4b2tDMW94RGNkR0ZsZHdSOHFZdmpWN0ZyYlFTNjNWYmo1ZERYNng0ekg5cExLUWtkanZzRnJ0dFprNUF6eFNzN1B1NTJuWUl5eS1YOXc?oc=5"
         },
         {
           "outlet": "Bollywood Hungama",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SVW9vQzNsYmVleTF6dHhOSlVIMWM4b2tDMW94RGNkR0ZsZHdSOHFZdmpWN0ZyYlFTNjNWYmo1ZERYNng0ekg5cExLUWtkanZzRnJ0dFprNUF6eFNzN1B1NTJuWUl5eS1YOXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VTEZLM2ktNE1Ba1AycWdVZmdUR0dWUGdpVThwS05CYmFIeWVjUE5hZ0gxU1VKM1RENlZYMDRUa0Z0LWFuUkRDS19uSGkzdTJCTnJuUl94N0drN0ZMY0UzMm9aYjhaNm82MkgwcGd3SUloQ0U?oc=5"
         },
         {
           "outlet": "Bollywood Hungama",
@@ -381,12 +438,12 @@
         {
           "outlet": "Bollywood Hungama",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10TFVvMVFWeVdENHpqVkktc3V2MDZ5U1E5RzRsX0NaWU9aRHdtWGt6YXZFbWhoMUJlQWdzaTRhbzR5N0Rzc1J3b3hfZHJiVGNWcFdvUUpQb0JoWGpIeEJEU1NVMmFMYTMxMkI3WWxwbw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wb0NBaHl1aWQ4UE9XNjhLUHR0UU93WlhySHFDUjNYYlNJU1BFMnlwcDdEZ1l6MFpKUUtVWkxVY19MUjBNVVNXVjBHdmVQTnpvdXZFYTBWd1RqXzZIV1ZXRnRQendHS0RtVUFwUGpWTW9HLTJtVzNZ?oc=5"
         },
         {
           "outlet": "Bollywood Hungama",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wb0NBaHl1aWQ4UE9XNjhLUHR0UU93WlhySHFDUjNYYlNJU1BFMnlwcDdEZ1l6MFpKUUtVWkxVY19MUjBNVVNXVjBHdmVQTnpvdXZFYTBWd1RqXzZIV1ZXRnRQendHS0RtVUFwUGpWTW9HLTJtVzNZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10TFVvMVFWeVdENHpqVkktc3V2MDZ5U1E5RzRsX0NaWU9aRHdtWGt6YXZFbWhoMUJlQWdzaTRhbzR5N0Rzc1J3b3hfZHJiVGNWcFdvUUpQb0JoWGpIeEJEU1NVMmFMYTMxMkI3WWxwbw?oc=5"
         },
         {
           "outlet": "Koimoi",
@@ -397,6 +454,11 @@
           "outlet": "Bollywood Hungama",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOXZDTWNHOFZBT3NDWkR6YkIyT0d1eVctWV83dnpWbjhXVU9NY29oYU1BS3B3UVBjQmxSQm5iQjF4SUIyWUEwZlJSeWpaYTB3NnJEbnJEOHVBR0lQOEVvWDRnOG9VUzBIZi1iNjRuYlo3V3pQY2pPdmY5SWJCTkdUag?oc=5"
+        },
+        {
+          "outlet": "Bollywood Hungama",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaOW8yckc2WWhsWXRTY1o1eUk1dTVpbGlWM090Z0I1dW1sdjluNHBGS09iLTY2ZUdzbHM4Z045d0tjZ3I2V0llNzJnYXhITlYzcjVhcWpRMGhmRUpnYm9FdGdIRDdNVFpKR19oaTgwMUtTM0xHSXVMaw?oc=5"
         },
         {
           "outlet": "Bollywood Hungama",
@@ -416,6 +478,11 @@
         {
           "outlet": "Bollywood Hungama",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xQ0NFdUU3S3cxTkRNLVFZZm9kMTVncTRGUFBuQmtocklxR0haMnhWeDNHRVdjS0k1RDBkSUpiODVMNE1MZm5MNG0xOEJNSzk3Mm43eWFMRkhUa2ZFcXFxTDJvVnU?oc=5"
+        },
+        {
+          "outlet": "Bollywood Hungama",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uTkZfUzhtMjJtTWZkaFpVSmlLMkt2bERxdE5IbEVoY0xWWXN0QlNyN3IwOEQ4MGQwMUZUWkJHdExtSllZUUVLOWI0UjRJWDRjTktTNjNlSHZaMGxDM2dwMU5ROE5qNXNtRUdxY0dBTUtMTWVfT2c?oc=5"
         },
         {
@@ -424,14 +491,14 @@
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tUHdRd2o4T0NxYzI0QmYyTDNDQjBuUjYyTkJaUUJyRlFrQ3dwYXB1Z21FUTVjSF9Sd2lXdnBBSVJXa0Q0bmh6VVFBZUttbDVOOGE3MUFCQ2tObXZ3Nnh1MGI4QS1ZMFVKQ0gwTjB3WHFFekt5ZGJN?oc=5"
         },
         {
-          "outlet": "Koimoi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR1V3MDNYTnZOSWVEUms3YWsxRXlwTmJFdEpIOTBCYUpoRXNrX2trdXQ1TGJCeXBBY24wV083UUNyajlNX0lQSTBlWDBiVVJTLWtqQ3JiZnFGYkFuMi1leWRuSWZOVlA5MkpmRmR0T28tZTVUNVdxMkNxdTdZdnU5U05QUHFPQ3hPTkZGaVY3OA?oc=5"
-        },
-        {
           "outlet": "Bollywood Hungama",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sTjNvQ1VjeUpDMHV6LV9aV2w2aHYyQ3FpVjlYQlZ3NXhTTjdnTmg3WGZHamRTdHN4bkFuX2JrZDk5bkYzbG1UU014N3JCZkJOWWgybkdTTmpGY0xnZVEwNXFESWZiTFk?oc=5"
+        },
+        {
+          "outlet": "Koimoi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR1V3MDNYTnZOSWVEUms3YWsxRXlwTmJFdEpIOTBCYUpoRXNrX2trdXQ1TGJCeXBBY24wV083UUNyajlNX0lQSTBlWDBiVVJTLWtqQ3JiZnFGYkFuMi1leWRuSWZOVlA5MkpmRmR0T28tZTVUNVdxMkNxdTdZdnU5U05QUHFPQ3hPTkZGaVY3OA?oc=5"
         },
         {
           "outlet": "Box Office India",
@@ -481,7 +548,7 @@
         {
           "outlet": "Box Office India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MQWFXNWRkVFdRaEVmMWFkd1JNU0d5WUFMVHpiOTRvYVZwS2t2SHg5N0l1ZWZBMG03UGVDWGFQRE9ERTYyb1JtbFIyRS11TGJnTVh6SEJRUWZ0VlJHOUxiN291QVczZXc4a1E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jeFllZFg0TnExN21xSzEzR3c2QktKLWdXM0RaaXAxZUJMbDYzLWY3YnRPYTVfVnYyZUZNTk1Vd0YtSVQ4cnZEYmNjZmZtLURrTThzVHVIbnFHYVZsbC1YdnFCY2k?oc=5"
         },
         {
           "outlet": "Box Office India",
@@ -516,26 +583,6 @@
         {
           "outlet": "Box Office India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91azdZdHRGWDhsSHNXRE00c1BMaTkxdVlCbFJQdEdHcjlSQWZWazc4blZja0ROTkNvak5DWUxHZ25yM1k1RGNjTFktNDZCTF9IT1RXY3Bzb1ZUQzFpdHRZ?oc=5"
-        },
-        {
-          "outlet": "Box Office India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4akRiT2xlRDZ2VTliVFdvek82RUFKWmk1VU1pQ1B3WVltZFBlSkQwak1udDRkMzhrOEExVUFvWnpRaENWZVdvcXBBLXZTUzYyZlNWX29iWS1zZw?oc=5"
-        },
-        {
-          "outlet": "Box Office India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tcGRoWVZWLUxaS1cwdTFLUFoyVURlRHNUSFRLRG5iWWpoWUc5bWVjbnBRVTRrcURmTS1jRm5TY1JsQ2hfZ0dZOTVsZlEtVmRZQ2lzMFFrTHViaWFybFlSV0lCMF8wNHZBcHc?oc=5"
-        },
-        {
-          "outlet": "Box Office India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM3ZsTWxfN3JaVm1Ic2FNVFZJUFJDc2tvblVzV1ZjWFJ4aVNfYzBXaGJNSDNlMm5rNjR0amp6YjY5LXhqYzhaT2tpVFhjYzVZNHJ1WFNpbElPSWpfclh2UTVfRWlTazIwS09nUE01cDUxVElvcEg5SXJjRVFGa1prS0ZwbE5BTGhMTk84NVdR?oc=5"
-        },
-        {
-          "outlet": "Box Office India",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kdkVLMzlqRUlGb1FkRTBtamR6aTIycGpjQnRCZ01UcHlBNlFpdUpwRjEzbjRTUDdnTVJWSm9hN2RVbGl0U1cwZWxsYWJGbWp6QUdsVV9NOG1xREx2LWY4bg?oc=5"
         },
         {
@@ -556,22 +603,17 @@
         {
           "outlet": "Box Office India",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrTUV6QVJzTWFpNDlheHZLeGw5OHdMX0M5dVV6d2gyTHQtbXdBLXMwUjUtYTQ4X1BwUlNJTjEzLXBFTXJKbHBaNE96a1BfRXA4MWNYVkRzU3JsTUdmZU5fX05yWFYxV3hWVlE?oc=5"
+        },
+        {
+          "outlet": "Box Office India",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41S0pmcFhxN1BxME1JMk9mS1dUV2NJZGt0VTYyLWRjZG5UaThuOEh4VElBTjZSQmFydzFzV25rQ1UwT1JJYjVfT2dEUzdWV0RJRHc2dEhJbmVobzJlZVF0ZEZocUJUUQ?oc=5"
         },
         {
           "outlet": "Box Office India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNTUxxcl8zaU9SUXVEaC1oYWlHc2F4MU54ZUFXZ01ObUhiQU1YYVh2QnBDOUZaZzR5LXQ1OUxORFdzalZBZVo1dk5CMlFMNXVGSEVHMjJ0Yw?oc=5"
-        },
-        {
-          "outlet": "Box Office India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PTVVNYWFEYWdJYm12ZEYwREZJUzh1MktIeTdRMXp4VEplVE5XV0hkX1gyaVlSU3FSMkJnMllMX3M3a2g4d2dORzZ6cE43NEdNSEtTUGlSSmQwTTFkcmc?oc=5"
-        },
-        {
-          "outlet": "Box Office India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FMXpRdjk2aDVzcTZ6VmFWZjI2MDhJbHJUaldFaENSVVlObEZBejJjdGlPOWp0Nzh1bmNlLTVwdklLREE1Wm8wdC15TWZzYnhQX1J4cmhXUUN5eERzeFBCSGRieHVsWjl5amc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUjBWenVHWGVpOUxwTmJkcEExbk4zSmZZTk42aElIVl9yR25FSU9ldFhTWHdqdjc2SWYtOWtwWUJQWUxrbnJ4S0JFUXB6cHg4dGlhSGZic2xVT3pvYzR6bjVBRTlSa1NWVjFfaTNZbVQyVTlPNkVnTUdjYWp5TmF1ZGJwcGo?oc=5"
         },
         {
           "outlet": "Box Office India",
@@ -591,12 +633,17 @@
         {
           "outlet": "Box Office India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16WHREVkZxR1FLcXcyMnZoSnhCdkhGcFZ3Y2NWdXMtc25PR3BUV1Rhbk9hWUNBQmZZT3JCZDdrdF9pbGRMOXpzaGNwNmxETDZxNUhqb2xTSXpxOWsxVEZEakRXLWtqTFByTHZ1elJJd3N2Tm0zQ1VvdWZENA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBub25uNkhhajVjLS1qU0QtTS1LU0RFcDB2LWtFXy1PWTRxek81MFhyVElrMVhhVklnTDB3MERHXzA0djQ0UWVvX2JnaWlQWVhhU3dPOU9Vd1Q1dEl1eGtKZ1JYVE5VUFdUTlE?oc=5"
         },
         {
           "outlet": "Box Office India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UUS15Q3U5Zng2TU1CZk9iZGxJZGRfQ0thazUyOGdlTkVMUUk5M3d0VHItUVF3UWtjdGNMdFNpeTRfMzdjamZTaVM4aHZUOVJ1elpnbUlVTFRuX295VGUwanVqbk1jVEhQUkJDdA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBidFk3cUR0ZTNfSTNpMzlPWVlkLTFzNmtKUVo4TlFrNTRLOHdzdVBSa1dxcWFpTEVtUkFaZ1NrdkpKUjNJbjczbjlWZGFJa1gxZ2JsVHI0MDhOS2lmTm5MU0Y2VzMxYlVTV3VhSFZsVW4wNEpCMWs0?oc=5"
+        },
+        {
+          "outlet": "Box Office India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16WHREVkZxR1FLcXcyMnZoSnhCdkhGcFZ3Y2NWdXMtc25PR3BUV1Rhbk9hWUNBQmZZT3JCZDdrdF9pbGRMOXpzaGNwNmxETDZxNUhqb2xTSXpxOWsxVEZEakRXLWtqTFByTHZ1elJJd3N2Tm0zQ1VvdWZENA?oc=5"
         },
         {
           "outlet": "Box Office India",
@@ -616,7 +663,42 @@
         {
           "outlet": "Box Office India",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU1dlaVRpWG9yUU1Bd0hYaEtjWTRqWFFDQVNLODRDcDNUdlg1QVc0MWJUMEhZamFoLVFYRnRIQVJfLWJyRjR0NGNIenhXQmJtb1NYekQtdFE3OHlHbVJDM1VHNThEaTM4RDlpaWMxTVdwNng2ZkpYSnlHQk5qMXdEb2xrZHkyWGEyV3c?oc=5"
+        },
+        {
+          "outlet": "Box Office India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xOUNUX2N0V3R0M2RaUjNZMXN4dm5pTkVQU3ZxU05ETHVzMks5dnlvSEZvc2o1VnVVWktUcU5SRllXa0NfZW1PS0Z6YjNkSDZyaDByZFEyU0VKRmI2ZncyMg?oc=5"
+        },
+        {
+          "outlet": "Box Office India",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PZWtTUmRSMlAzQ1dQckpQaXQwNjlNanVpc2xqenFFTGpRS0J2MTdacTkta2pEajFFN2UwV0NKZFVBT3lyd2VhOGMwWTRCSGdrUzJRVXNBU01TeVRheUkyMGlB?oc=5"
+        },
+        {
+          "outlet": "Box Office India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10TTB1YnAtOUpIbTBhYWNQTktpMUZTbUF2ZGhWeE1CTjFIM0VkSDVac2lKWC1zZzAzREFCYmxrMW84aVQ3SW90Z3VmMzltY0huZGplSWZYSExnT3M?oc=5"
+        },
+        {
+          "outlet": "Box Office India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ETmY2MVE2SWJXN3RGel9EdmdlcXlpRTNCdm8wd3pXZjZVNlJtdG9QbExfY0JHZ0hxNGxROVg4cDctblQ3MTN6RVQtNGJuQlJPcF9XUjhUMXFhZFdxZmczMTVYWGVYQjVQUDdHcTdB?oc=5"
+        },
+        {
+          "outlet": "Box Office India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pZ3ZfLTA0cEh5djg3NVI5YUcxaWVvQ0NBOW0xdzF6a3NIRS1wNVlOYXplaVNnWXdFUXN0c25KNGhwXzh6dTYxREZKZm5ET2VaNFNpTjg0Q3V0NkNaRDhDRGVnUTJrT2pVbUE?oc=5"
+        },
+        {
+          "outlet": "Box Office India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GT1JOb1c3YVVNNnd1NmJnallLUFZ0dWtKUVM0QXRxU05qQWJiMVhkbXRZRjhfRkp6N3dvbEdJOGxOWE1WOUZJQWtERXhfelZBVWppYlFFZW0?oc=5"
+        },
+        {
+          "outlet": "Box Office India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvTnJjMWdVZDdjZGxXMjU4SkxwS0FWWUx5LWhnUDF6VlBsNGtJMVI3OFoxRmxBUldCVmZvWGMxRTVPeUxKNTFRVDROaG9Dbm92QVdRMVlKcDA1S3FXQTVlNzRBZjdxTDRpWDlobldQZkg?oc=5"
         },
         {
           "outlet": "Box Office India",
@@ -627,6 +709,11 @@
           "outlet": "Box Office India",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8ycUZCdnAtbFBNVTBvTkpHS0pjQlNXdDRYMVM0Y053RUQySHgxd0h2dzZsX2JWVjY3OHhGa0RpYU9XUG9FeTcwNE5keHRLbTdrUWpIUXJQZkdKelYtR050eHFuR0FldjNCc1czT0N1YU55NGRmb0RF?oc=5"
+        },
+        {
+          "outlet": "Box Office India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15WWdBc0VMTGg4SGdITzY1WTBhZjlHeDFGc2hJZkU0R0NzcFdobXZvSDE0VzlyNENrSWVickwxcm5VbmxrZ09NZ196TWdRSjNxZi12dzg2N25sd1dreXJxR0xRaHRrVWhZTXc?oc=5"
         },
         {
           "outlet": "Box Office India",
@@ -746,11 +833,6 @@
         {
           "outlet": "Box Office India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yNklxVE1kVnVWNGRjVE9FUW9RX0N6UUhfWld4V1NTanRack4yaTQzM3VTZ3l1cDZxbDk4UFBjV1lfOS05NWNCRkZqWWs5MjdHZk4wZXVBUE9LdUdSaWNRTzVSV09Sa2pXLWFJTW9n?oc=5"
-        },
-        {
-          "outlet": "Box Office India",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkUTlZTjBlU2RRaDc5VEVXNzhKRnlVYklPcmlKZk9jcUtlTGhvNnQydVd0NHdnRXVXNmRnZWVSM294aVdzdGV6ZEZjb1V3ZFRicGN2aFBYN3lmM0Z1dWZlQkFTVjJkMGJxdkE?oc=5"
         },
         {
@@ -766,12 +848,12 @@
         {
           "outlet": "Box Office India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EOVJ4WW9xV0U5bXd3MUtOSzc1bENqZDRwVGZSb3E5OTRZNnR2R0tLV251TWNXUy12ZXQzb2R0ZGhmU2NMRWNPVjh1OU5uQWpJc1JQeUJYVkE3Q2NsamJ4OGVvcXBfd2dxWl9Ua3Y1aUNWUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPVjhyLXJjLTRTRE4zYlc0bWREWWJEOWdsZDBHb1p2Uk83OG82QTI4NmdTcnNWajlpVnBNdVpPMzdnUzkyVjFKbFpWMUtwOXdPUTB5TmhneUNxTkJZcGc?oc=5"
         },
         {
           "outlet": "Box Office India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPVjhyLXJjLTRTRE4zYlc0bWREWWJEOWdsZDBHb1p2Uk83OG82QTI4NmdTcnNWajlpVnBNdVpPMzdnUzkyVjFKbFpWMUtwOXdPUTB5TmhneUNxTkJZcGc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxWXhLYm5HemdoeU4yYk1HRGlucWV6Yml3WFBWSFVmVVprY1FseG1RLUFHUHBrS2dxQmxESGx5V1Z1M1R5akhMY2llSmE4MVJmZ2dySVk3M1VDTzg0NHVfdHJBanBrY1JYVXc?oc=5"
         },
         {
           "outlet": "Box Office India",
@@ -791,17 +873,7 @@
         {
           "outlet": "Box Office India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UNHl2T19hYmV2M3N3N0Vxc1Fwb2pmYVJtVF90SlB6ME5ILXRKdTNGYjFyc1ZvUmF5a2xXd1VLS3ZWR0t5a2p0eWlyX0tuaHA0cWdzMjhidnlRb2tkZ0xNUXhBY2pibUJaZEdLNg?oc=5"
-        },
-        {
-          "outlet": "Box Office India",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sSFF2NktSd0tzVndrSlpCN29KZWJmcVVEYnNnNmtaUGo5MkxKMTBlb1dNZGJHNHcwSjJNM2pFdTg3MWU4bFdYaWlvYTdUV0gyc2w2NVpPZ2NNZUx5OXc?oc=5"
-        },
-        {
-          "outlet": "Box Office India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wWlBOUVhLRmxWa1I4Qko4aC1mYVlMdGlBNmtTeDA5OURHeVBhWnV4NnA1bWgyMXlDUUR5THB5Q3N5eWdPYUtJU3NrYWQtQnhfNFBoYUk4UDdmWkY3UlJoSW5jNW1FN0JmSG1MUDJ3?oc=5"
         },
         {
           "outlet": "Box Office India",
@@ -811,17 +883,7 @@
         {
           "outlet": "Box Office India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YakdjYkNzanJLcFFvc2hoV2ZRMjhWQlR0TWpybHFseEVlTWVQU0JzcDlyY1JGSjEzcXFYSVFBUW5OZWVKYlZiYmUwTmFvU2tBZFFUYk9XQ2wxYklISXFlTTk3V3dfLUVxVS1mam9ORWxpQQ?oc=5"
-        },
-        {
-          "outlet": "Box Office India",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX3VWWGZ0NUZKM1kxOC1WRjh3M3hGbmZwdXpJSzNHWFVUeEs1SkhHZEZhbEpzNUhMSXJCX19xSy1CM1NiNTBheWJpRkk3a3UzSHFEa0YwdGtlUVRBQU03amxHWnZRTmVuVHNlb214OUp0eWFaZXRnZ29VckNxVG1xYVFmSE5WX1JUUzZj?oc=5"
-        },
-        {
-          "outlet": "Box Office India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KT1lWU1R0X2otQU1oMW1LQnpmMVcxUWJ2TzBQbHFXM25xcUtLVXdoeTJmdVAyZ0Zjellmd3k5NnRydTQ2eVdVbTBMRWxGOURtY2U1LXhNTTF1RnA4b3dFOVNKOEc3czA?oc=5"
         },
         {
           "outlet": "Box Office India",
@@ -842,16 +904,6 @@
           "outlet": "Box Office India",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XQUh0ZHc3RXZrVURXaHd4bTNITER0MDJ0QTBDWHMtRnVIVEtrZVgya3JZME1iTlMtY2tGTUJwdHllRkdDbWt2eVotUThmMnFPd0JoSEtZeEc5N3FGcW9RbWFNU3NsR1hUdE90ZWdkVUhCdw?oc=5"
-        },
-        {
-          "outlet": "Box Office India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vWlo4MVFMbW5ZelJlTzExcDl2djBnYi1Lc1Bsc0pMckp1Mk5yMGdfdWhKSTJkT3J5SU0tenNieGl6a043UDFNaWpobzAwSmU5b21HMDdnUFNaTUNjN01N?oc=5"
-        },
-        {
-          "outlet": "Box Office India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JQnhDOXFZcm9Vdl9QdjlWRXFhZjctaThvbnBTcVowMXd4X0xFbzRDTjJrRWRmUm9aSWxUWlV3Skx2R05kcF9oWHdsaUdNNnBEM0IxVmFmeG14YXlLMXI0QjhnOUp5RGw0R1E?oc=5"
         },
         {
           "outlet": "Box Office India",
@@ -881,11 +933,6 @@
         {
           "outlet": "Box Office India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oWXVfZEgwaml2QXVVZFA3RlVGemdIVHhYM0pMWjNLeTBkT2ZpaXVGMGU2QU5IRFZaTTZSeklKbXFGRkl3WjRjN24wQ1BXUnlOM0hHRnVTZFdEOXlhazlxVDhhcHpzbWNUMGRyaWhR?oc=5"
-        },
-        {
-          "outlet": "Box Office India",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16bmMyVnpJWDdMT1N1UUkycGZCZmYteGUtZDNUVjlRajBoZkN0NjVDNXdPTklBcmhGWmhKNm5PQUlnTjRJUXlSM2NkNGN0QmxSNWd0U1p4Q28?oc=5"
         },
         {
@@ -906,7 +953,7 @@
         {
           "outlet": "Box Office India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQYkNPS19kWTkwbjQ5ckJTTVFsX3RVZWlqeWRUMWJDR2tMa2tJejY2cnQ3ZnVrd2hmSVd2dWFWS243dnJTSFZGS2daejBLRzRoMWxpam15TmZUSk1OaW5ZUmtYM3BlUHpFbVE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zeVdkbEtkazVqN05CS05oZ3N3QkNkRjY2QW80YklfWkE1ZE1PdmxvYXgwOXFPc2prTlVTMW03ZjZQNmtXQmxxQmZ0VVVMTl9JOWhGam8tZXI1RzFXQWwxbnpTVjk2V2p1?oc=5"
         },
         {
           "outlet": "Box Office India",
@@ -927,6 +974,21 @@
           "outlet": "Box Office India",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFOUowWHdSUEc1QTRwQlNaVkxhX2VSNkdPM2FnMGZLQmFiWGtsUXZkLWQxTFVLTUNUYjBPSzQ1OXV0MnF4MGlIeWR1Mk9MdG54RnR0RmpCMHZ0dXpMRHJ6aQ?oc=5"
+        },
+        {
+          "outlet": "Box Office India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHUGRnVGhST3RFSHZoSkdOQUJSNnYtMWFzakNlY1MydnpqVWJ5d2lWeXhRVHBEaDZSb05iaEhJUVAxRUJMamkxWnBzYTlMY1VBUVlBVy00QjZORzl6bnNGdGhaaEJLMERzaUE?oc=5"
+        },
+        {
+          "outlet": "Box Office India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41OVhzb1VpTG82cE9ObkQ2VjlJZGlhakN3SWR3S1pQZFlyR1lzQ1FDdXh5ZUVuY19yeXpKY1RRbUF5bjEwc19lQVc4VVlpdkpDYkttX1hBWmU2Zmc5YUZ4VFNCX2RuLWFFS2FJc1ZGRnlKU25MLVZ3OA?oc=5"
+        },
+        {
+          "outlet": "Box Office India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VOHVCaEhIMHdRaXlqUU5sTzlFOHRWUGhBVjROY3EwRm54SWNMSFdQeFZ0eUU1djJwM0J3M09rbjBLdTNhQ094R3F2UHJjRUFxSG14VWxRZFgxU0V3Mk9EVVFUcEQxQTdV?oc=5"
         },
         {
           "outlet": "Filmfare",
@@ -1299,11 +1361,6 @@
           "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-7-live-the-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-touches-rs-200-crore-net-in-india/articleshow/137163843.cms"
         },
         {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/box-office-doomsday-dune-3-global-milestone-1237260145/"
-        },
-        {
           "outlet": "NDTV",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaW9odkZRUllRUDZ6dmhBU0NQSDR3djF1T2VEalU5SFYxWEc5NGpVQXlkaG45cWQ0SDZwNS10STgtQ0wwNDRlUkd2b3pHQk4zZUlSV1gwZUpKZVU2U1JDNEV4aXFJSmM4ZWU3aWR5QlZoYzZPdEJWcExEUkxnVV9hc05uQXIyODk1bGFDNTJoeE14ZDZHTTBaY3p3UUVjZHBQX0lhUUhZVVNVcWE1aE81MFVoQjJQR3FSZmlhbXNlZVXSAcgBQVVfeXFMUGZwSXQyV3JmV1lwUDZ1aUpuVWRIRlplbG9acEdkRno5ZEtYbi1uUks4MVVKdFUyenlNd3NHTjUwRURmZmhNSkZpRjR6WFpSSGpYLTlScXJqT3BFVDN3a2xNUFRGbWZSQ3BqaVVHYWo4aDJQOVRsTEk3QzJkS08yc2Zrd1VLazVFVmVRYXExSkNXWXRheDJpNWkwMGZoRTBCaUVvMW1jQTlSRjBaeGlfVGNGaEl2Tl9DckpmZ1ZrY2VydzZhb2k5MW0?oc=5"
@@ -1374,6 +1431,11 @@
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQUs5bnMzaDNBdHRnQWxESkRmM1Jzb3dLZ3VjQTlCM2MwdnhOeTNlZmZrWjJnR19NNDRNNEU1aHUyRG4xa2ZjY2FnMW5IcUw5S0ptdzdnSVI0blFsLUEzM3hsSWtVcjB3WmdkN1F6UV9mMmdMZnF2VDFSN0ZoXzY1ZnlaMWRBdU5QQWJfcmhEQU9mVVE2TnRCUTY0d1NVRXdoRWV2Tnpudmtwald6ejlrdjl6NC1Cekx2WThYU3RQQm1UUVloaFdOazJrY2hDeldzUmF1ZF9ZUTZDaHRqUHFha1p30gHqAUFVX3lxTE8xUGJCeWc2c3RfTUlxOTIyVUMtWktsVU1INkE3a21ONW80Wk1zZHhfdTBDcnd0VWhUMnNDT2FOOE5JSnBZbVo0eTBYVkR3Y3VnaHhpUlA0T2I2eTQtQWI0Wk9lTkdla2pSdlZYM05CdmxmdTdCSi1nR3k2UW5fZGhwLXMwZUNVWWJTdGRZSnh0T0hUczhXOFY5cEU4R0FuVTZUMmIzUWJJUUtPTnVYN2xKUm1UY250bzV1MkhncHZ5VEZCa3laQzJCbk0yekc3ZlZlOEFJNGROREFmcGtEWGNBRXVnaXQyOWNVQQ?oc=5"
         },
         {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQTTZ0WURMa0NoZTdpRkd6cUtvVWhpNmtoTG0zMWdsVnhGb2NST1haakhzMlhSbURhR2FjTE55WHQ5OC01ekw0aC1YSWk0TDlJZjZfbFpjZ2VaUVE3SnJYUXhsazJPb28yaWdCWXJiVGdwT243ODNMYVlzYTZtbTB0VmMxek9BR1VuX3ZaZG1xd0tsUWFGc1ZHMEc4anhNZ0xtT3BiaFlzN0l3MF9OMklPaFFGZmg4STVEQjh5cDVGZ3M2MmhuRFlGTGVtcVNUdWpwQ2E3djdkdkVkN0t1T1VmQ3dOSHVSeEZiNWg1bWtWTlJTcGJtMmFZS1oyX0ZZVm5IdUYyWkZtb0gwdlpleE1RYm1rV2xDT1h4UElteTBfRjY5Ykt2RmRrb3lES1pJRG5fTXpiU1pR0gG7AkFVX3lxTFBpcmlrNkpkdGpSN0pRRkJvak9mM0EtaGNvLTdiaW9qWkdwQmd1RW9DNDVfcE4wV3JmN0RXN0lNX2tRSW0yUG9SY3hZVGQ0YU1hSlNBbzZ6czROZ0NuWjBLaGEtZ1h5WXBqTFpyZUhKbktRcGFONW96Yjc4RV8zdnpUMjY4aFhhdTZqSkVTMUlWX1I5MkU4Zkt3SURkck9XcFJmUXJYZGlIQUdlMUxuMURTMktpU2F6bGFmeHdqOFM2aTJ6cHpBWXhsR18xNlNhSjYwQThVTk5wbnJuY2VXVlpJRmUtR3N4S1J3alptZzZweFBJY1I2amY5Z042anR2LXhMcDdzSWFSWTRIZmNWa2w4REFKcmNqd2Yyd3RLbW9yck5MNFBDdHpRZTRqdzExcUlGbnJFRFhLUWUyVQ?oc=5"
+        },
+        {
           "outlet": "The Indian Express",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT19FNTJZVWhoY3pYLVVzVG54eTVBRExhT2psdEFGRWVaZmhnNE9mdkZkNTd0a0tfZnY5MS1hY0x2ZEY4MnNZQ2prXzVoMkhPeGxncldnY3lqdFlnRkExNlRlMG1ER3N4VzJaTkcwSmpWTEFOd1R5T2Y2WWt5WHVlUjlnMi1IVHhhR2VwS3phb015WS15anowSnRfS0lvT2hPQTk1OS1pNEJLcTlvYXdyY09NM1VNVnhKdVYwZkRJc2Jac2g1TDRiUFcyZ1dIaVozcjN6M3VqUjZJaXpsZHVJR1BBOGZndE05al9YQVhR0gH0AUFVX3lxTE14Sk5yN0xaWUhPV2V3dkFSelRWOC1hSFRJYTh0MWlXeHlrUlk1eW5GNHFtdHBrWTBzTjg1MUw3Z1VfOFRpcGV2Uk5OS19hZmM3Wjl1dEJ5WmVnRmF6T0RVYk5uZUtIejUtbTVCR0FYWDV5dm1BZnN0TzFWV0c4RjB4Zkktd0o2cFZ6bDZTWGotRkZrREZJRXlRaFZUN1Fac1FmUVdzaTFlM2dnTW5OYTJULWtsWlVadVBjSG13MnR1SUYtU2JuaUlLemZUVWZMcFJHcktQbmN0QlZPalBmclhTU3JYekdfSG04VWkxdnNuY1BHcGE?oc=5"
@@ -1439,11 +1501,6 @@
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUlZHX1JtMG0ycTJmV3lwVUNQTmZqaW1KbnhmOHc1d0NneHF2RzF4SmRBQkNxRTBDNjIxUGRWVmRORDNaYV9DUndVLVhMN19BUElPTmdFVnhSQ0ZFaEozemd6aU9kbUFUeUgwUThpRzIwbElBV3NBQW51NllES3Zja1BiZnJnalhWRjZjQU9HalI2SnFCQl9vSVY5dnNoQjhTZFdCS2xFQlFPeVpRRWtHZUVqX0RRN01DVFlPWnBwb294VGhSbUNDS2U2Y1AxT092LU5uclNic0xpMEU?oc=5"
         },
         {
-          "outlet": "MissMalini",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFX0lGU1lSSFpUbFdGV0tPTUlQdmQyQmdfNlhCaVY5aVBlNm80bXVlNzhpSEx4Tm10NkRkVWotSHN0YVk4TGRQb01TTmRKb2pjbi1oRm5FTEJMeTlVY3ViWEJGUWM4d0hORU01UXcxM0NKVV9MUnc?oc=5"
-        },
-        {
           "outlet": "Mashable India",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYWEzcGhSTzQzdU8zbVl2VU94ZUJTZ1BucjhBOE9wUXFoUVh6QlJ0dTdlSmg3WnpKRTJ4TkZ3QV9XYjA1endPZTFjYVNtT0RYN2tNcGI0bWZ1d216TnpMUzNlU0xtZDJGUUlmM3FFTkxGQ1E5WTdlbVdCaGxfOGRaV3g1R3NXN1RjcXdCTXpzYVRjYjQ0ZW5YWU5YQ2xoOTVOZjBXSUNyRHJVbWlBT2NKZEtySG5yNWF5U3VLd2daZVV4Q0xpVzNseE5kSXRKLUVjRlE?oc=5"
@@ -1462,6 +1519,11 @@
           "outlet": "CNBC TV18",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNnBEUklhY0EzTThHWXFKYU5JanEtdDFIRGZwS0Q3bEVKRk1RTWJvNjB4STVaMUE5X2wxMmEweWItUHBsTm9Pcjc4YTdzWjd1UmJ5ZkxKWDRfczRsVktsc25JQ2xKQUt3Zk1hSjJQczl4ZXJfenRiSXlkLUdtd1JvVnJrN1lxZ09WNThBZXNCT2t0UjF1aWRaeVpRY1d4ZmwweXZmSUJGeXRpMWdlVDNhZTRMTUJRXzlQbUQ4RUNsMVhvSnlkRjBSRWRwZTc5bTlsS1RDZW9Obk1qTVlyQnNhM3F5cnk1d9IB6wFBVV95cUxPOEZWMW54cGdwekt2b05xand4c0VyX0ZzSTBzV1NKX2libXVtZ1hBaDNIV0hsWWpsaGFLeDhzZzVhZEQ2Zjc0c1ZPZFlpWVhCQldPUzdsdzJNSUhGVXctS0NrbklDYVd6aVR3Y05fZW9mRHR1MVZoY2NjYkxLWkdVQ2d5SXdXM0c5eVU1VGRYWUlpSkhHQkFyOE5LM3lfZFh4OHVpOHJkd24yT0plNkZfNXZfZzU0Ny1nVkZfLWlCYjl5WHdINmYyNEp0azYzXzBaNTRTRzlpOGpKTWlkR2FvbXFDTXQtb0lrRUE0?oc=5"
+        },
+        {
+          "outlet": "MissMalini",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFX0lGU1lSSFpUbFdGV0tPTUlQdmQyQmdfNlhCaVY5aVBlNm80bXVlNzhpSEx4Tm10NkRkVWotSHN0YVk4TGRQb01TTmRKb2pjbi1oRm5FTEJMeTlVY3ViWEJGUWM4d0hORU01UXcxM0NKVV9MUnc?oc=5"
         },
         {
           "outlet": "Bollywood Hungama",
@@ -1504,11 +1566,6 @@
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNd3RJR283bWUzQllBT2F4X1VMTGVSVlZBblNTSENPZTNmYXRkSWVTLWliXzJ3YWZPY2gyNFJSbzFFSklQVWxoMldyZnFubDdxdFFrQnJCTEZoRC1uVXhRZ3ZwRFBBZ0k2OUZvclRudlY3X0hoUkxkZl9VMTBrN1FpREd0YTlaeEhybkIxOVRLcTZOeXBQS0RJMTNQajZHNDg2Q3B3RUNUaVNMZFllT1lqOFRnUUZuT1BKN2RYTGpYUmhFVU9SV040T0NHcloxWWFFemRQYm5fb2h1N2szUmJTS3cwcVdhZll3dEtOaWNOZlVBQQ?oc=5"
         },
         {
-          "outlet": "Business Upturn",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdElJeThVblJ5by05bktDRG5uZlVRaDNOdldES205eWVfckZJcEUtaWJTaHFmY2pqR1kwRnYtMUN1blBRY010cllzd3dkRGJhdVpJdW52bDBORmR4MjRPMi1SMU9lYVlkendqR0RqX3RiN3BfZmozRVRmeVNmdzFEbHBjeldLUDB6bERhU09pd2JOSkpUV3pEOVV4Rm9EcUNSbUl3b3JobmRjWGpmampXQ2c5dExKeTAySjNkc3ZIWXRlNFdnekktaHhXQ0lMWXZDS3JPakFZNDY0RHdLR1l4bEdpVHd2RW8?oc=5"
-        },
-        {
           "outlet": "Filmibeat",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdHlIYTh1eGVVZGdhQy1VeXpaMmR0N3ZoT2ttRUNpYldyUUN0cl9FcGprQ29CaUQtWktKbjVfZnJpOFFvNnA4ekRPeGxqR0RRYk1jVTJPcVRpV25iTk9PUDJSWUU4TzNNVTZJbFRPeXR2YTZyVVdWQWpkSW1OVzdtU2dBYWNlcTlxNklXVEdUbVI0SHFFbzYxMEpFekh2b3lneVNaVUlyc0tzYWRya2NlWTdaNktrdUJmNzhPZ3Q4ZGFScXZuTUVlVHMxcEp0X1pFamZ6ZDZyOEcyV3E5RTFOWkYxN3Z5eExKWkU4?oc=5"
@@ -1529,11 +1586,6 @@
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUzFJSGJwMEw3UFVDRWtPOE45YmlaRE5IVVc3cVVyejh2RUJZOXVUVXVwOVlIVEx6R3F1RjJjUzhmTl9wd0k0TDg1ZlBLQ1pPTHdsb0lwN3FNMGFlcHRicjEtVjBNU3d6SzhRMFhfeGNCLWQ0M0ZfTFMxa1lVR2lwdy1idmRpZFhzWUJZYThRR1Z3czctMlBVWWVSYUNVWVdwZlpwNW9USHZRdWlES1BJYm1TWU15VlMxLWlFLWFJVlpNV2xSVjdHQXdVdjVRaUg1enhNc1ZVeUpwLWVvOGZ30gHkAUFVX3lxTFBKR3lLbmp6bGRId0N0Q1FuUXRCSEhwU055dFMtRjdkbFA4MDk2dzJZOUZ5WE5Jb3kxSDRXcTFjaVJiMXlVRjJDTHhNWHpSVm1Ia2w4YjVMdkdFODBfTXpTVXZWVEJqcnNHWW92QVN4djJhVVduTnEwRzQ4SHdhTzB2cGtudTRQRDRLa1hiTGd0eDFMazExcENrWXd3emJlTE93OTFXVTZEZ3FfSlZUMUVMWEhlZUJyZ2ZJSGtXU1FUZGpXMFI0ZnFHUllRdlE1Y2xiSFI3VFpkZWZ1SF9iVEF4VUJ6dA?oc=5"
         },
         {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQTTZ0WURMa0NoZTdpRkd6cUtvVWhpNmtoTG0zMWdsVnhGb2NST1haakhzMlhSbURhR2FjTE55WHQ5OC01ekw0aC1YSWk0TDlJZjZfbFpjZ2VaUVE3SnJYUXhsazJPb28yaWdCWXJiVGdwT243ODNMYVlzYTZtbTB0VmMxek9BR1VuX3ZaZG1xd0tsUWFGc1ZHMEc4anhNZ0xtT3BiaFlzN0l3MF9OMklPaFFGZmg4STVEQjh5cDVGZ3M2MmhuRFlGTGVtcVNUdWpwQ2E3djdkdkVkN0t1T1VmQ3dOSHVSeEZiNWg1bWtWTlJTcGJtMmFZS1oyX0ZZVm5IdUYyWkZtb0gwdlpleE1RYm1rV2xDT1h4UElteTBfRjY5Ykt2RmRrb3lES1pJRG5fTXpiU1pR0gG7AkFVX3lxTFBpcmlrNkpkdGpSN0pRRkJvak9mM0EtaGNvLTdiaW9qWkdwQmd1RW9DNDVfcE4wV3JmN0RXN0lNX2tRSW0yUG9SY3hZVGQ0YU1hSlNBbzZ6czROZ0NuWjBLaGEtZ1h5WXBqTFpyZUhKbktRcGFONW96Yjc4RV8zdnpUMjY4aFhhdTZqSkVTMUlWX1I5MkU4Zkt3SURkck9XcFJmUXJYZGlIQUdlMUxuMURTMktpU2F6bGFmeHdqOFM2aTJ6cHpBWXhsR18xNlNhSjYwQThVTk5wbnJuY2VXVlpJRmUtR3N4S1J3alptZzZweFBJY1I2amY5Z042anR2LXhMcDdzSWFSWTRIZmNWa2w4REFKcmNqd2Yyd3RLbW9yck5MNFBDdHpRZTRqdzExcUlGbnJFRFhLUWUyVQ?oc=5"
-        },
-        {
           "outlet": "Howl.Link",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBJRF90LUJFdVZJZHNKZFRLdUJZRDZCMmxOTjYyMUdjY2JkMFhUZ1Eyc01oZ3BITTRNZW9V?oc=5"
@@ -1546,12 +1598,12 @@
         {
           "outlet": "Sacnilk",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CTmdhWmJZLVFiWllqSFdMU05odDh0YjRJS0hWQXh5M3RHSXFVSUFQY3oybjZMc2JwTkpjRGNvd3U5c3N4T3pFN2Z0NXNtbVZzSmVQMC00U0JtQU1icndSbE0yY2Jib25DellVUjNCVGJZbkV1c21ld25Mbw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52RlgzM25TY0JsWmtmWjlLYTdVaEN4U3Jhbkt6X1l5T3BCcHV2TElVeWt4RHdIS29SM3puNHBoM2Y4OW9LZmRTNUVlUWFZTU8yb0VWb3Z6a2NCRnFtTzVEM2JPNGxWMVNxVW5xYnI1bUJpa1JMUU9qd3k5MA?oc=5"
         },
         {
           "outlet": "Sacnilk",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52RlgzM25TY0JsWmtmWjlLYTdVaEN4U3Jhbkt6X1l5T3BCcHV2TElVeWt4RHdIS29SM3puNHBoM2Y4OW9LZmRTNUVlUWFZTU8yb0VWb3Z6a2NCRnFtTzVEM2JPNGxWMVNxVW5xYnI1bUJpa1JMUU9qd3k5MA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CTmdhWmJZLVFiWllqSFdMU05odDh0YjRJS0hWQXh5M3RHSXFVSUFQY3oybjZMc2JwTkpjRGNvd3U5c3N4T3pFN2Z0NXNtbVZzSmVQMC00U0JtQU1icndSbE0yY2Jib25DellVUjNCVGJZbkV1c21ld25Mbw?oc=5"
         },
         {
           "outlet": "Bollywood Hungama",
@@ -1569,14 +1621,14 @@
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJb1BkS0JuaEtiODVTOUJZRGFpdnVSMlJVTDdFWGFxYXZQQWV0OWkyWTkxTE1SVVJLdmZmQ0FvX2xDMTRuQXFGUmxyY1ZMdE81Vml5LWZ5WE9TRDdad0IyVm1oUWRrdnRRc0ppY1l6ME5VclNXMlpDeDN1VjZFQQ?oc=5"
         },
         {
-          "outlet": "The Times of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPLVk3T2NWb3J1d3BudmVvSjExc0Vma2Y1LUk1cy1qakY2RllDcnpHZVJuUTFJVDNnV3huWjgxTlU5a1E0SHMtSkJtVURoblFwZWV2TkdGdUFlVnF6MTN2eC1FekhONWR1YmY1QXVuYWcxa1I3a1k2OEpWcEI5NDFlcjFYMlViVVFsd1p6ek45SGlqR3c2c2hzMF9QN1RHYkpjM0tqbks1S1Qtc1ZzSDdCQzl6REFYU1Zjc0JsSnMzTkVXTGFBU1ZfMDZDSUNEWnhsOENYSEM5dzdKcGhseW13ZmxmYnJHSU0tTXlMN1lfU3ZqRUtfVXlld1VPUzExZ3A5T2sxVlZqcDBzZjdRUTk1TC1BazhpTXlkM0N1MXJ2eFVtVk5sb0NGN1hGNlktcG1JRGM5bmNiWHBmWHVnSkFxUktMa2E3LWo2QW9UOEYtRjRkRVlhODI2SlVXN2RHemFmWE0zZk90VWbSAe4CQVVfeXFMTjNiM2RPMFhhZlhnQ0Z3ekt1Wl9HaFkxVEtEem5SWWNzX1UwcU15S2pNZTRlLUY5T0xjdS1qSmJqZ2JzejVoYmRRRGN1M25UcjhvUmtreGxYelNieWh5M08yX0hRYlowcWZwSXFUYlFZdFgtME1ocF9QSk4yV29BLWw3OW1kTFk4a3FqQlRxVlN2d3lNS2VvU1NXNFVrQzBSR210ZHh6VjNoVXJucElad0JUNl9za3Jvd2g0d1B4VE50U3YwSE9lWFNZQm92U2ttYnhCQ0dVM2dIZ2dyXzlVR0Jaa2FnZEJ4T240eV8xcHl6MVE2SkVZS043YnJVTlRpeU1sLUdUeU9ZaXlnR2pJa1pFOTRrNDNjMnNHa00tZ1NLajJncUVOalA3RktFR2NtYjVNU1FZRnNCUGJSNTFzT2tNWm9LRVZFR0JmbW5UdTVGa0R1RUtEUWR0NVZtZ01vaWtMYm45anBBUUhuSDBR?oc=5"
-        },
-        {
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcmthMU5hNmc2LV9PX3dvSWI5am93YmkxbXVEd1YwRWYtc0cyOU1RRWtFdG9mQ2hyWTJQdGtnMmRuNXNzQlRrWlAzck51ZVh0WVkwY3VybEhkTVBxVUpnekVtWjB1Qko4bDgxazNvT1ZIUUxrZXN4cDByVG53REdEb1QzMmtRLXRid2xmU0ROcVZJUWI5ZzZ0dVo1S3ZIanJlc3ZVbW9mSnRYcmNKU19JNmp4RUxUMG5iUkVEVGJXRkFlUXQzMFlRZEdNLTY4WDl3QUF0YkNXZmw2a3FwTTVPaWNSQnhpN0VDbkZvY0dteDNPZGdmX0Q4TEJhWEdtUHp3WkhqRTRtVWRQcjliV1HSAZMCQVVfeXFMTWRQVEZIUFh3RVY3bkRUSktqRVdIdmJQeEh1MnEtY280OGotWFpBNXFjOWZBS1RjczdoNU4wdTlHZWppWWptTWlDMGRoTWc0SHU3bEJKUFZYMnotT0JmNVhxRlVEQUhhVGg2aW01Tzl4TkxhaWlCVG42WkFzQXZRMTIzNzFGOTRObHBPVjZEcUJEVEN3R0d2dmV3UnRpOTR5MC1CV1pHampIeDl4bDBTcGxoNE8xcTNmWHkwWW1JeEI4WnRPUERkc3B1SUFXa1p2RGFIUlFHMVVaX1hCdi1tZW1pUk5JYVFhdTFYY3JRMm9TLUhvVWc3UDhLOURjWFc0ZlJSeXp4WUwweUNSWU4waEJNZU0?oc=5"
+        },
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPLVk3T2NWb3J1d3BudmVvSjExc0Vma2Y1LUk1cy1qakY2RllDcnpHZVJuUTFJVDNnV3huWjgxTlU5a1E0SHMtSkJtVURoblFwZWV2TkdGdUFlVnF6MTN2eC1FekhONWR1YmY1QXVuYWcxa1I3a1k2OEpWcEI5NDFlcjFYMlViVVFsd1p6ek45SGlqR3c2c2hzMF9QN1RHYkpjM0tqbks1S1Qtc1ZzSDdCQzl6REFYU1Zjc0JsSnMzTkVXTGFBU1ZfMDZDSUNEWnhsOENYSEM5dzdKcGhseW13ZmxmYnJHSU0tTXlMN1lfU3ZqRUtfVXlld1VPUzExZ3A5T2sxVlZqcDBzZjdRUTk1TC1BazhpTXlkM0N1MXJ2eFVtVk5sb0NGN1hGNlktcG1JRGM5bmNiWHBmWHVnSkFxUktMa2E3LWo2QW9UOEYtRjRkRVlhODI2SlVXN2RHemFmWE0zZk90VWbSAe4CQVVfeXFMTjNiM2RPMFhhZlhnQ0Z3ekt1Wl9HaFkxVEtEem5SWWNzX1UwcU15S2pNZTRlLUY5T0xjdS1qSmJqZ2JzejVoYmRRRGN1M25UcjhvUmtreGxYelNieWh5M08yX0hRYlowcWZwSXFUYlFZdFgtME1ocF9QSk4yV29BLWw3OW1kTFk4a3FqQlRxVlN2d3lNS2VvU1NXNFVrQzBSR210ZHh6VjNoVXJucElad0JUNl9za3Jvd2g0d1B4VE50U3YwSE9lWFNZQm92U2ttYnhCQ0dVM2dIZ2dyXzlVR0Jaa2FnZEJ4T240eV8xcHl6MVE2SkVZS043YnJVTlRpeU1sLUdUeU9ZaXlnR2pJa1pFOTRrNDNjMnNHa00tZ1NLajJncUVOalA3RktFR2NtYjVNU1FZRnNCUGJSNTFzT2tNWm9LRVZFR0JmbW5UdTVGa0R1RUtEUWR0NVZtZ01vaWtMYm45anBBUUhuSDBR?oc=5"
         },
         {
           "outlet": "Gulf News",
@@ -1609,11 +1661,6 @@
           "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPaDZZU0RCTFJsOXYwNy1EUjVfNWlqdHo5UjZteVFROG04NlhscEp1N1VuWHBYT2IzWmtndWM3a3U5YmNPTWZCVV9xRGVGQm9LMUhyczFOVnBkMno2Y3BRazNSXzBlNHJBSG1jUXc5c0hzNFVsSThEUjVPZlhQWEpJQzhvd1M0dWpSYUdFdTVLRG9vSFBwUUJUa2wwMVVEOWVaTlBxRTBvcF9wczZTSk1ITy1wMDJtSlBJTDN2VE1ic05xcDJhaWhvNGxRSnZUckZzU3V1NUpiSWg0bjAtUXh0YUJ4WVNmc2JCenlMRDZWb1hWWUxGZmtoTEIxVWpaWDNPVmpnR0h3bXR4ek5oVU9fYdIBlgJBVV95cUxQWVVEb2l6VWplb2tBMjZKQnE4a05kQXhXbzh1MXU5UXRrcFBweTAwSERuektZNkJpX1BmNDZ3Q0VXRTVxbTdjNlJfR1JVMkxKb2xNRFhFdjVPTHI2T19TOFEzUDFOc21IblZwSk5jeGhRcDNJc2ZCOXdaUHVWM2R4RUJPY3lTRk1UWTMwXzJwX0Y1MVk0alluQzZ5ZkJTclA5M2JSbXNwY3NJVzR0a0dZSDRGSVFOOVRXMHZBVkt0V1FfbC1RTEc5Sm1Gc2dVX3dYN0Fxcm9VZ1JLUXpxOENNOXpVNGxRZENDSnY1X0lyTF9mVkVyN3FxOHB1OW1xQ21Wc0NSUC1hNWRka2hvQ1EtQl92SUpLQQ?oc=5"
         },
         {
-          "outlet": "Pinkvilla",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbVh5ZmxjSXJ5TGdPRUxZcVdJaDI1T21WUDl2TTZFQ3JqdXRQVXlCTEtWU3ZYZ0VpS2g0Wi1HMlE0WnNjNlREVWVOcjU1OFlodXo2RllrVVVpNENsSWZ3YkNnQVMxaHlqSFM5VWNSdldPS3JwcFFzc3RENHV0MkQwS19CT0VNd3VDaTdGUUx5TnJBLWpEQW1rSEV2aDNic0d1VkJQMkh3ZlBoUjYxdFdJU3dHYU55OXRubzhDVExZb2EybThLNDdURjhLckRXZENfQk9kUUt0Rkh6OEtnZUlnSUt2RVl2VHZsVVJCUkxubnZnNjDSAfgBQVVfeXFMT25xZDFDM2lvYVMwWVUyV09ROFA4OVNKZkNVQV9GQnBEdjNmTjVUeGxVUzZFSHY1UXRhNjEwRnVUSVl4bDZ0RUIwQVZxeF9ZYnRVNm05d2F2djZ4Qk1kcnNpbGNKcWxQOW95X0FkeXZWUTJDcmV4anlKOTNmQzJWZkpmZE04dXJzR0JpUnhXYWFjWWZiajRzTG9mblpCdEhoclZ4MmR2azlKUnI4akNScU0zTHcyYXJ1NzdXOU51NjJTN2hnNWVCdE03ZnRjcGpTSU14cTVCZ3JWbVF4VTF6STA0NENzS2hwX2wyWmcyMjdNQzVnelJrVTk?oc=5"
-        },
-        {
           "outlet": "The Times of India",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNcXBocDlCSkpUN05GSjJqcFZadUpLWVVTQjNWZ3hnZHd5M2FsLUticW9rY3NRUzhnZXdBaU1qZ25sSWZDN013TWN5dmVPOS1fV0tVbHNZcUVoZ0REcDF1VDQ1ZWRKdEdRZUhDZVU1cEJNOVdSRVp4ZTRnN0txMnRYSWlWVnBNRmRheUZ2ZHk2UWJkUmNQUGthamZyV2trU1BaMTY0TnNGd1gyQk8tSnRZSlVUZjRzQTF4Ym04aHpDTkwyVGJ2Rl9LcTNmY1lrb25KdU9qZFplMHFobjNpTktzQkdjX1VHMUlZNVdYdml4S25DaG5wT3FmSUZVX3FjeGZHNWNVbDYxRXVwSVJqRV9wdDNhU0ZtSkdzZThCNUxHTkVWNExRdTluMlloVE1wUXJHR1ZlY0R5Q3JNUHNpMHdMSVFfczdVdW56X3h6dHlGOGNreWFuRkV0QnBCMmo5VGlMZVNLYUIxanNFZ3pRVTFTRmNmdlJ2QnhnSk1XeUpSNNIBhANBVV95cUxNYlo2Mk41ZVFuRVRYaXdqZVg1Vk5lYWcyOTBzVWIwVHc0ejItMzhvRXNmV2IwRTI1WmpOQUpXNHF6ZnA0cXNKMjlUUGZuRWlpVGI5d0ZqX1dyNUktVWRvcUc4WGkxUE40WnVGQ1lVMmRDT1lsQ2cyY0VjM191cnRoSk80bFVaUWxjRlpvQjUyTHdKV2Y0UGx1N0cxT1RiSXJqWHNJYUlxTmU0RDI4MzNVejVTMFJZVkhzZGhoazh2UEZMZFZYeEhabXlYNnpqdjU1M0xFV2pYNTZUOXdpLVFMN3BoakpSWXl1T1pUYUhvN3hwRFM3elV5eEV6RXNSSy05S05RanhKY3VPM011MDVTS0Zhd2hMTE8wUTZWdlo4UC02MldtdFVCUUxuMkxQYXpnTmNmVklCMTd2RjBHdzREdmU0VkpvQ2hCWFF4ZzN4allMbkVoZGZfckQxRE52WFJWeHJYRVVHTGpxc0pqTGx3TS11dWRwM2xfZXBnOGdOa2p5cVo4?oc=5"
@@ -1622,6 +1669,11 @@
           "outlet": "Bollywood Hungama",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNMU4yT3J0aS1WX25jeXJrcG1JMHJhOEZybW8teHpDQnUwM3Nvck8tYzZKdXFac0tZQ0h6OUZMSWhoY3BIalJic1Iwd2xHZGZ0UjBDbExYek9RMWxqOVVocGx5SUxISWdLTmRONHdLVzlYSnk0WGJONkxVMXBVMjlhX01Cb0Y1Y2pXSWc0ODhLOWhTUFRiZE1jQVpVZHdmX0l3NHcwTkhjZUl3MUFpeGVhamVfY1l0dS1TbWI2MFhrLVlvY0JyRU0wcm8zS3VEd3g5NE5ZanRpRHJaZmxGSEpGWUx5QV9leHcyX20xbXNrZmRHSGhWVzNGajRIdXVDYnpUSjVmSTM3MkRmdTl3Q3M1WdIBlgJBVV95cUxOR0p3OVJLOGFoWkkyUklWT24zZ0cxdkZZM1hIVU5ZUGVmMWM0Zk1RMzU5S05ZTEdZcUdnS1RkVzgxT29Jc2FJS1ZKazlkT0tZcnZBVlFWM0hCOVFnQXptUDE2QUFQR1c0SU9vRmJUN1BfWXBNeFpCOXZ2RjBJYWJneFdxTlVjRWVWVTRrdXM3WnRva2I0RjA2RklELTNiRS1GTjNqRVFMVUhhOVRya3Zob293ZW9fZjZkV0UwWXRCNFRFaENJbWJUdndCSmh6bGUtbUloaG9ISzNBSl82aVZTaDlac1VlTHJFQVB1dW0zdGdjeno0SWRLMF9va1pja3ZJc3R6UWF0Vno1MloxNkNFT0libUhqQQ?oc=5"
+        },
+        {
+          "outlet": "Pinkvilla",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbVh5ZmxjSXJ5TGdPRUxZcVdJaDI1T21WUDl2TTZFQ3JqdXRQVXlCTEtWU3ZYZ0VpS2g0Wi1HMlE0WnNjNlREVWVOcjU1OFlodXo2RllrVVVpNENsSWZ3YkNnQVMxaHlqSFM5VWNSdldPS3JwcFFzc3RENHV0MkQwS19CT0VNd3VDaTdGUUx5TnJBLWpEQW1rSEV2aDNic0d1VkJQMkh3ZlBoUjYxdFdJU3dHYU55OXRubzhDVExZb2EybThLNDdURjhLckRXZENfQk9kUUt0Rkh6OEtnZUlnSUt2RVl2VHZsVVJCUkxubnZnNjDSAfgBQVVfeXFMT25xZDFDM2lvYVMwWVUyV09ROFA4OVNKZkNVQV9GQnBEdjNmTjVUeGxVUzZFSHY1UXRhNjEwRnVUSVl4bDZ0RUIwQVZxeF9ZYnRVNm05d2F2djZ4Qk1kcnNpbGNKcWxQOW95X0FkeXZWUTJDcmV4anlKOTNmQzJWZkpmZE04dXJzR0JpUnhXYWFjWWZiajRzTG9mblpCdEhoclZ4MmR2azlKUnI4akNScU0zTHcyYXJ1NzdXOU51NjJTN2hnNWVCdE03ZnRjcGpTSU14cTVCZ3JWbVF4VTF6STA0NENzS2hwX2wyWmcyMjdNQzVnelJrVTk?oc=5"
         },
         {
           "outlet": "Hindustan Times",
@@ -1642,6 +1694,11 @@
           "outlet": "Box Office India",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX0NNSGx2MVZuNVI4VDdEYW4wMlY3enYtLVU0UG1mMmRfMTNtd1lfSmZ6Q0wxWll4N0d5TmxfQjdUT1pEbmRreVJIR1lYY05Qa2NpelZKd25PZHZzd0ZKX0lwZVpRUThVejU4MzFxSmM1Q3EwX3hHa2haTU16Y0tXbW53?oc=5"
+        },
+        {
+          "outlet": "Box Office India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSjVucTFOTFhrb3E3aG5nQWF1TFR4a28xY193YUR3SUdaR1hFQXFmaGJvNXFSM3NfTnRLTlhjN1B6N3lwLUtlMTNaYlhSOUtfSmNNVkVmd2dNNURUUzY0aFgyNjhzaHNBZmwxY3VQYnVlUFREYnhkbElhbXl5N0xvOE9EQUxDQTNZaTVpQmNn?oc=5"
         },
         {
           "outlet": "Koimoi",
@@ -1749,43 +1806,13 @@
           "url": "https://www.pinkvilla.com/entertainment/box-office/dune-part-3-box-office-timothee-chalamet-and-zendaya-starrrer-remains-steady-on-2nd-tuesday-grosses-rs-50-crore-in-12-days-1407203"
         }
       ],
-      "source_count": 36,
+      "source_count": 34,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "official_source": false,
       "published_at": "2026-12-31T04:39:01+05:30",
-      "brief": "Top 10 Highest-Grossing Tamil Films of 2026 at Worldwide Box Office: Rajinikanth flexes superstardom with Jailer 2, Suriya hits HAT-TRICK &amp; Irandu Vaanam springs surprise. Covered by 37 outlets, including Pinkvilla and NDTV.",
+      "brief": "Top 10 Highest-Grossing Tamil Films of 2026 at Worldwide Box Office: Rajinikanth flexes superstardom with Jailer 2, Suriya hits HAT-TRICK &amp; Irandu Vaanam springs surprise. Covered by 35 outlets, including Pinkvilla and NDTV.",
       "image": "images/top-10-highest-grossing-tamil-films-of-2026-at-worldwide-box.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "netflix-s-bills-broncos-christmas-day-game-scores-record-36-",
-      "headline": "Netflix’s Bills-Broncos Christmas Day Game Scores Record 36 Million U.S. Viewers",
-      "summary": "",
-      "date": "2026-12-30",
-      "topics": [
-        "hollywood",
-        "ott"
-      ],
-      "sources": [
-        {
-          "outlet": "Variety",
-          "type": "news",
-          "url": "https://variety.com/2026/tv/news/bills-broncos-christmas-game-netflix-viewership-record-1236986544/"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://deadline.com/2026/12/record-breaking-nfl-football-christmas-day-netflix-1237260298/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "official_source": false,
-      "published_at": "2026-12-31T04:10:00+05:30",
-      "brief": "Netflix’s Bills-Broncos Christmas Day Game Scores Record 36 Million U.S. Viewers. A Hollywood story. Covered by Variety and Deadline.",
-      "image": "images/netflix-s-bills-broncos-christmas-day-game-scores-record-36-.jpg",
       "image_kind": "photo"
     },
     {
@@ -2331,40 +2358,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "for-my-first-movie-i-made-rs-1-116-megastar-chiranjeevi-reve",
-      "headline": "\"For my first movie, I made Rs 1,116\": Megastar Chiranjeevi reveals his debut film paycheck - ANI News",
-      "summary": "",
-      "date": "2026-12-30",
-      "topics": [
-        "bollywood"
-      ],
-      "sources": [
-        {
-          "outlet": "ANI News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSHItTS16Q3NkVXdFRGFPX1JZN3RWald3ZEt5QUhoNXRrODJTRGM1TUJ6S2dUYTlxbTBLM3QyRC1KQ2FjcWRmYmhJa0J0NWZ5R0pRNWx4Z0tGVF9XWVpQRklkT3lRcDBueE4yZjIxMGppR2t1a0Z1VG8xd05fVWdNUDN2MVpvaGZoSlJVUDY1SXNZSmgwaXo3a1pjaklLNXgxcTl0V3hhNXhTc0NvN19Tc2JKdkFtWnBmUXRmY1owX25sUWpJSUg3NEU1WTFpZHJqWDBJU2pwWmJ3NmVOUE1CamZ3eG1vQ09ubS1TTw?oc=5"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://indianexpress.com/article/entertainment/telugu/nani-says-his-first-fee-was-rs-2500-chiranjeevi-received-rs-1100-for-debut-film-11026717/"
-        },
-        {
-          "outlet": "Times of India",
-          "type": "news",
-          "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/for-my-first-movie-i-made-rs-1116-chiranjeevi-reveals-his-modest-first-paycheck-while-chatting-with-ravi-teja-and-nani/articleshow/137174002.cms"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "official_source": false,
-      "published_at": "2026-12-30T19:54:36+05:30",
-      "brief": "\"For my first movie, I made Rs 1,116\": Megastar Chiranjeevi reveals his debut film paycheck. A Bollywood story. Covered by 3 outlets, including ANI News and The Indian Express.",
-      "image": "images/for-my-first-movie-i-made-rs-1-116-megastar-chiranjeevi-reve.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "allu-arjun-parties-with-tamannaah-bhatia-rakul-preet-singh-i",
       "headline": "Allu Arjun parties with Tamannaah Bhatia, Rakul Preet Singh in Goa ahead of New Year; heads on a family vacation later",
       "summary": "",
@@ -2622,19 +2615,14 @@
       "image_kind": "photo"
     },
     {
-      "id": "i-never-want-to-hurt-the-sentiments-of-my-people-guru-randha",
-      "headline": "\"I never want to hurt the sentiments of my people\": Guru Randhawa apologises over image of Guru Nanak Dev embracing him, deletes controversial post - ANI News",
+      "id": "guru-randhawa-apologises-after-backlash-over-ai-generated-pi",
+      "headline": "Guru Randhawa apologises after backlash over AI-generated picture with Guru Nanak Dev, says never wanted to hurt sentiments",
       "summary": "",
       "date": "2026-12-30",
       "topics": [
         "bollywood"
       ],
       "sources": [
-        {
-          "outlet": "ANI News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQQ2dGQkYxTy1HazFURnNvNHI5M2wtWHlEYzNQNk1scFJpeF9xei1GMkZwMm9XOHRJdmZjQ3czU21jM19mNEdpVE1kZDQ0em92bkE1SWl1LUVWNmtQSjJoNkE5U1pIZ1ltZXlLTU56SklYYlJSQmNCNXZXenAtTm5raDZXX3J3RTZ1STJqNmtaR2MyUUVmMjVvTFJKWkNucTVvNWJiYURkdG5uYTF3ODdiT1RvQ0dvcGc1ekJKNzIycjVERERXbm5Fa3pzNGt6NnlmZlN2bmtZU3NsRTZZUWFMdmhZd21KaHdvWVA4T095TnZCU2lmT3ZfVVJnWmdLUFljOVZUXzVBZ3J6VnNHV1doNG9BQTdGUV9nYlB6V2IwSU5Dak1WOUJzdmNuSWVhNFozQnBaRg?oc=5"
-        },
         {
           "outlet": "The Indian Express",
           "type": "news",
@@ -2651,13 +2639,13 @@
           "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/guru-randhawa-removes-guru-nanak-dev-ji-artwork-after-criticism-says-i-never-want-to-hurt-the-sentiments-of-my-people/articleshow/137171201.cms"
         }
       ],
-      "source_count": 4,
+      "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "official_source": false,
       "published_at": "2026-12-30T18:14:53+05:30",
-      "brief": "\"I never want to hurt the sentiments of my people\": Guru Randhawa apologises over image of Guru Nanak Dev embracing him, deletes controversial post. Covered by 4 outlets, including ANI News and The Indian Express.",
-      "image": "images/i-never-want-to-hurt-the-sentiments-of-my-people-guru-randha.jpg",
+      "brief": "Guru Randhawa apologises after backlash over AI-generated picture with Guru Nanak Dev, says never wanted to hurt sentiments. A Bollywood story. Covered by 3 outlets, including The Indian Express and Hindustan Times.",
+      "image": "images/guru-randhawa-apologises-after-backlash-over-ai-generated-pi.jpg",
       "image_kind": "photo"
     },
     {
@@ -2849,6 +2837,35 @@
       "published_at": "2026-12-30T16:03:00+05:30",
       "brief": "Tanu Weds Manu duo reunite for psychological thriller Circle: Kangana-Madhavan film to release on 29 January. A Bollywood story. Covered by 3 outlets, including ANI News and Hindustan Times.",
       "image": "images/tanu-weds-manu-duo-reunite-for-psychological-thriller-circle.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "abp-news",
+      "headline": "बाइक पर बैठ मुंबई की सड़कों पर घूमती दिखीं महिमा चौधरी की बेटी, बॉलीवुड में करने - ABP News",
+      "summary": "",
+      "date": "2026-12-30",
+      "topics": [
+        "bollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "NewsBytes",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY1hNOVpEaHE5NnhzYi1jb25qeTZnVWxxUlRlSWtGMHJSd0x5UUdsbjBhU0FPTGt1RGwyUEJaLXBPUktTemI2TmNDUVNRZWtGSENLclBBeXRGSkdlX0JRR1Q2SWJwTTJVVEZNb3B0ZVhScXpOcktFeTNtMTNxRE5DQUhlWE05dWtwOWdzSHFMNnhrWVpCVHVVbkFGMTFwNWs4eVY1ME9kMXgzTUZObVJ6NF9weVZDZDBtQVBLbFcxU3k2YXRmZ1BkVU5R?oc=5"
+        },
+        {
+          "outlet": "ABP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcXczNzk1VXBZYWsxWWFkRUtSVkc0QzYwb2FERkl0eE00MHg3bl9rX2xISFphTjUtWGhRY3dwOGowbURmck1NcERNQjdKQ0xnbHNPX2hfV2RuZHJoeS1GbDdZRjI0WGRYdEVPTUg2ak9wNUFjQVF2YUxYVnoxNC1JTzRkXzZ1VFdGVzdXU0JteHYwN2FKSjlIemUtekN2ZG5RLVdYT1lONXFhMUdmLWxlU1R6dy03UkhCSWQ5bDMzVGcxMVRMZVZhMFZyQjJSeGtWM2tpUmdoZ1dqcFpFcWFoWG8zZ0xZd3p4SnNmdUN0cVB0dHl6cFhhXzlqVdIBgAJBVV95cUxPOEdMZ1lNeE41V3YxX3dLay1mNWtEWEJ4cW12UlRBSjdaNjllZXhGUnhOS3FraGd3WFhfSUxwT2FhMDVpbGVFWlhYdnE3SVFCd0dQNUx5Y0ItRHhSTWJJVEQxTTNNTE9GMTBESldhalJOSEJ4eXZWQkN0QXdQNTR6MjhzZm14MXdnM0pzdEJURWtIdVoxWDNJVURIM0JkR2x5ejlnN3pzd3VUNjlXaTY3enFSaFV5SE1kMWJmR2NraHE5R291bUN1UXFLTk5kVlVvUGtkcnlwZ0EwOFZIMkpVNVRNMkl3ZTRjb3I3UW9FOWtzczNITGptX1QzYWpiVGVq?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-30T15:21:54+05:30",
+      "brief": "बाइक पर बैठ मुंबई की सड़कों पर घूमती दिखीं महिमा चौधरी की बेटी, बॉलीवुड में करने। बॉलीवुड से जुड़ी ख़बर। इसे NewsBytes और ABP News ने रिपोर्ट किया है।",
+      "image": "images/abp-news.jpg",
       "image_kind": "photo"
     },
     {
@@ -3270,6 +3287,35 @@
       "published_at": "2026-12-29T12:14:09+05:30",
       "brief": "Exclusive: “I Thought It Was a Casting Coup”: Taapsee Pannu on Sakshi Tanwar's Casting in Baawri. A Bollywood story. Covered by Filmfare and The Indian Express.",
       "image": "images/exclusive-i-thought-it-was-a-casting-coup-taapsee-pannu-on-s.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "etv-bharat",
+      "headline": "कौन थे रोनित कनुगा? 'सैयारा' स्टार अहान पांडे के बॉलीवुड डेब्यू में किया था सपोर्ट, आर्यन खान से भी था खास रिश्ता, देखें आखिरी पोस्ट - ETV Bharat",
+      "summary": "",
+      "date": "2026-12-29",
+      "topics": [
+        "bollywood"
+      ],
+      "sources": [
+        {
+          "outlet": "India TV Hindi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdm56VGM2VnhOanR5X3RUZmxvNzdBemZYRXpPb2c0b0Nsa3lPeklUdXF2cm52UU9HWEc2U0pEZkdydVBkb0JkU05hSTFXZ0ZOdkxWUVRmLUt5c3dIX3lfN3g4ZUpteFBid1dZN1Nvd2hEZVB5LVNQYjl5V3ZIZ013dVdrVkdyMUcxeEM0WlNtOHFSd1hxRldVa1VWUjdtbTItSkdwLWpUcnJ6eWtmclltbThsUE9KVTZScWpZM1lEM2lvQWFUSHhmZF9MOERPNUtDY1cxRkVfanZNWnFDb2NGd3JkSzZHQ1pSMVpuYmFiakpzZ0lRUnpaSlBWenNvZ9IBgwJBVV95cUxOdE9kOXppS1psS0VueTBJQjlFcHBVckt2UTlZTEVlemhJM0FpRng0TE8zbWtDazI2YkRfTW9vQy0wR1Rsa1pPYkNFR3lsWG85YlJLRHY5eUZjQmFzcUpYcVBaemdUcC1aVGNfeTBhV1h2bXlabkd1VE9CdmN3Q1hjTVlTOUozNmNLay1DajZJYWJ5ZHVzX0xxd1lGLUw5Um5tOWlaeUY5b2ZKczZuVDJETXlYMkJkdzRtVDlhOGZXd191YnVGMHY3M3lNNGQ2OUN6dWZNbUdITEd3S0Z3cTEyWkMtRVNPMkNMU081VnlOZ2F5bENWTFkxNjVDV3ZuM0lIRXRv?oc=5"
+        },
+        {
+          "outlet": "ETV Bharat",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNYUVmMmJaQndzLWloU2x0ZVhOZ3dnM0dsU1BVR0g2SDlzMDE0QjNZU1E5QlRGYVVqcUFCLU5lRW1zd0VFQWpzRUM4c2U2X3hqb3U5T0lWS3A0eWpqeE11Z2Q0TlMzSW5od2kxYXVBRHlGeDZ4bUlVeTVVaVB6TjhwcWdueTFHcTNQNXZUb25XU18xZ2hyUVdZQkZkZkJxanhtZkh5WkQzcUlJckxsMFQ2Wk1uV05DSlZEZ0tRUU5sMElsQWFoWWVKaXNzOVlHbl9zMkN6dG1QWE9mN291RzZTdWc2ZklsQnU4TURxSFR6ejB3LWV3eEHSAfsBQVVfeXFMT2FEQTlXQ2RjM0IwSUdUUmVJaDh0LVBfcmVvMjVOTmxheHJWRnEzMFg0azRLMWR5YloxRVB3Rl82OVVRWVZ0ZWlyZnVZXzN5VGx4dVRHeklNQVIyWjFHZjMyY3FwdlpzRUdkelRxbFZuN19XRUtBYVBfbndsNnprYkdJYlVoVWQ4T3o4NkRyRDdzOTNLc3VadTVCa1kxU1ZvWEMtNm02dEFGZnJfTG1KajhJY3ZpcUZfNThjUkx6d2FhZURNX0hmZFN6U1Uza2pLX1M4U2E2OWZ6Vk9ITzF5NHg1dDBqa2JtUy1KVVRFa2E3NV96NzJjV0dfMTQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "official_source": false,
+      "published_at": "2026-12-29T11:43:00+05:30",
+      "brief": "कौन थे रोनित कनुगा? 'सैयारा' स्टार अहान पांडे के बॉलीवुड डेब्यू में किया था सपोर्ट, आर्यन खान से भी था खास रिश्ता, देखें आखिरी पोस्ट। बॉलीवुड से जुड़ी ख़बर। इसे India TV Hindi और ETV Bharat ने रिपोर्ट किया है।",
+      "image": "images/etv-bharat.jpg",
       "image_kind": "photo"
     },
     {
